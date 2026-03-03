@@ -1,0 +1,1284 @@
+{
+  "sentences": [
+    {
+      "id": "s001",
+      "cat": "a2_daily",
+      "en": "I am looking for a new apartment.",
+      "it_variants": [
+        "cerco un nuovo appartamento"
+      ]
+    },
+    {
+      "id": "s002",
+      "cat": "a2_daily",
+      "en": "She is preparing dinner.",
+      "it_variants": [
+        "sta preparando la cena"
+      ]
+    },
+    {
+      "id": "s003",
+      "cat": "a2_daily",
+      "en": "We are waiting for the bus.",
+      "it_variants": [
+        "stiamo aspettando l'autobus"
+      ]
+    },
+    {
+      "id": "s004",
+      "cat": "a2_daily",
+      "en": "I forgot my keys at home.",
+      "it_variants": [
+        "ho dimenticato le chiavi a casa"
+      ]
+    },
+    {
+      "id": "s005",
+      "cat": "a2_daily",
+      "en": "He lost his wallet yesterday.",
+      "it_variants": [
+        "ha perso il portafoglio ieri"
+      ]
+    },
+    {
+      "id": "s006",
+      "cat": "a2_daily",
+      "en": "I need to buy some groceries.",
+      "it_variants": [
+        "devo comprare la spesa"
+      ]
+    },
+    {
+      "id": "s007",
+      "cat": "a2_daily",
+      "en": "She is cleaning her room.",
+      "it_variants": [
+        "sta pulendo la sua stanza"
+      ]
+    },
+    {
+      "id": "s008",
+      "cat": "a2_daily",
+      "en": "We are planning a trip.",
+      "it_variants": [
+        "stiamo pianificando un viaggio"
+      ]
+    },
+    {
+      "id": "s009",
+      "cat": "a2_daily",
+      "en": "I am learning how to cook.",
+      "it_variants": [
+        "sto imparando a cucinare"
+      ]
+    },
+    {
+      "id": "s010",
+      "cat": "a2_daily",
+      "en": "He is fixing the computer.",
+      "it_variants": [
+        "sta riparando il computer"
+      ]
+    },
+    {
+      "id": "s011",
+      "cat": "a2_work",
+      "en": "I have an important meeting tomorrow.",
+      "it_variants": [
+        "ho una riunione importante domani"
+      ]
+    },
+    {
+      "id": "s012",
+      "cat": "a2_work",
+      "en": "She works as a nurse.",
+      "it_variants": [
+        "lavora come infermiera"
+      ]
+    },
+    {
+      "id": "s013",
+      "cat": "a2_work",
+      "en": "I am sending an email.",
+      "it_variants": [
+        "sto mandando un'email"
+      ]
+    },
+    {
+      "id": "s014",
+      "cat": "a2_work",
+      "en": "We finished the project on time.",
+      "it_variants": [
+        "abbiamo finito il progetto in tempo"
+      ]
+    },
+    {
+      "id": "s015",
+      "cat": "a2_work",
+      "en": "He is responsible for the team.",
+      "it_variants": [
+        "è responsabile del team"
+      ]
+    },
+    {
+      "id": "s016",
+      "cat": "a2_work",
+      "en": "I am looking for a job.",
+      "it_variants": [
+        "cerco un lavoro"
+      ]
+    },
+    {
+      "id": "s017",
+      "cat": "a2_work",
+      "en": "She applied for the position.",
+      "it_variants": [
+        "ha fatto domanda per il posto"
+      ]
+    },
+    {
+      "id": "s018",
+      "cat": "a2_work",
+      "en": "They hired a new manager.",
+      "it_variants": [
+        "hanno assunto un nuovo manager"
+      ]
+    },
+    {
+      "id": "s019",
+      "cat": "a2_work",
+      "en": "I work full time.",
+      "it_variants": [
+        "lavoro a tempo pieno"
+      ]
+    },
+    {
+      "id": "s020",
+      "cat": "a2_work",
+      "en": "She works part time.",
+      "it_variants": [
+        "lavora part time"
+      ]
+    },
+    {
+      "id": "s021",
+      "cat": "a2_health",
+      "en": "I feel better today.",
+      "it_variants": [
+        "mi sento meglio oggi"
+      ]
+    },
+    {
+      "id": "s022",
+      "cat": "a2_health",
+      "en": "She has a headache.",
+      "it_variants": [
+        "ha mal di testa"
+      ]
+    },
+    {
+      "id": "s023",
+      "cat": "a2_health",
+      "en": "I need to see a doctor.",
+      "it_variants": [
+        "devo vedere un medico"
+      ]
+    },
+    {
+      "id": "s024",
+      "cat": "a2_health",
+      "en": "He takes medicine every day.",
+      "it_variants": [
+        "prende medicine ogni giorno"
+      ]
+    },
+    {
+      "id": "s025",
+      "cat": "a2_health",
+      "en": "I am tired because I slept badly.",
+      "it_variants": [
+        "sono stanco perché ho dormito male"
+      ]
+    },
+    {
+      "id": "s026",
+      "cat": "a2_health",
+      "en": "She is afraid of hospitals.",
+      "it_variants": [
+        "ha paura degli ospedali"
+      ]
+    },
+    {
+      "id": "s027",
+      "cat": "a2_health",
+      "en": "I hurt my arm.",
+      "it_variants": [
+        "mi sono fatto male al braccio"
+      ]
+    },
+    {
+      "id": "s028",
+      "cat": "a2_health",
+      "en": "He feels stressed at work.",
+      "it_variants": [
+        "si sente stressato al lavoro"
+      ]
+    },
+    {
+      "id": "s029",
+      "cat": "a2_health",
+      "en": "I try to eat healthy food.",
+      "it_variants": [
+        "cerco di mangiare cibo sano"
+      ]
+    },
+    {
+      "id": "s030",
+      "cat": "a2_health",
+      "en": "She goes to the gym regularly.",
+      "it_variants": [
+        "va in palestra regolarmente"
+      ]
+    },
+    {
+      "id": "s031",
+      "cat": "a2_travel",
+      "en": "I booked a ticket online.",
+      "it_variants": [
+        "ho prenotato un biglietto online"
+      ]
+    },
+    {
+      "id": "s032",
+      "cat": "a2_travel",
+      "en": "We missed the train.",
+      "it_variants": [
+        "abbiamo perso il treno"
+      ]
+    },
+    {
+      "id": "s033",
+      "cat": "a2_travel",
+      "en": "The flight was delayed.",
+      "it_variants": [
+        "il volo è stato ritardato"
+      ]
+    },
+    {
+      "id": "s034",
+      "cat": "a2_travel",
+      "en": "I packed my suitcase.",
+      "it_variants": [
+        "ho fatto la valigia"
+      ]
+    },
+    {
+      "id": "s035",
+      "cat": "a2_travel",
+      "en": "She checked into the hotel.",
+      "it_variants": [
+        "ha fatto il check in in hotel"
+      ]
+    },
+    {
+      "id": "s036",
+      "cat": "a2_travel",
+      "en": "We visited a famous museum.",
+      "it_variants": [
+        "abbiamo visitato un museo famoso"
+      ]
+    },
+    {
+      "id": "s037",
+      "cat": "a2_travel",
+      "en": "I got lost in the city.",
+      "it_variants": [
+        "mi sono perso in città"
+      ]
+    },
+    {
+      "id": "s038",
+      "cat": "a2_travel",
+      "en": "He asked for directions.",
+      "it_variants": [
+        "ha chiesto indicazioni"
+      ]
+    },
+    {
+      "id": "s039",
+      "cat": "a2_travel",
+      "en": "The weather was terrible.",
+      "it_variants": [
+        "il tempo era terribile"
+      ]
+    },
+    {
+      "id": "s040",
+      "cat": "a2_travel",
+      "en": "It was crowded at the airport.",
+      "it_variants": [
+        "c'era molta gente all'aeroporto"
+      ]
+    },
+    {
+      "id": "s041",
+      "cat": "b1_opinion",
+      "en": "I think this decision is wrong.",
+      "it_variants": [
+        "penso che questa decisione sia sbagliata"
+      ]
+    },
+    {
+      "id": "s042",
+      "cat": "b1_opinion",
+      "en": "In my opinion this is unfair.",
+      "it_variants": [
+        "secondo me questo è ingiusto"
+      ]
+    },
+    {
+      "id": "s043",
+      "cat": "b1_opinion",
+      "en": "I believe we need a change.",
+      "it_variants": [
+        "credo che abbiamo bisogno di un cambiamento"
+      ]
+    },
+    {
+      "id": "s044",
+      "cat": "b1_opinion",
+      "en": "I agree with you completely.",
+      "it_variants": [
+        "sono completamente d'accordo con te"
+      ]
+    },
+    {
+      "id": "s045",
+      "cat": "b1_opinion",
+      "en": "I disagree with that idea.",
+      "it_variants": [
+        "non sono d'accordo con quell'idea"
+      ]
+    },
+    {
+      "id": "s046",
+      "cat": "b1_reason",
+      "en": "The company closed because it had financial problems.",
+      "it_variants": [
+        "l'azienda ha chiuso perché aveva problemi finanziari"
+      ]
+    },
+    {
+      "id": "s047",
+      "cat": "b1_reason",
+      "en": "Since it was raining we stayed inside.",
+      "it_variants": [
+        "dato che pioveva siamo rimasti dentro"
+      ]
+    },
+    {
+      "id": "s048",
+      "cat": "b1_reason",
+      "en": "As he was tired he went to bed early.",
+      "it_variants": [
+        "siccome era stanco è andato a letto presto"
+      ]
+    },
+    {
+      "id": "s049",
+      "cat": "b1_reason",
+      "en": "She left early so that she could catch the bus.",
+      "it_variants": [
+        "è partita presto per poter prendere l'autobus"
+      ]
+    },
+    {
+      "id": "s050",
+      "cat": "b1_reason",
+      "en": "I am studying hard in order to pass the exam.",
+      "it_variants": [
+        "studio molto per superare l'esame"
+      ]
+    },
+    {
+      "id": "s051",
+      "cat": "b1_relative",
+      "en": "The movie that we watched was exciting.",
+      "it_variants": [
+        "il film che abbiamo visto era emozionante"
+      ]
+    },
+    {
+      "id": "s052",
+      "cat": "b1_relative",
+      "en": "The man who called you is my boss.",
+      "it_variants": [
+        "l'uomo che ti ha chiamato è il mio capo"
+      ]
+    },
+    {
+      "id": "s053",
+      "cat": "b1_relative",
+      "en": "The place where we met is closed.",
+      "it_variants": [
+        "il posto dove ci siamo incontrati è chiuso"
+      ]
+    },
+    {
+      "id": "s054",
+      "cat": "b1_relative",
+      "en": "The reason why I am here is simple.",
+      "it_variants": [
+        "il motivo per cui sono qui è semplice"
+      ]
+    },
+    {
+      "id": "s055",
+      "cat": "b1_relative",
+      "en": "The people who live next door are friendly.",
+      "it_variants": [
+        "le persone che abitano accanto sono gentili"
+      ]
+    },
+    {
+      "id": "s056",
+      "cat": "b1_imperfect",
+      "en": "When I was young I wanted to travel.",
+      "it_variants": [
+        "quando ero giovane volevo viaggiare"
+      ]
+    },
+    {
+      "id": "s057",
+      "cat": "b1_imperfect",
+      "en": "She was reading while I was cooking.",
+      "it_variants": [
+        "lei leggeva mentre io cucinavo"
+      ]
+    },
+    {
+      "id": "s058",
+      "cat": "b1_imperfect",
+      "en": "It was getting dark.",
+      "it_variants": [
+        "stava diventando buio"
+      ]
+    },
+    {
+      "id": "s059",
+      "cat": "b1_imperfect",
+      "en": "We were talking about you.",
+      "it_variants": [
+        "stavamo parlando di te"
+      ]
+    },
+    {
+      "id": "s060",
+      "cat": "b1_imperfect",
+      "en": "He was driving too fast.",
+      "it_variants": [
+        "guidava troppo velocemente"
+      ]
+    },
+    {
+      "id": "s061",
+      "cat": "b1_conditional",
+      "en": "I would buy this house if it were cheaper.",
+      "it_variants": [
+        "comprerei questa casa se fosse più economica"
+      ]
+    },
+    {
+      "id": "s062",
+      "cat": "b1_conditional",
+      "en": "If I had more time I would learn Spanish.",
+      "it_variants": [
+        "se avessi più tempo imparerei lo spagnolo"
+      ]
+    },
+    {
+      "id": "s063",
+      "cat": "b1_conditional",
+      "en": "If we had known the truth we would have reacted differently.",
+      "it_variants": [
+        "se avessimo saputo la verità avremmo reagito diversamente"
+      ]
+    },
+    {
+      "id": "s064",
+      "cat": "b1_conditional",
+      "en": "If I were you I would apologize.",
+      "it_variants": [
+        "se fossi in te chiederei scusa"
+      ]
+    },
+    {
+      "id": "s065",
+      "cat": "b1_conditional",
+      "en": "I would like to improve my skills.",
+      "it_variants": [
+        "vorrei migliorare le mie competenze"
+      ]
+    },
+    {
+      "id": "s066",
+      "cat": "b1_passive",
+      "en": "The report was prepared by the manager.",
+      "it_variants": [
+        "il rapporto è stato preparato dal manager"
+      ]
+    },
+    {
+      "id": "s067",
+      "cat": "b1_passive",
+      "en": "The problem was solved quickly.",
+      "it_variants": [
+        "il problema è stato risolto rapidamente"
+      ]
+    },
+    {
+      "id": "s068",
+      "cat": "b1_passive",
+      "en": "The decision was made yesterday.",
+      "it_variants": [
+        "la decisione è stata presa ieri"
+      ]
+    },
+    {
+      "id": "s069",
+      "cat": "b1_passive",
+      "en": "The email was sent this morning.",
+      "it_variants": [
+        "l'email è stata inviata stamattina"
+      ]
+    },
+    {
+      "id": "s070",
+      "cat": "b1_passive",
+      "en": "The documents were signed.",
+      "it_variants": [
+        "i documenti sono stati firmati"
+      ]
+    },
+    {
+      "id": "s071",
+      "cat": "b1_subjunctive",
+      "en": "I hope that everything goes well.",
+      "it_variants": [
+        "spero che tutto vada bene"
+      ]
+    },
+    {
+      "id": "s072",
+      "cat": "b1_subjunctive",
+      "en": "It is important that you understand this.",
+      "it_variants": [
+        "è importante che tu capisca questo"
+      ]
+    },
+    {
+      "id": "s073",
+      "cat": "b1_subjunctive",
+      "en": "I am surprised that he is here.",
+      "it_variants": [
+        "sono sorpreso che sia qui"
+      ]
+    },
+    {
+      "id": "s074",
+      "cat": "b1_subjunctive",
+      "en": "I doubt that she knows the answer.",
+      "it_variants": [
+        "dubito che lei sappia la risposta"
+      ]
+    },
+    {
+      "id": "s075",
+      "cat": "b1_subjunctive",
+      "en": "It seems that they are ready.",
+      "it_variants": [
+        "sembra che siano pronti"
+      ]
+    },
+    {
+      "id": "s076",
+      "cat": "b1_time",
+      "en": "I have been working here for three years.",
+      "it_variants": [
+        "lavoro qui da tre anni"
+      ]
+    },
+    {
+      "id": "s077",
+      "cat": "b1_time",
+      "en": "I have not seen her since Monday.",
+      "it_variants": [
+        "non la vedo da lunedì"
+      ]
+    },
+    {
+      "id": "s078",
+      "cat": "b1_time",
+      "en": "By the time we arrived it had already started.",
+      "it_variants": [
+        "quando siamo arrivati era già iniziato"
+      ]
+    },
+    {
+      "id": "s079",
+      "cat": "b1_time",
+      "en": "I will call you as soon as I arrive.",
+      "it_variants": [
+        "ti chiamerò appena arrivo"
+      ]
+    },
+    {
+      "id": "s080",
+      "cat": "b1_time",
+      "en": "Before leaving he turned off the lights.",
+      "it_variants": [
+        "prima di partire ha spento le luci"
+      ]
+    },
+    {
+      "id": "s081",
+      "cat": "b1_complex",
+      "en": "Although it was expensive we bought it.",
+      "it_variants": [
+        "anche se era costoso lo abbiamo comprato"
+      ]
+    },
+    {
+      "id": "s082",
+      "cat": "b1_complex",
+      "en": "Even if you try you might fail.",
+      "it_variants": [
+        "anche se provi potresti fallire"
+      ]
+    },
+    {
+      "id": "s083",
+      "cat": "b1_complex",
+      "en": "I do not know whether he will accept.",
+      "it_variants": [
+        "non so se accetterà"
+      ]
+    },
+    {
+      "id": "s084",
+      "cat": "b1_complex",
+      "en": "The more you practice the better you become.",
+      "it_variants": [
+        "più ti eserciti meglio diventi"
+      ]
+    },
+    {
+      "id": "s085",
+      "cat": "b1_complex",
+      "en": "No matter what happens I will support you.",
+      "it_variants": [
+        "qualunque cosa succeda ti sosterrò"
+      ]
+    },
+    {
+      "id": "s086",
+      "cat": "b1_vocabulary",
+      "en": "The economic situation is unstable.",
+      "it_variants": [
+        "la situazione economica è instabile"
+      ]
+    },
+    {
+      "id": "s087",
+      "cat": "b1_vocabulary",
+      "en": "The government announced new measures.",
+      "it_variants": [
+        "il governo ha annunciato nuove misure"
+      ]
+    },
+    {
+      "id": "s088",
+      "cat": "b1_vocabulary",
+      "en": "The company increased its profits.",
+      "it_variants": [
+        "l'azienda ha aumentato i suoi profitti"
+      ]
+    },
+    {
+      "id": "s089",
+      "cat": "b1_vocabulary",
+      "en": "The research was successful.",
+      "it_variants": [
+        "la ricerca è stata un successo"
+      ]
+    },
+    {
+      "id": "s090",
+      "cat": "b1_vocabulary",
+      "en": "Technology is changing our lives.",
+      "it_variants": [
+        "la tecnologia sta cambiando le nostre vite"
+      ]
+    },
+    {
+      "id": "s091",
+      "cat": "b1_social",
+      "en": "People should respect each other.",
+      "it_variants": [
+        "le persone dovrebbero rispettarsi"
+      ]
+    },
+    {
+      "id": "s092",
+      "cat": "b1_social",
+      "en": "It is necessary to protect the environment.",
+      "it_variants": [
+        "è necessario proteggere l'ambiente"
+      ]
+    },
+    {
+      "id": "s093",
+      "cat": "b1_social",
+      "en": "Education plays an important role.",
+      "it_variants": [
+        "l'istruzione svolge un ruolo importante"
+      ]
+    },
+    {
+      "id": "s094",
+      "cat": "b1_social",
+      "en": "We must find a solution.",
+      "it_variants": [
+        "dobbiamo trovare una soluzione"
+      ]
+    },
+    {
+      "id": "s095",
+      "cat": "b1_social",
+      "en": "Communication is essential in relationships.",
+      "it_variants": [
+        "la comunicazione è essenziale nelle relazioni"
+      ]
+    },
+    {
+      "id": "s096",
+      "cat": "b1_expression",
+      "en": "I am looking forward to seeing you.",
+      "it_variants": [
+        "non vedo l'ora di vederti"
+      ]
+    },
+    {
+      "id": "s097",
+      "cat": "b1_expression",
+      "en": "It makes sense to wait.",
+      "it_variants": [
+        "ha senso aspettare"
+      ]
+    },
+    {
+      "id": "s098",
+      "cat": "b1_expression",
+      "en": "I am used to working under pressure.",
+      "it_variants": [
+        "sono abituato a lavorare sotto pressione"
+      ]
+    },
+    {
+      "id": "s099",
+      "cat": "b1_expression",
+      "en": "It depends on the situation.",
+      "it_variants": [
+        "dipende dalla situazione"
+      ]
+    },
+    {
+      "id": "s100",
+      "cat": "b1_expression",
+      "en": "I am aware of the problem.",
+      "it_variants": [
+        "sono consapevole del problema"
+      ]
+    },
+    {
+      "id": "s101",
+      "cat": "b1_contrast",
+      "en": "I wanted to go, but I was too tired.",
+      "it_variants": [
+        "volevo andare ma ero troppo stanco"
+      ]
+    },
+    {
+      "id": "s102",
+      "cat": "b1_contrast",
+      "en": "She tried, but she failed.",
+      "it_variants": [
+        "ha provato ma ha fallito"
+      ]
+    },
+    {
+      "id": "s103",
+      "cat": "b1_reason",
+      "en": "I stayed home because I was sick.",
+      "it_variants": [
+        "sono rimasto a casa perché ero malato"
+      ]
+    },
+    {
+      "id": "s104",
+      "cat": "b1_reason",
+      "en": "Since it was late, we left.",
+      "it_variants": [
+        "dato che era tardi siamo andati via"
+      ]
+    },
+    {
+      "id": "s105",
+      "cat": "b1_result",
+      "en": "It was so cold that we couldn't go out.",
+      "it_variants": [
+        "faceva così freddo che non potevamo uscire"
+      ]
+    },
+    {
+      "id": "s106",
+      "cat": "b1_purpose",
+      "en": "I study to find a better job.",
+      "it_variants": [
+        "studio per trovare un lavoro migliore"
+      ]
+    },
+    {
+      "id": "s107",
+      "cat": "b1_purpose",
+      "en": "She went to Italy to learn Italian.",
+      "it_variants": [
+        "è andata in italia per imparare l'italiano"
+      ]
+    },
+    {
+      "id": "s108",
+      "cat": "b1_relative",
+      "en": "The book that I bought is interesting.",
+      "it_variants": [
+        "il libro che ho comprato è interessante"
+      ]
+    },
+    {
+      "id": "s109",
+      "cat": "b1_relative",
+      "en": "The woman who lives here is my aunt.",
+      "it_variants": [
+        "la donna che vive qui è mia zia"
+      ]
+    },
+    {
+      "id": "s110",
+      "cat": "b1_relative",
+      "en": "The city where I was born is beautiful.",
+      "it_variants": [
+        "la città dove sono nato è bella"
+      ]
+    },
+    {
+      "id": "s111",
+      "cat": "b1_imperfect",
+      "en": "When I was a child, I played outside.",
+      "it_variants": [
+        "quando ero bambino giocavo fuori"
+      ]
+    },
+    {
+      "id": "s112",
+      "cat": "b1_imperfect",
+      "en": "It was raining and we were waiting.",
+      "it_variants": [
+        "pioveva e stavamo aspettando"
+      ]
+    },
+    {
+      "id": "s113",
+      "cat": "b1_imperfect",
+      "en": "I used to live in Rome.",
+      "it_variants": [
+        "vivevo a roma"
+      ]
+    },
+    {
+      "id": "s114",
+      "cat": "b1_past_contrast",
+      "en": "While I was studying, he was watching TV.",
+      "it_variants": [
+        "mentre studiavo lui guardava la tv"
+      ]
+    },
+    {
+      "id": "s115",
+      "cat": "b1_past_contrast",
+      "en": "I was sleeping when you called.",
+      "it_variants": [
+        "dormivo quando hai chiamato"
+      ]
+    },
+    {
+      "id": "s116",
+      "cat": "b1_future_plans",
+      "en": "Next year I am going to move to Milan.",
+      "it_variants": [
+        "l'anno prossimo mi trasferirò a milano"
+      ]
+    },
+    {
+      "id": "s117",
+      "cat": "b1_future_plans",
+      "en": "I am going to start a new job.",
+      "it_variants": [
+        "inizierò un nuovo lavoro"
+      ]
+    },
+    {
+      "id": "s118",
+      "cat": "b1_conditional",
+      "en": "I would travel more if I had money.",
+      "it_variants": [
+        "viaggerei di più se avessi soldi"
+      ]
+    },
+    {
+      "id": "s119",
+      "cat": "b1_conditional",
+      "en": "If I were you, I would accept.",
+      "it_variants": [
+        "se fossi in te accetterei"
+      ]
+    },
+    {
+      "id": "s120",
+      "cat": "b1_conditional",
+      "en": "If we had known, we would have come.",
+      "it_variants": [
+        "se avessimo saputo saremmo venuti"
+      ]
+    },
+    {
+      "id": "s121",
+      "cat": "b1_opinion",
+      "en": "I think that it is important.",
+      "it_variants": [
+        "penso che sia importante"
+      ]
+    },
+    {
+      "id": "s122",
+      "cat": "b1_opinion",
+      "en": "In my opinion, this is wrong.",
+      "it_variants": [
+        "secondo me questo è sbagliato"
+      ]
+    },
+    {
+      "id": "s123",
+      "cat": "b1_opinion",
+      "en": "I believe that he is right.",
+      "it_variants": [
+        "credo che abbia ragione"
+      ]
+    },
+    {
+      "id": "s124",
+      "cat": "b1_subjunctive",
+      "en": "I hope that you come tomorrow.",
+      "it_variants": [
+        "spero che tu venga domani"
+      ]
+    },
+    {
+      "id": "s125",
+      "cat": "b1_subjunctive",
+      "en": "It is possible that she is late.",
+      "it_variants": [
+        "è possibile che sia in ritardo"
+      ]
+    },
+    {
+      "id": "s126",
+      "cat": "b1_subjunctive",
+      "en": "I am happy that you are here.",
+      "it_variants": [
+        "sono felice che tu sia qui"
+      ]
+    },
+    {
+      "id": "s127",
+      "cat": "b1_passive",
+      "en": "The house was built in 1900.",
+      "it_variants": [
+        "la casa è stata costruita nel 1900"
+      ]
+    },
+    {
+      "id": "s128",
+      "cat": "b1_passive",
+      "en": "The book was written by him.",
+      "it_variants": [
+        "il libro è stato scritto da lui"
+      ]
+    },
+    {
+      "id": "s129",
+      "cat": "b1_passive",
+      "en": "The problem was solved.",
+      "it_variants": [
+        "il problema è stato risolto"
+      ]
+    },
+    {
+      "id": "s130",
+      "cat": "b1_gerund",
+      "en": "By working hard, you can succeed.",
+      "it_variants": [
+        "lavorando sodo puoi avere successo"
+      ]
+    },
+    {
+      "id": "s131",
+      "cat": "b1_gerund",
+      "en": "She left without saying goodbye.",
+      "it_variants": [
+        "è andata via senza dire addio"
+      ]
+    },
+    {
+      "id": "s132",
+      "cat": "b1_reported",
+      "en": "He said that he was tired.",
+      "it_variants": [
+        "ha detto che era stanco"
+      ]
+    },
+    {
+      "id": "s133",
+      "cat": "b1_reported",
+      "en": "She told me that she would come.",
+      "it_variants": [
+        "mi ha detto che sarebbe venuta"
+      ]
+    },
+    {
+      "id": "s134",
+      "cat": "b1_comparison",
+      "en": "This restaurant is better than the other one.",
+      "it_variants": [
+        "questo ristorante è migliore dell'altro"
+      ]
+    },
+    {
+      "id": "s135",
+      "cat": "b1_comparison",
+      "en": "It is less expensive than I thought.",
+      "it_variants": [
+        "è meno costoso di quanto pensassi"
+      ]
+    },
+    {
+      "id": "s136",
+      "cat": "b1_time",
+      "en": "It has been raining for two hours.",
+      "it_variants": [
+        "piove da due ore"
+      ]
+    },
+    {
+      "id": "s137",
+      "cat": "b1_time",
+      "en": "I have lived here for five years.",
+      "it_variants": [
+        "vivo qui da cinque anni"
+      ]
+    },
+    {
+      "id": "s138",
+      "cat": "b1_adverbs",
+      "en": "He speaks very fluently.",
+      "it_variants": [
+        "parla molto fluentemente"
+      ]
+    },
+    {
+      "id": "s139",
+      "cat": "b1_adverbs",
+      "en": "She answered immediately.",
+      "it_variants": [
+        "ha risposto immediatamente"
+      ]
+    },
+    {
+      "id": "s140",
+      "cat": "b1_complex",
+      "en": "I don't know whether he will come.",
+      "it_variants": [
+        "non so se verrà"
+      ]
+    },
+    {
+      "id": "s141",
+      "cat": "b1_complex",
+      "en": "Although it was difficult, we succeeded.",
+      "it_variants": [
+        "anche se era difficile abbiamo avuto successo"
+      ]
+    },
+    {
+      "id": "s142",
+      "cat": "b1_complex",
+      "en": "Even if it rains, we will go.",
+      "it_variants": [
+        "anche se piove andremo"
+      ]
+    },
+    {
+      "id": "s143",
+      "cat": "b1_reflexive",
+      "en": "We met each other yesterday.",
+      "it_variants": [
+        "ci siamo incontrati ieri"
+      ]
+    },
+    {
+      "id": "s144",
+      "cat": "b1_reflexive",
+      "en": "She realized that she was wrong.",
+      "it_variants": [
+        "si è resa conto che aveva torto"
+      ]
+    },
+    {
+      "id": "s145",
+      "cat": "b1_indirect",
+      "en": "I gave him the book.",
+      "it_variants": [
+        "gli ho dato il libro"
+      ]
+    },
+    {
+      "id": "s146",
+      "cat": "b1_indirect",
+      "en": "She sent me a message.",
+      "it_variants": [
+        "mi ha mandato un messaggio"
+      ]
+    },
+    {
+      "id": "s147",
+      "cat": "b1_double_pronouns",
+      "en": "I gave it to him.",
+      "it_variants": [
+        "gliel'ho dato"
+      ]
+    },
+    {
+      "id": "s148",
+      "cat": "b1_double_pronouns",
+      "en": "She brought them to us.",
+      "it_variants": [
+        "ce li ha portati"
+      ]
+    },
+    {
+      "id": "s149",
+      "cat": "b1_impersonal",
+      "en": "People say that it is true.",
+      "it_variants": [
+        "si dice che sia vero"
+      ]
+    },
+    {
+      "id": "s150",
+      "cat": "b1_impersonal",
+      "en": "It is said that he left.",
+      "it_variants": [
+        "si dice che sia partito"
+      ]
+    },
+    {
+      "id": "s151",
+      "cat": "b1_hypothesis",
+      "en": "If it had rained, we would have stayed home.",
+      "it_variants": [
+        "se avesse piovuto saremmo rimasti a casa"
+      ]
+    },
+    {
+      "id": "s152",
+      "cat": "b1_hypothesis",
+      "en": "If I had studied more, I would have passed.",
+      "it_variants": [
+        "se avessi studiato di più avrei passato l'esame"
+      ]
+    },
+    {
+      "id": "s153",
+      "cat": "b1_linkers",
+      "en": "First we ate, then we left.",
+      "it_variants": [
+        "prima abbiamo mangiato poi siamo andati via"
+      ]
+    },
+    {
+      "id": "s154",
+      "cat": "b1_linkers",
+      "en": "After finishing work, I went home.",
+      "it_variants": [
+        "dopo aver finito il lavoro sono andato a casa"
+      ]
+    },
+    {
+      "id": "s155",
+      "cat": "b1_quantity",
+      "en": "A lot of people were there.",
+      "it_variants": [
+        "c'erano molte persone"
+      ]
+    },
+    {
+      "id": "s156",
+      "cat": "b1_quantity",
+      "en": "There were few options.",
+      "it_variants": [
+        "c'erano poche opzioni"
+      ]
+    },
+    {
+      "id": "s157",
+      "cat": "b1_phrasal",
+      "en": "I ran out of time.",
+      "it_variants": [
+        "ho finito il tempo"
+      ]
+    },
+    {
+      "id": "s158",
+      "cat": "b1_phrasal",
+      "en": "She turned on the light.",
+      "it_variants": [
+        "ha acceso la luce"
+      ]
+    },
+    {
+      "id": "s159",
+      "cat": "b1_clauses",
+      "en": "The more you study, the better you understand.",
+      "it_variants": [
+        "più studi meglio capisci"
+      ]
+    },
+    {
+      "id": "s160",
+      "cat": "b1_clauses",
+      "en": "No matter what happens, I will stay.",
+      "it_variants": [
+        "qualunque cosa succeda resterò"
+      ]
+    }
+  ]
+}

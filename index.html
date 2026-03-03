@@ -1,0 +1,2803 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mini Drops-like Language Game (EN ↔ IT)</title>
+  <style>
+:root{
+  --bg0:#070b16;
+  --bg1:#0b1220;
+  --surface: rgba(255,255,255,0.06);
+  --surface2: rgba(255,255,255,0.09);
+  --border: rgba(255,255,255,0.14);
+  --border2: rgba(255,255,255,0.22);
+  --text:#e8eefc;
+  --muted: rgba(232,238,252,0.75);
+  --accent: rgba(120,180,255,0.95);
+  --good: rgba(0,255,170,0.85);
+  --bad: rgba(255,90,110,0.88);
+  --shadow: 0 18px 60px rgba(0,0,0,0.45);
+  --radius: 18px;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+
+body[data-theme="light"]{
+  --bg0:#f7f9ff;
+  --bg1:#eef3ff;
+  --surface: rgba(0,0,0,0.04);
+  --surface2: rgba(0,0,0,0.06);
+  --border: rgba(0,0,0,0.10);
+  --border2: rgba(0,0,0,0.16);
+  --text:#0b1220;
+  --muted: rgba(11,18,32,0.70);
+  --accent: rgba(40,120,255,0.92);
+  --good: rgba(0,170,120,0.85);
+  --bad: rgba(220,60,80,0.88);
+  --shadow: 0 18px 60px rgba(0,0,0,0.12);
+}
+
+.wrap{
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 34px 18px 44px;
+  position: relative;
+  z-index: 1; /* keep UI above bgLayer */
+}
+
+.bgLayer{
+  position: fixed;
+  inset: -40px; /* larger blur zone to avoid hard edges */
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+  filter: blur(20px) saturate(125%);
+  transform: translateZ(0);
+}
+
+.orb{
+  position: absolute;
+  border-radius: 999px;
+  opacity: 0;
+  transform: translate(-50%, -50%);
+  /* more presence */
+  filter: blur(0.6px);
+  /* colors are per-orb via CSS variables */
+  background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.92), var(--orbC2, rgba(120,180,255,0.40)) 40%, rgba(255,255,255,0.06) 72%, transparent 76%);
+  box-shadow: 0 0 28px var(--orbGlow, rgba(120,180,255,0.22)), 0 0 96px var(--orbGlow2, rgba(120,180,255,0.10));
+  mix-blend-mode: screen;
+}
+
+body[data-theme="light"] .orb{
+  mix-blend-mode: multiply;
+}
+
+body{
+  margin:0;
+  color: var(--text);
+  background:
+    radial-gradient(1200px 700px at 15% 10%, rgba(120,180,255,0.16), transparent 60%),
+    radial-gradient(900px 600px at 90% 20%, rgba(0,255,170,0.10), transparent 55%),
+    radial-gradient(900px 700px at 40% 95%, rgba(255,90,110,0.10), transparent 55%),
+    linear-gradient(180deg, var(--bg0), var(--bg1));
+  min-height: 100vh;
+}
+
+.card{
+  background: linear-gradient(180deg, rgba(255,255,255,0.07), rgba(255,255,255,0.045));
+  border: 1px solid var(--border);
+  border-radius: calc(var(--radius) + 2px);
+  padding: 18px;
+  box-shadow: var(--shadow);
+  backdrop-filter: blur(10px);
+}
+
+.promptCard{ margin-top: 14px; padding: 22px; }
+.center{ text-align: center; }
+.vspace{ margin-top: 16px; }
+
+h1{
+  font-size: 16px;
+  letter-spacing: 0.2px;
+  margin: 0 0 10px;
+  opacity: 0.92;
+}
+
+.row{ display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+
+.pill{
+  padding: 8px 11px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.14);
+  font-size: 12.5px;
+  user-select: none;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.22);
+}
+
+.top{ display:flex; gap:14px; align-items:flex-start; justify-content:space-between; flex-wrap:wrap; }
+.controls{ display:flex; gap:10px; flex-wrap:wrap; align-items:center; }
+
+select, input[type="text"]{
+  background: rgba(255,255,255,0.07);
+  border: 1px solid rgba(255,255,255,0.20);
+  color: inherit;
+  border-radius: 14px;
+  padding: 10px 12px;
+  font-size: 14px;
+  outline: none;
+  box-shadow: 0 10px 26px rgba(0,0,0,0.18);
+}
+
+select:focus, input[type="text"]:focus{ border-color: rgba(120,180,255,0.65); }
+
+button{
+  cursor: pointer;
+  padding: 11px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.20);
+  background: rgba(255,255,255,0.07);
+  color: inherit;
+  font-size: 15px;
+  transition: transform 0.06s ease, background 0.18s ease, border 0.18s ease, box-shadow 0.18s ease;
+  text-align: left;
+  min-height: 46px;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.20);
+}
+
+button:hover{
+  background: rgba(255,255,255,0.11);
+  border-color: rgba(255,255,255,0.28);
+}
+
+button:active{ transform: translateY(1px) scale(0.99); }
+
+
+.smallbtn{ font-size: 12.5px; padding: 9px 10px; border-radius: 12px; min-height: 38px; }
+
+/* Menu large buttons */
+.menuActions{
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.menuBtnLarge{
+  width: min(420px, 100%);
+  min-height: 56px;
+  padding: 16px 18px;
+  border-radius: 18px;
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: 0.3px;
+  text-align: center;
+  font-family: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.menuBtnPrimary{
+  background: rgba(120,180,255,0.16);
+  border-color: rgba(120,180,255,0.40);
+}
+
+.menuBtnPrimary:hover{
+  background: rgba(120,180,255,0.22);
+  border-color: rgba(120,180,255,0.55);
+}
+
+.danger{ color: #ff98a8; }
+
+.ok{
+  background: rgba(0, 255, 170, 0.16) !important;
+  border-color: rgba(0, 255, 170, 0.40) !important;
+  box-shadow: 0 14px 40px rgba(0,255,170,0.10) !important;
+}
+
+.bad{
+  background: rgba(255, 90, 110, 0.18) !important;
+  border-color: rgba(255, 90, 110, 0.42) !important;
+  box-shadow: 0 14px 40px rgba(255,90,110,0.10) !important;
+}
+
+@keyframes pop{
+  0%{ transform: scale(1); }
+  40%{ transform: scale(1.02); }
+  100%{ transform: scale(1); }
+}
+
+.ok, .bad{ animation: pop 180ms ease-out; }
+
+.bar{
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  overflow: hidden;
+  flex: 1;
+  min-width: 220px;
+}
+
+.bar > div{ height: 100%; width: 0%; background: var(--accent); }
+
+.ring{
+  width: 86px;
+  height: 86px;
+  border-radius: 999px;
+  position: relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.12);
+  box-shadow: 0 12px 28px rgba(0,0,0,0.20);
+  box-sizing: border-box;
+  overflow: visible;
+  isolation: isolate;
+}
+
+.ringSvg{
+  position: absolute;
+  width: 94px;
+  height: 94px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  display: block;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.ringBg{
+  fill: none;
+  stroke: rgba(255,255,255,0.14);
+  stroke-width: 3.2;
+}
+
+.ringFg{
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 4.6;
+  stroke-linecap: round;
+  transition: stroke-dasharray 240ms ease;
+}
+
+.ringText{
+  font-weight: 900;
+  font-size: 18px;
+  line-height: 1;
+  position: relative;
+  z-index: 1;
+  letter-spacing: 0.3px;
+  font-family: ui-rounded, "SF Pro Rounded", system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+}
+
+.ringSub{ display:none; }
+
+@keyframes shake{
+  0%,100%{ transform: translateX(0); }
+  20%{ transform: translateX(-4px); }
+  40%{ transform: translateX(4px); }
+  60%{ transform: translateX(-3px); }
+  80%{ transform: translateX(3px); }
+}
+.shake{ animation: shake 260ms ease-in-out; }
+
+@keyframes glow{
+  0%{ box-shadow: 0 12px 28px rgba(0,0,0,0.20); }
+  40%{ box-shadow: 0 18px 44px rgba(0,255,170,0.12); }
+  100%{ box-shadow: 0 12px 28px rgba(0,0,0,0.20); }
+}
+.glowOk{ animation: glow 260ms ease-in-out; }
+
+@keyframes bump{
+  0%{ transform: scale(1); }
+  35%{ transform: scale(1.06); }
+  100%{ transform: scale(1); }
+}
+.bump{ animation: bump 220ms ease-out; }
+
+.big{
+  font-size: clamp(28px, 4vw, 38px);
+  letter-spacing: 0.3px;
+  margin: 16px 0 8px;
+}
+
+.sub{
+  opacity: 0.82;
+  margin-bottom: 12px;
+  font-size: 13px;
+}
+
+.answers{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+@media (min-width: 660px){
+  .answers{ grid-template-columns: 1fr 1fr; }
+}
+
+.tileRow{ display:flex; gap:8px; flex-wrap:wrap; margin-top: 10px; }
+.tile{ min-height: 42px; padding: 10px 12px; border-radius: 14px; text-align:center; }
+
+.slotRow{ display:flex; gap:8px; flex-wrap:wrap; margin-top: 8px; }
+.slot{
+  min-width: 42px;
+  min-height: 42px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius: 14px;
+  border: 1px dashed rgba(255,255,255,0.26);
+  background: rgba(255,255,255,0.045);
+  font-weight: 650;
+}
+
+
+.pairsGrid{ display:grid; grid-template-columns: 1fr 1fr; gap:10px; margin-top: 10px; }
+.lockedPair{
+  opacity: 0.45;
+  filter: grayscale(0.3);
+}
+
+.muted{ opacity: 0.78; font-size: 12.5px; color: var(--muted); }
+
+/* New-word pop-up (intro) */
+.introOverlay{
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: rgba(0,0,0,0.55);
+  backdrop-filter: blur(8px);
+  z-index: 9999;
+}
+
+.introModal{
+  width: min(740px, 100%);
+  border-radius: 22px;
+  border: 1px solid rgba(255,255,255,0.18);
+  background: linear-gradient(180deg, rgba(255,255,255,0.10), rgba(255,255,255,0.06));
+  box-shadow: 0 30px 90px rgba(0,0,0,0.55);
+  padding: 18px 18px 16px;
+  text-align: center;
+}
+
+@keyframes popIn{
+  0%{ transform: scale(0.92) translateY(10px); opacity: 0; }
+  60%{ transform: scale(1.02) translateY(0); opacity: 1; }
+  100%{ transform: scale(1) translateY(0); opacity: 1; }
+}
+.popIn{ animation: popIn 220ms ease-out; }
+
+.introTitle{ font-weight: 800; font-size: 13px; opacity: 0.86; margin-bottom: 10px; }
+.introWord{ font-weight: 900; font-size: clamp(30px, 4vw, 44px); letter-spacing: 0.3px; margin: 6px 0; }
+.introArrow{ opacity: 0.7; margin: 4px 0; }
+.introSub{ opacity: 0.82; font-size: 13px; margin-top: 6px; }
+.introBtns{ display:flex; gap:10px; justify-content:center; flex-wrap:wrap; margin-top: 14px; }
+
+/* Connect-letters (Drops-like) */
+.crossWrap{ display:flex; flex-direction:column; gap:12px; align-items:center; }
+
+.crossWord{
+  font-weight: 850;
+  font-size: 18px;
+  letter-spacing: 0.6px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.18);
+  background: rgba(255,255,255,0.06);
+  min-width: min(520px, 100%);
+  text-align: center;
+}
+
+.board{
+  position: relative;
+  width: min(520px, 100%);
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  padding: 14px;
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255,255,255,0.04);
+  box-shadow: 0 14px 40px rgba(0,0,0,0.18);
+  touch-action: none;
+  user-select: none;
+}
+
+.bridgeSvg{
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.bridgeLine{
+  fill: none;
+  stroke: rgba(120,180,255,0.72);
+  stroke-width: 10;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  /* blur + glow */
+  filter: blur(0.8px) drop-shadow(0 10px 24px rgba(120,180,255,0.18));
+}
+.bridgeDot{
+  fill: rgba(120,180,255,0.85);
+}
+
+.letterTile{
+  min-height: 58px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.18);
+  background: rgba(255,255,255,0.06);
+  font-weight: 900;
+  font-size: 20px;
+  letter-spacing: 0.6px;
+  box-shadow: 0 10px 26px rgba(0,0,0,0.16);
+}
+
+.letterTile.sel{
+  background: rgba(120,180,255,0.22);
+  border-color: rgba(120,180,255,0.55);
+  box-shadow: 0 14px 38px rgba(120,180,255,0.14);
+}
+
+.crossHelp{ text-align:center; max-width: 760px; }
+
+.hintReveal{
+  display: inline-block;
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 90, 110, 0.40);
+  background: rgba(255, 90, 110, 0.14);
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.2px;
+}
+
+.hintReveal .ans{
+  display: block;
+  margin-top: 6px;
+  font-size: 22px;
+  font-weight: 900;
+  color: #ffd0d8;
+}
+
+@keyframes pulseWarn{
+  0%,100%{ transform: scale(1); }
+  40%{ transform: scale(1.04); }
+}
+
+.pulseWarn{ animation: pulseWarn 420ms ease-in-out; }
+
+.footer{
+  margin-top: 14px;
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  border-top: 1px solid rgba(255,255,255,0.10);
+  padding-top: 12px;
+}
+
+.kbd{ font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12px; opacity: 0.82; }
+
+/* Accessibility: visible focus */
+button:focus-visible, select:focus-visible, input[type="text"]:focus-visible{
+  outline: 2px solid rgba(120,180,255,0.65);
+  outline-offset: 2px;
+}
+  </style>
+</head>
+<body>
+  <div class="bgLayer" id="bgLayer" aria-hidden="true"></div>
+  <div class="wrap">
+
+    <!-- VIEW 1: MENU -->
+    <div class="card" id="viewMenu">
+      <h1>Mini Drops-like Session (English ↔ Italian)</h1>
+
+      <div class="row" style="margin-top:10px; justify-content:center;">
+        <select id="catSel" title="Category">
+          <option value="all" selected>All categories</option>
+        </select>
+
+        <select id="directionSel" title="Direction">
+          <option value="en_it">EN → IT</option>
+          <option value="it_en">IT → EN</option>
+          <option value="mix" selected>Mixed</option>
+        </select>
+
+        <select id="modeSel" title="Game mode">
+          <option value="mix" selected>Modes: Mixed</option>
+          <option value="mcq">Multiple choice</option>
+          <option value="type">Typing</option>
+          <option value="cross">Crossword</option>
+          <option value="pairs">Match pairs</option>
+          <option value="listen">Listening</option>
+          <option value="tf">True / False</option>
+          <option value="sent">Sentence builder</option>
+        </select>
+      </div>
+
+      <div class="menuActions">
+        <button class="menuBtnLarge menuBtnPrimary" id="menuStartBtn">Start</button>
+        <button class="menuBtnLarge" id="menuSettingsBtn">Settings</button>
+      </div>
+
+      <div class="muted" id="menuStatus" style="margin-top:12px; text-align:center;">
+        Loading…
+      </div>
+    </div>
+
+    <!-- VIEW 2: GAME -->
+    <div class="card" id="viewGame" style="display:none;">
+      <div class="top">
+        <div>
+          <h1>Session</h1>
+          <div class="row">
+            <div class="pill" id="duePill">Due: -</div>
+            <div class="pill" id="streakPill">Streak: 0</div>
+            <div class="pill" id="scorePill">✅ 0 / ❌ 0</div>
+            <div class="pill" id="modePill">Mode: -</div>
+          </div>
+        </div>
+
+        <div class="controls">
+          <button class="smallbtn" id="backToMenuBtn">Back to Menu</button>
+        </div>
+      </div>
+
+      <div class="row" style="margin-top:12px; justify-content:center;">
+        <div class="ring" aria-label="Session accuracy">
+          <svg viewBox="0 0 36 36" class="ringSvg">
+            <path class="ringBg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+            <path class="ringFg" id="ringPath" stroke-dasharray="0, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831" />
+          </svg>
+          <div class="ringText" id="ringText">0%</div>
+        </div>
+        <div class="muted" id="hint" style="flex-basis:100%; text-align:center;">Press Start in Menu.</div>
+      </div>
+
+      <div class="card promptCard center vspace">
+        <div class="big" id="prompt">Press Start</div>
+        <div class="sub" id="subline"></div>
+        <div id="stage"></div>
+      </div>
+
+      <div class="footer">
+        <div class="muted kbd">Keys: 1–4 choose (MCQ/Listening) • Enter submit (Typing) • Esc pause/resume</div>
+        <div class="muted">Progress is saved in your browser.</div>
+      </div>
+    </div>
+
+    <!-- VIEW 3: SETTINGS -->
+    <div class="card" id="viewSettings" style="display:none;">
+      <h1>Settings</h1>
+
+      <div class="row" style="margin-top:12px; justify-content:center;">
+        <button class="smallbtn" id="themeBtn" title="Toggle theme">Theme: Dark</button>
+        <button class="smallbtn" id="autoListenBtn" title="Listening: auto-play question audio">Listening: Manual</button>
+      </div>
+
+      <div class="row" style="margin-top:12px; justify-content:center;">
+        <button class="smallbtn danger" id="resetBtn">Reset Progress</button>
+        <button class="smallbtn" id="settingsBackBtn">Back</button>
+      </div>
+
+      <div class="muted" style="margin-top:12px; text-align:center;">
+        Tip: open via Live Server for words.json to load.
+      </div>
+    </div>
+
+  </div>
+
+<script>
+
+// Minimal fallback pool so the game can run even if words.json cannot be fetched.
+const FALLBACK_WORDS = [
+  { en: "house", it: "la casa", cat: "home" },
+  { en: "car", it: "la macchina", cat: "transport" },
+  { en: "water", it: "l'acqua", cat: "food" },
+  { en: "bread", it: "il pane", cat: "food" },
+  { en: "to go", it: "andare", cat: "verbs" },
+  { en: "to eat", it: "mangiare", cat: "verbs" },
+  { en: "good", it: "buono", cat: "adjectives" },
+  { en: "bad", it: "cattivo", cat: "adjectives" },
+  { en: "today", it: "oggi", cat: "time" },
+  { en: "tomorrow", it: "domani", cat: "time" },
+];
+
+async function loadWordPool(){
+  // If you open index.html via file://, Safari often blocks fetch().
+  // Use a local server (VS Code Live Server / python -m http.server).
+  const controller = new AbortController();
+  const t = setTimeout(() => controller.abort(), 8000);
+
+  try{
+    const res = await fetch("./words.json", { cache: "no-store", signal: controller.signal });
+    if (!res.ok) throw new Error("Failed to load words.json: " + res.status);
+    const data = await res.json();
+    if (!data || !Array.isArray(data.cards)) throw new Error("words.json missing `cards` array");
+    return data.cards;
+  } catch (e){
+    console.warn("words.json load failed; using FALLBACK_WORDS", e);
+    if (menuStatusEl){
+      menuStatusEl.textContent =
+        "Could not load words.json — using fallback words. Open via Live Server / http:// to use the full pool.";
+    }
+    return FALLBACK_WORDS;
+  } finally {
+    clearTimeout(t);
+  }
+}
+
+function stripItalianArticle(it){
+  const s = normalizeAnswer(it);
+  return s.replace(/^(l'|lo |la |il |i |gli |le )/, "").trim();
+}
+
+function stripEnglishArticle(en){
+  const s = normalizeAnswer(en);
+  return s.replace(/^(the |a |an )/, "").trim();
+}
+
+function isKnown(id){
+  return !!(state && state.known && state.known[id]);
+}
+
+function markKnown(id, yes){
+  if (!state.known) state.known = {};
+  if (yes) state.known[id] = 1;
+  else delete state.known[id];
+}
+
+function showIntroPopup(card, onDone){
+  const q = card.en;
+  const a = card.it;
+
+  const overlay = document.createElement("div");
+  overlay.className = "introOverlay";
+
+  const modal = document.createElement("div");
+  modal.className = "introModal popIn";
+
+  const title = document.createElement("div");
+  title.className = "introTitle";
+  title.textContent = "New word";
+
+  const w1 = document.createElement("div");
+  w1.className = "introWord";
+  w1.textContent = q;
+
+  const arrow = document.createElement("div");
+  arrow.className = "introArrow";
+  arrow.textContent = "↔";
+
+  const w2 = document.createElement("div");
+  w2.className = "introWord";
+  w2.textContent = a;
+
+  const sub = document.createElement("div");
+  sub.className = "introSub";
+  sub.textContent = "Do you already know it?";
+
+  const btns = document.createElement("div");
+  btns.className = "introBtns";
+
+  const knowBtn = document.createElement("button");
+  knowBtn.className = "smallbtn";
+  knowBtn.textContent = "I know it";
+
+  const learnBtn = document.createElement("button");
+  learnBtn.className = "smallbtn ok";
+  learnBtn.textContent = "Learn it";
+
+  const laterBtn = document.createElement("button");
+  laterBtn.className = "smallbtn";
+  laterBtn.textContent = "Later";
+
+  function close(){ overlay.remove(); }
+
+  knowBtn.addEventListener("click", () => {
+    const cs = state.cards[card.id];
+    markKnown(card.id, true);
+    // Keep it OUT of exercises by leaving introduced=false.
+    cs.introNextAt = nowMs() + 21 * 24 * 60 * 60 * 1000; // show far less often
+    saveState(state);
+    close();
+    onDone();
+  });
+
+  learnBtn.addEventListener("click", () => {
+    const cs = state.cards[card.id];
+    cs.introduced = true; // now it can appear in games
+    cs.introNextAt = 0;
+    cs.dueAt = 0;         // make it available soon
+    markKnown(card.id, false);
+    saveState(state);
+    close();
+    onDone();
+  });
+
+  laterBtn.addEventListener("click", () => {
+    const cs = state.cards[card.id];
+    cs.introNextAt = nowMs() + 2 * 60 * 1000; // remind again soon
+    saveState(state);
+    close();
+    onDone();
+  });
+
+  overlay.addEventListener("click", (e) => {
+    if (e.target === overlay) laterBtn.click();
+  });
+
+  btns.appendChild(knowBtn);
+  btns.appendChild(learnBtn);
+  btns.appendChild(laterBtn);
+
+  modal.appendChild(title);
+  modal.appendChild(w1);
+  modal.appendChild(arrow);
+  modal.appendChild(w2);
+  modal.appendChild(sub);
+  modal.appendChild(btns);
+  overlay.appendChild(modal);
+
+  document.body.appendChild(overlay);
+}
+
+function maybeShowNewWordPopup(){
+  const unintro = getUnintroducedCards();
+  if (!unintro.length) return false;
+
+  const introducedCount = getActiveCards().length;
+  const p = introducedCount === 0 ? 1.0 : 0.35; // frequent
+
+  if (Math.random() > p) return false;
+
+  const nonKnown = unintro.filter(c => !isKnown(c.id));
+  const pool = nonKnown.length ? nonKnown : unintro;
+  const card = pool[Math.floor(Math.random() * pool.length)];
+
+  showIntroPopup(card, () => {
+    renderHeader();
+    setTimeout(nextRound, 120);
+  });
+
+  return true;
+}
+
+function expandCards(base){
+  // Generate variants to exceed 500 entries while keeping usefulness.
+  // Variants:
+  // 1) original
+  // 2) Italian without article (helps typing)
+  // 3) English with "the ..." for nouns (helps recognition)
+  // 4) For verbs: remove leading "to " in English.
+  const out = [];
+  const seen = new Set();
+
+    function add(en, it, cat){
+    const key = normalizeAnswer(en) + "|" + normalizeAnswer(it) + "|" + (cat || "");
+    if (seen.has(key)) return;
+    seen.add(key);
+    out.push({ en, it, cat });
+  }
+
+  for (const c of base){
+    add(c.en, c.it, c.cat);
+
+    // variant: remove Italian article when present
+    const itNoArt = stripItalianArticle(c.it);
+    if (itNoArt !== normalizeAnswer(c.it)){
+      add(c.en, itNoArt, c.cat);
+    }
+
+    // variant: add "the ..." (only if not already)
+    const enNorm = normalizeAnswer(c.en);
+    if (!enNorm.startsWith("to ") && !enNorm.startsWith("the ")){
+      add("the " + c.en, c.it, c.cat);
+      if (itNoArt !== normalizeAnswer(c.it)) add("the " + c.en, itNoArt, c.cat);
+    }
+
+    // verb variant: remove "to "
+    if (enNorm.startsWith("to ")){
+      const bare = c.en.replace(/^to\s+/i, "");
+      add(bare, c.it, c.cat);
+    }
+  }
+
+  // Ensure minimum 500 by cycling additional meaningful context variants
+  let i = 0;
+  while (out.length < 520 && i < out.length){
+    const c = out[i];
+    add("I want " + c.en, "voglio " + stripItalianArticle(c.it), c.cat || "phrases");
+    i++;
+  }
+
+    // Assign stable IDs
+  return out.map((c, idx) => ({ id: "c" + (idx + 1), en: c.en, it: c.it, cat: c.cat || "misc" }));
+}
+
+async function initApp(){
+  // Show loading UI
+  document.getElementById("prompt").textContent = "Loading words…";
+  document.getElementById("hint").textContent = "Please wait.";
+  if (menuStatusEl) menuStatusEl.textContent = "Loading word pool…";
+  if (catSel) { catSel.innerHTML = '<option value="all">Loading…</option>'; catSel.disabled = true; }
+  if (directionSel) directionSel.disabled = true;
+  if (modeSel) modeSel.disabled = true;
+  if (menuStartBtn) menuStartBtn.disabled = true;
+
+  const baseCards = await loadWordPool();       // {en,it,cat}[]
+  PACK.cards = expandCards(baseCards);          // if you still want expansion to 500+
+  await loadSentencePack();
+
+  // Important: storage key depends on PACK.id; if you want the state tied to the JSON version,
+  // include a version string in PACK.id (or read from words.json meta).
+  STORAGE_KEY = "mini_drops_srs_" + PACK.id;
+
+  // Rebuild state if needed
+  state = loadState() || initialState();
+  saveState(state);
+
+  populateCategories();
+  renderHeader();
+  if (catSel) catSel.disabled = false;
+  if (directionSel) directionSel.disabled = false;
+  if (modeSel) modeSel.disabled = false;
+  if (menuStartBtn) menuStartBtn.disabled = false;
+  if (menuStatusEl && !menuStatusEl.textContent.includes("fallback")) menuStatusEl.textContent = "Ready.";
+  document.getElementById("prompt").textContent = "Press Start";
+  document.getElementById("hint").textContent = "Choose direction/mode and press Start.";
+  appReady = true;
+  showView("menu");
+}
+
+let PACK = {
+  id: "pack_en_it_json_v1",
+  name: "EN ↔ IT (JSON)",
+  cards: []
+};
+let appReady = false;
+
+// ---------- Utilities ----------
+const MCQ_CHOICES = 4;
+let STORAGE_KEY = "mini_drops_srs_" + PACK.id;
+
+function nowMs(){ return Date.now(); }
+function clamp(x,a,b){ return Math.max(a, Math.min(b, x)); }
+function shuffle(arr){
+  const a = arr.slice();
+  for (let i=a.length-1;i>0;i--){
+    const j = Math.floor(Math.random()*(i+1));
+    [a[i],a[j]]=[a[j],a[i]];
+  }
+  return a;
+}
+function sampleDistinct(arr, n, pred = () => true){
+  const pool = arr.filter(pred);
+  return shuffle(pool).slice(0, n);
+}
+function normalizeAnswer(s){
+  return s.trim().toLowerCase()
+    .replace(/[’']/g,"'") // unify apostrophes
+    .replace(/\s+/g," ");
+}
+
+function levenshtein(a, b){
+  if (a === b) return 0;
+  const al = a.length, bl = b.length;
+  if (al === 0) return bl;
+  if (bl === 0) return al;
+
+  let prev = new Array(bl + 1);
+  let cur = new Array(bl + 1);
+  for (let j=0;j<=bl;j++) prev[j] = j;
+
+  for (let i=1;i<=al;i++){
+    cur[0] = i;
+    const ca = a.charCodeAt(i-1);
+    for (let j=1;j<=bl;j++){
+      const cost = (ca === b.charCodeAt(j-1)) ? 0 : 1;
+      cur[j] = Math.min(prev[j] + 1, cur[j-1] + 1, prev[j-1] + cost);
+    }
+    const tmp = prev; prev = cur; cur = tmp;
+  }
+  return prev[bl];
+}
+
+function isTypoClose(user, gold){
+  const g = gold;
+  const u = user;
+  const L = Math.max(1, g.length);
+  const allowed = Math.max(1, Math.ceil(L * 0.10));
+  return levenshtein(u, g) <= allowed;
+}
+
+function escapeHtml(str){
+  return String(str)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/\"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+// ---------- SRS ----------
+function loadState(){
+  const raw = localStorage.getItem(STORAGE_KEY);
+  if (!raw) return null;
+  try { return JSON.parse(raw); } catch { return null; }
+}
+function saveState(state){
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+}
+function initialState(){
+  const s = { packId: PACK.id, createdAt: nowMs(), cards: {}, known: {}, stats: { correct: 0, wrong: 0, typo: 0 } };
+  for (const c of PACK.cards){
+    s.cards[c.id] = { ease: 2.5, intervalDays: 0, dueAt: 0, reps: 0, lapses: 0, introduced: false, introNextAt: 0 };
+  }
+  return s;
+}
+/**
+ * quality: 0 wrong, 2 good
+ */
+function updateSrs(cardState, quality){
+  if (quality === 0){
+    cardState.lapses += 1;
+    cardState.reps = Math.max(0, cardState.reps - 1);
+    cardState.ease = clamp(cardState.ease - 0.2, 1.3, 3.0);
+    cardState.intervalDays = 0;
+    cardState.dueAt = nowMs() + 10 * 1000; // quick retry in-session
+    return;
+  }
+  cardState.reps += 1;
+  cardState.ease = clamp(cardState.ease + 0.05, 1.3, 3.0);
+  if (cardState.intervalDays === 0) cardState.intervalDays = 1;
+  else if (cardState.intervalDays === 1) cardState.intervalDays = 3;
+  else cardState.intervalDays = Math.round(cardState.intervalDays * cardState.ease);
+  const jitter = (Math.random()*0.2 + 0.9);
+  cardState.dueAt = nowMs() + cardState.intervalDays*24*60*60*1000*jitter;
+}
+
+let state = null; // initialized after words.json loads
+
+function getDueCards(){
+  if (!state) return [];
+  const t = nowMs();
+  return getActiveCards().filter(c => (state.cards[c.id]?.dueAt ?? 0) <= t);
+}
+
+function pickNextCard(){
+  const allActive = getActiveCards ? getActiveCards() : PACK.cards;
+  if (!allActive.length) return null;
+
+  const hasSeen = session && session.running && session.seenIds && session.seenIds.size > 0;
+  const pool = hasSeen ? allActive.filter(c => !session.seenIds.has(c.id)) : allActive;
+  const activePool = pool.length ? pool : allActive;
+
+  const dueAll = getDueCards();
+  const dueSet = new Set(dueAll.map(c => c.id));
+  const due = activePool.filter(c => dueSet.has(c.id));
+
+  if (due.length === 0){
+    const sorted = activePool.slice().sort((a,b) =>
+  (state?.cards?.[a.id]?.reps ?? 0) - (state?.cards?.[b.id]?.reps ?? 0)
+);
+const minReps = (state?.cards?.[sorted[0].id]?.reps ?? 0);
+const group = sorted.filter(c => (state?.cards?.[c.id]?.reps ?? 0) === minReps);
+return group[Math.floor(Math.random() * group.length)];
+  }
+
+  const t = nowMs();
+  const scored = due.map(c => {
+    const cs = state?.cards?.[c.id] || { dueAt: 0, lapses: 0 };
+    const overdue = Math.max(0, t - (cs.dueAt || 0));
+    const w = 1 + Math.min(300000, overdue) / 20000 + (cs.lapses || 0) * 0.25;
+    return { c, w };
+  });
+
+  scored.sort((a,b) => b.w - a.w);
+  const top = scored.slice(0, Math.min(20, scored.length));
+
+  const total = top.reduce((s,x) => s + x.w, 0);
+  let r = Math.random() * total;
+  for (const x of top){
+    r -= x.w;
+    if (r <= 0) return x.c;
+  }
+  return top[top.length - 1].c;
+}
+
+// ---------- UI elements ----------
+const promptEl = document.getElementById("prompt");
+const sublineEl = document.getElementById("subline");
+const stageEl = document.getElementById("stage");
+const menuStatusEl = document.getElementById("menuStatus");
+
+// ---------- Views ----------
+const viewMenu = document.getElementById("viewMenu");
+const viewGame = document.getElementById("viewGame");
+const viewSettings = document.getElementById("viewSettings");
+
+function showView(name){
+  if (viewMenu) viewMenu.style.display = (name === "menu") ? "" : "none";
+  if (viewGame) viewGame.style.display = (name === "game") ? "" : "none";
+  if (viewSettings) viewSettings.style.display = (name === "settings") ? "" : "none";
+}
+
+// Menu navigation buttons
+const menuStartBtn = document.getElementById("menuStartBtn");
+const menuSettingsBtn = document.getElementById("menuSettingsBtn");
+const backToMenuBtn = document.getElementById("backToMenuBtn");
+const settingsBackBtn = document.getElementById("settingsBackBtn");
+
+menuStartBtn?.addEventListener("click", () => {
+  showView("game");
+  startOrResume();
+});
+
+menuSettingsBtn?.addEventListener("click", () => {
+  showView("settings");
+});
+
+backToMenuBtn?.addEventListener("click", () => {
+  pauseSession();
+  showView("menu");
+});
+
+settingsBackBtn?.addEventListener("click", () => {
+  showView("menu");
+});
+
+const duePill = document.getElementById("duePill");
+const streakPill = document.getElementById("streakPill");
+const scorePill = document.getElementById("scorePill");
+const modePill = document.getElementById("modePill");
+
+const hintEl = document.getElementById("hint");
+const bgLayer = document.getElementById("bgLayer");
+let orbs = [];
+let bgLast = Date.now();
+
+function spawnOrb(boost=1){
+  if (!bgLayer) return;
+  const el = document.createElement("div");
+  el.className = "orb";
+
+  // Random color per orb
+  const hue = Math.floor(Math.random()*360);
+  const c2 = `hsla(${hue}, 92%, 70%, 0.40)`;
+  const g1 = `hsla(${hue}, 92%, 62%, 0.22)`;
+  const g2 = `hsla(${hue}, 92%, 62%, 0.10)`;
+  el.style.setProperty('--orbC2', c2);
+  el.style.setProperty('--orbGlow', g1);
+  el.style.setProperty('--orbGlow2', g2);
+
+  const r = 24 + Math.random()*34; // bigger orbs
+  const w = window.innerWidth;
+  const h = window.innerHeight;
+
+  const x = 30 + Math.random()*(w-60);
+  const y = 30 + Math.random()*(h-60);
+
+  const speed = (85 + Math.random()*165) * boost; // faster/more motion
+  const ang = Math.random()*Math.PI*2;
+  const vx = Math.cos(ang)*speed;
+  const vy = Math.sin(ang)*speed;
+
+  el.style.width = `${r*2}px`;
+  el.style.height = `${r*2}px`;
+  bgLayer.appendChild(el);
+
+  orbs.push({el,x,y,vx,vy,r,alpha:0,life:1});
+  if (orbs.length > 14){
+    const old = orbs.shift();
+    old.el.remove();
+  }
+}
+
+function accelOrbs(mult){
+  for (const o of orbs){
+    o.vx *= mult;
+    o.vy *= mult;
+    o.life = Math.min(1, o.life + 0.22);
+  }
+}
+
+function clearOrbs(){
+  for (const o of orbs) o.el.remove();
+  orbs = [];
+}
+
+function bgOnCorrect(count = 1){
+  const boost = 1 + Math.min(1.2, (session?.streak ?? 0) * 0.05);
+  const n = Math.max(1, Math.min(6, Math.floor(count)));
+  for (let i = 0; i < n; i++){
+    // slight variation so the 3-orb burst looks natural
+    spawnOrb(boost * (0.92 + Math.random() * 0.18));
+  }
+  accelOrbs(1.18);
+}
+
+function bgOnWrong(){
+  clearOrbs();
+}
+
+function bgTick(){
+  const t = Date.now();
+  const dt = Math.min(0.05, (t - bgLast)/1000);
+  bgLast = t;
+
+  const w = window.innerWidth;
+  const h = window.innerHeight;
+
+  const friction = 0.9965; // slower slowdown
+
+  for (let i=orbs.length-1;i>=0;i--){
+    const o = orbs[i];
+
+    o.x += o.vx*dt;
+    o.y += o.vy*dt;
+
+    if (o.x < o.r){ o.x = o.r; o.vx = Math.abs(o.vx); }
+    if (o.x > w-o.r){ o.x = w-o.r; o.vx = -Math.abs(o.vx); }
+    if (o.y < o.r){ o.y = o.r; o.vy = Math.abs(o.vy); }
+    if (o.y > h-o.r){ o.y = h-o.r; o.vy = -Math.abs(o.vy); }
+
+    o.vx *= Math.pow(friction, 60*dt);
+    o.vy *= Math.pow(friction, 60*dt);
+
+    o.alpha = Math.min(0.95, o.alpha + 1.8*dt);
+    // Much slower life decay
+    o.life -= 0.006*dt;
+
+    const sp = Math.hypot(o.vx, o.vy);
+    // Fade out gently when nearly stopped
+    if (sp < 18) o.life -= 0.03*dt;
+
+    const a = Math.max(0, Math.min(1, o.alpha * Math.max(0, o.life)));
+    o.el.style.opacity = String(a);
+    o.el.style.left = `${o.x}px`;
+    o.el.style.top = `${o.y}px`;
+
+    if (o.life <= 0.02){
+      o.el.remove();
+      orbs.splice(i,1);
+    }
+  }
+
+  requestAnimationFrame(bgTick);
+}
+requestAnimationFrame(bgTick);
+
+const directionSel = document.getElementById("directionSel");
+const modeSel = document.getElementById("modeSel");
+
+const themeBtn = document.getElementById("themeBtn");
+const THEME_KEY = "mini_drops_theme";
+
+const autoListenBtn = document.getElementById("autoListenBtn");
+const AUTO_LISTEN_KEY = "mini_drops_auto_listen";
+
+function getAutoListen(){
+  return localStorage.getItem(AUTO_LISTEN_KEY) === "1";
+}
+function setAutoListen(v){
+  localStorage.setItem(AUTO_LISTEN_KEY, v ? "1" : "0");
+  if (autoListenBtn) autoListenBtn.textContent = v ? "Listening: Auto" : "Listening: Manual";
+}
+
+(function initAutoListen(){
+  setAutoListen(getAutoListen()); // default false if not set
+  if (autoListenBtn){
+    autoListenBtn.addEventListener("click", () => setAutoListen(!getAutoListen()));
+  }
+})();
+
+function applyTheme(t){
+  document.body.dataset.theme = t;
+  if (themeBtn) themeBtn.textContent = `Theme: ${t === "light" ? "Light" : "Dark"}`;
+  localStorage.setItem(THEME_KEY, t);
+}
+
+(function initTheme(){
+  const saved = localStorage.getItem(THEME_KEY);
+  applyTheme(saved === "light" ? "light" : "dark"); // default dark
+  if (themeBtn){
+    themeBtn.addEventListener("click", () => {
+      const cur = document.body.dataset.theme === "light" ? "light" : "dark";
+      applyTheme(cur === "light" ? "dark" : "light");
+    });
+  }
+})();
+
+const catSel = document.getElementById("catSel");
+const CAT_KEY = "mini_drops_cat_" + PACK.id;
+
+function formatCategoryLabel(cat){
+  return cat.replace(/_/g, " ").replace(/\b\w/g, m => m.toUpperCase());
+}
+
+function getSelectedCategory(){
+  return catSel ? (catSel.value || "all") : "all";
+}
+
+function getActiveCards(){
+  const sel = getSelectedCategory();
+  const pool = (sel === "all") ? PACK.cards : PACK.cards.filter(c => c.cat === sel);
+  // Only introduced words are used in exercises
+  return pool.filter(c => state?.cards?.[c.id]?.introduced);
+}
+
+function getUnintroducedCards(){
+  const sel = getSelectedCategory();
+  const pool = (sel === "all") ? PACK.cards : PACK.cards.filter(c => c.cat === sel);
+  const t = nowMs();
+  return pool.filter(c => {
+    const cs = state?.cards?.[c.id];
+    if (!cs) return false;
+    if (cs.introduced) return false;
+    return (cs.introNextAt ?? 0) <= t;
+  });
+}
+
+function populateCategories(){
+  if (!catSel) return;
+  const cats = [...new Set(PACK.cards.map(c => c.cat).filter(Boolean))].sort();
+
+  catSel.innerHTML = "";
+  const optAll = document.createElement("option");
+  optAll.value = "all";
+  optAll.textContent = "All categories";
+  catSel.appendChild(optAll);
+
+  for (const c of cats){
+    const opt = document.createElement("option");
+    opt.value = c;
+    opt.textContent = formatCategoryLabel(c);
+    catSel.appendChild(opt);
+  }
+
+  catSel.value = localStorage.getItem(CAT_KEY) || "all";
+
+  catSel.addEventListener("change", () => {
+    localStorage.setItem(CAT_KEY, catSel.value);
+    renderHeader();          // refresh Due/Status immediately
+    if (session.running) nextRound();
+  });
+}
+
+document.getElementById("resetBtn").addEventListener("click", () => {
+  localStorage.removeItem(STORAGE_KEY);
+  state = initialState();
+  saveState(state);
+  resetRun();
+  promptEl.textContent = "Progress reset. Press Start.";
+  sublineEl.textContent = "";
+  stageEl.innerHTML = "";
+  hintEl.textContent = "Choose a mode and press Start.";
+});
+
+// ---------- Game engine ----------
+const MODES = ["mcq","type","cross","pairs","listen","tf","sent"];
+
+let session = {
+  running:false,
+  locked:false,
+  streak:0,
+  current:null,        // { card, dir, question, answer, mode }
+  modeLabel:"",
+  // for pairs mode
+  pairs:null,
+  selectedPairIndex:null,
+  wrongItems: [],
+  // anti-repeat memory for the current continuous run
+  seenIds: new Set()
+};
+
+function renderHeader(){
+  streakPill.textContent = `Streak: ${session.streak}`;
+
+  const c = state?.stats?.correct ?? 0;
+  const w = state?.stats?.wrong ?? 0;
+  scorePill.textContent = `✅ ${c} / ❌ ${w}`;
+
+  duePill.textContent = `Due: ${getDueCards().length}`;
+  modePill.textContent = `Mode: ${session.modeLabel || "-"}`;
+  updateRingAndDue();
+}
+
+let lastDueCount = null;
+
+function updateRingAndDue(){
+  const c = state?.stats?.correct ?? 0;
+  const w = state?.stats?.wrong ?? 0;
+  const total = c + w;
+  const acc = total ? Math.round((c / total) * 100) : 0;
+
+  const ringPath = document.getElementById("ringPath");
+  const ringText = document.getElementById("ringText");
+  if (ringPath) ringPath.setAttribute("stroke-dasharray", `${acc}, 100`);
+  if (ringText) ringText.textContent = `${acc}%`;
+
+  const due = getDueCards().length;
+  if (lastDueCount !== null && due !== lastDueCount){
+    duePill.classList.remove("bump");
+    void duePill.offsetWidth;
+    duePill.classList.add("bump");
+  }
+  lastDueCount = due;
+}
+
+function chooseDirection(){
+  const v = directionSel.value;
+  if (v === "mix") return Math.random() < 0.5 ? "en_it" : "it_en";
+  return v;
+}
+function directionLabels(dir){
+  return dir === "en_it" ? ["English","Italian"] : ["Italian","English"];
+}
+function buildQA(card, dir){
+  return dir === "en_it" ? { q: card.en, a: card.it } : { q: card.it, a: card.en };
+}
+function pickMode(){
+  const v = modeSel.value;
+  if (v === "mix") return MODES[Math.floor(Math.random()*MODES.length)];
+  return v;
+}
+function setModeLabel(mode, dir){
+  const [from,to] = directionLabels(dir);
+  const name = ({
+    mcq: "Multiple choice",
+    type: "Typing",
+    cross: "Connect letters",
+    pairs: "Match pairs",
+    listen: "Listening",
+    tf: "True / False",
+    sent: "Sentence builder",
+  })[mode] || mode;
+  session.modeLabel = `${name} • ${from} → ${to}`;
+}
+
+function startOrResume(){
+  if (!appReady){
+    hintEl.textContent = "Still loading words… please wait.";
+    return;
+  }
+  if (session.running) return;
+  session.running = true;
+  session.locked = false;
+
+  if (!session.current){
+    session.streak = 0;
+    session.selectedPairIndex = null;
+    session.pairs = null;
+    session.wrongItems = [];
+    session.seenIds = new Set();
+    renderHeader();
+    nextRound();
+  } else {
+    renderHeader();
+    hintEl.textContent = "Resumed.";
+  }
+}
+
+function pauseSession(){
+  if (!session.running) return;
+  session.running = false;
+  session.locked = false;
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  renderHeader();
+  hintEl.textContent = "Paused. Press Start to resume.";
+}
+
+function resetRun(){
+  session.running = false;
+  session.locked = false;
+  session.streak = 0;
+  session.current = null;
+  session.modeLabel = "";
+  session.pairs = null;
+  session.selectedPairIndex = null;
+  session.wrongItems = [];
+  session.seenIds = new Set();
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  renderHeader();
+}
+
+function grade(correct, correctAnswerText){
+  const cs = state.cards[session.current.card.id];
+  if (session.seenIds) session.seenIds.add(session.current.card.id);
+
+  if (correct){
+    state.stats.correct += 1;
+    session.streak += 1;
+    updateSrs(cs, 2);
+    bgOnCorrect();
+    if (hintEl.textContent.trim() === "" && hintEl.children.length === 0) hintEl.textContent = "Correct.";
+    hintEl.classList.remove("pulseWarn");
+    stageEl.classList.remove("shake");
+  } else {
+    state.stats.wrong += 1;
+    session.streak = 0;
+    updateSrs(cs, 0);
+    bgOnWrong();
+
+    const cid = session.current.card.id;
+    if (!session.wrongItems.some(x => x.id === cid)){
+      session.wrongItems.unshift({ id: cid, prompt: session.current.question, correct: correctAnswerText });
+      if (session.wrongItems.length > 25) session.wrongItems.length = 25;
+    }
+    hintEl.innerHTML = `<span class="hintReveal pulseWarn">Wrong. Correct answer:<span class="ans">${escapeHtml(correctAnswerText)}</span></span>`;
+    stageEl.classList.remove("shake");
+    void stageEl.offsetWidth;   // restart animation
+    stageEl.classList.add("shake");
+  }
+  saveState(state);
+  renderHeader();
+}
+
+function nextRound(){
+  if (!session.running) return;
+  session.locked = false;
+
+  const mode = pickMode();
+  const dir = chooseDirection();
+
+  // Frequent new-word pop-up (new words are not used in games until introduced)
+  if (maybeShowNewWordPopup()) return;
+
+  // If no introduced words exist yet, force an intro popup
+  if (getActiveCards().length === 0){
+    const u = getUnintroducedCards();
+    if (u.length){
+      showIntroPopup(u[0], () => { renderHeader(); setTimeout(nextRound, 120); });
+    } else {
+      hintEl.textContent = "No words available in this category.";
+    }
+    return;
+  }
+
+  if (mode === "pairs"){
+    renderPairsRound(dir);
+    return;
+  }
+
+  const card = pickNextCard();
+
+  if (!card){
+    if (!maybeShowNewWordPopup()) hintEl.textContent = "No available introduced cards. Introduce new words first.";
+    return;
+  }
+
+  const { q, a } = buildQA(card, dir);
+  session.current = { card, dir, mode, question: q, answer: a };
+  setModeLabel(mode, dir);
+
+  promptEl.textContent = q;
+  sublineEl.textContent = `Answer in ${directionLabels(dir)[1]}`;
+  stageEl.innerHTML = "";
+
+  if (mode === "mcq") renderMCQ(card, dir);
+  else if (mode === "type") renderTyping(card, dir);
+  else if (mode === "cross") renderCrossword(card, dir);
+  else if (mode === "listen") renderListening(card, dir);
+  else if (mode === "tf") renderTrueFalse(card, dir);
+  else if (mode === "sent") renderSentenceMode(dir);
+}
+
+// ---------- Mode: Multiple choice ----------
+function renderMCQ(card, dir){
+  const { a } = buildQA(card, dir);
+  const distract = sampleDistinct(getActiveCards(), MCQ_CHOICES-1, c => c.id !== card.id);
+  const options = shuffle([card, ...distract]).map(c => {
+    const ans = buildQA(c, dir).a;
+    return { id: c.id, text: ans, correct: c.id === card.id };
+  });
+
+  const wrap = document.createElement("div");
+  wrap.className = "answers";
+
+  options.forEach((opt, idx) => {
+    const btn = document.createElement("button");
+    btn.textContent = `${idx+1}. ${opt.text}`;
+    btn.addEventListener("click", () => {
+      if (session.locked) return;
+      session.locked = true;
+
+      // reveal
+      const buttons = [...wrap.querySelectorAll("button")];
+      options.forEach((o,i) => { if (o.correct) buttons[i].classList.add("ok"); });
+      if (!opt.correct) buttons[idx].classList.add("bad");
+      if (opt.correct) buttons[idx].classList.add("glowOk");
+
+      grade(opt.correct, a);
+      setTimeout(nextRound, opt.correct ? 650 : 1400);
+    });
+    wrap.appendChild(btn);
+  });
+
+  hintEl.textContent = "Tap the correct translation.";
+  stageEl.appendChild(wrap);
+}
+
+// ---------- Mode: Typing ----------
+function renderTyping(card, dir){
+  const { a } = buildQA(card, dir);
+  const box = document.createElement("div");
+  box.className = "row";
+
+  const input = document.createElement("input");
+  input.type = "text";
+  input.placeholder = "Type the answer and press Enter";
+  input.style.flex = "1";
+
+  const submit = document.createElement("button");
+  submit.className = "smallbtn";
+  submit.textContent = "Submit";
+
+  const skip = document.createElement("button");
+  skip.className = "smallbtn";
+  skip.textContent = "I don't know";
+
+  function evaluate(){
+    if (session.locked) return;
+    session.locked = true;
+
+    const user0 = normalizeAnswer(input.value);
+    const gold0 = normalizeAnswer(a);
+
+    let ok = (user0 === gold0);
+    let articleAccepted = false;
+    let typoAccepted = false;
+
+    if (!ok && dir === "en_it"){
+      const us = stripItalianArticle(user0);
+      const gs = stripItalianArticle(gold0);
+      if (us === gs){ ok = true; articleAccepted = true; }
+      else if (isTypoClose(us.replace(/\s+/g,""), gs.replace(/\s+/g,""))){ ok = true; typoAccepted = true; }
+    }
+
+    if (!ok && dir === "it_en"){
+      const us = stripEnglishArticle(user0);
+      const gs = stripEnglishArticle(gold0);
+      if (us === gs){ ok = true; articleAccepted = true; }
+      else if (isTypoClose(us.replace(/\s+/g,""), gs.replace(/\s+/g,""))){ ok = true; typoAccepted = true; }
+    }
+
+    if (!ok){
+     const ur = user0.replace(/\s+/g,"");
+      const gr = gold0.replace(/\s+/g,"");
+      if (isTypoClose(ur, gr)){ ok = true; typoAccepted = true; }
+    }
+
+    submit.classList.add(ok ? "ok" : "bad");
+
+    if (ok && typoAccepted){
+      state.stats.typo = (state.stats.typo ?? 0) + 1;
+      hintEl.innerHTML = `<span class="hintReveal pulseWarn" style="border-color: rgba(120,180,255,0.55); background: rgba(120,180,255,0.14);">Typo detected — counted as correct.<span class="ans" style="color: #d8e7ff;">Correct: ${escapeHtml(a)}</span></span>`;
+      saveState(state);
+    } else if (ok && articleAccepted){
+      hintEl.textContent = (dir === "en_it") ? "Correct. Italian article accepted." : "Correct. English article accepted.";
+    }
+
+    grade(ok, a);
+    // Advance automatically like other modes
+    setTimeout(nextRound, ok ? 800 : 1600);
+  }
+
+  submit.addEventListener("click", evaluate);
+  skip.addEventListener("click", () => {
+    if (session.locked) return;
+    session.locked = true;
+    grade(false, a);
+    setTimeout(nextRound, 1500);
+  });
+
+  input.addEventListener("keydown", (e) => {
+    if (e.key === "Enter") evaluate();
+  });
+
+  hintEl.textContent = "Type the translation (Enter to submit).";
+  box.appendChild(input);
+  box.appendChild(submit);
+  box.appendChild(skip);
+  stageEl.appendChild(box);
+
+  setTimeout(() => input.focus(), 0);
+}
+
+// ---------- Mode: Connect letters (Drops-like) ----------
+function renderCrossword(card, dir){
+  const { a } = buildQA(card, dir);
+
+  // Build comparison targets (accept with/without articles in BOTH directions)
+  const goldRaw = a;
+  const goldFull = normalizeAnswer(a);              // keeps spaces
+  const goldWithArtCmp = goldFull.replace(/\s+/g, "");
+
+  const goldNoArt = (dir === "en_it")
+    ? stripItalianArticle(goldFull)
+    : (dir === "it_en")
+      ? stripEnglishArticle(goldFull)
+      : goldFull;
+
+  const goldNoArtCmp = goldNoArt.replace(/\s+/g, "");
+
+  // Use the no-article target for board solvability when it differs.
+  const targetStr = (goldNoArtCmp && goldNoArtCmp !== goldWithArtCmp) ? goldNoArtCmp : goldWithArtCmp;
+
+  const wrap = document.createElement("div");
+  wrap.className = "crossWrap";
+
+  const word = document.createElement("div");
+  word.className = "crossWord";
+  word.textContent = "";
+
+  const board = document.createElement("div");
+  board.className = "board";
+
+  // Bridge overlay (lines connecting selected tiles)
+  const svgNS = "http://www.w3.org/2000/svg";
+  const bridgeSvg = document.createElementNS(svgNS, "svg");
+  bridgeSvg.setAttribute("class", "bridgeSvg");
+  bridgeSvg.setAttribute("viewBox", "0 0 100 100");
+
+  const bridgePath = document.createElementNS(svgNS, "path");
+  bridgePath.setAttribute("class", "bridgeLine");
+  bridgeSvg.appendChild(bridgePath);
+
+  board.appendChild(bridgeSvg);
+
+  const actions = document.createElement("div");
+  actions.className = "row";
+
+  const reset = document.createElement("button");
+  reset.className = "smallbtn";
+  reset.textContent = "Clear";
+
+  const back = document.createElement("button");
+  back.className = "smallbtn";
+  back.textContent = "Back";
+
+  const submit = document.createElement("button");
+  submit.className = "smallbtn";
+  submit.textContent = "Submit";
+
+  const giveup = document.createElement("button");
+  giveup.className = "smallbtn";
+  giveup.textContent = "I don't know";
+
+  // Prepare letters: GUARANTEED solvable board.
+  // We place the target string along a valid adjacent path; the rest are distractors.
+  const alphabet = "abcdefghijklmnopqrstuvwxyzàèéìòù'";
+
+  // Use the chosen target for a guaranteed solvable path.
+  const targetLetters = targetStr.split("");
+
+  const GRID_COLS = 6;
+  // Expand rows if needed for long phrases (still reasonable on mobile)
+  const GRID_ROWS = Math.max(4, Math.ceil(Math.min(36, Math.max(24, targetLetters.length + 10)) / GRID_COLS));
+  const GRID_N = GRID_COLS * GRID_ROWS;
+
+  // Update board rows implicitly via number of cells; columns stay 6 from CSS.
+
+  function neighbors(i){
+    const r = Math.floor(i / GRID_COLS);
+    const c = i % GRID_COLS;
+    const out = [];
+    for (let dr=-1; dr<=1; dr++){
+      for (let dc=-1; dc<=1; dc++){
+        if (dr===0 && dc===0) continue;
+        const rr = r + dr;
+        const cc = c + dc;
+        if (rr < 0 || cc < 0 || rr >= GRID_ROWS || cc >= GRID_COLS) continue;
+        out.push(rr * GRID_COLS + cc);
+      }
+    }
+    return out;
+  }
+
+  function buildPath(len){
+    if (len <= 0) return [];
+    if (len > GRID_N) return null;
+
+    // Simple randomized DFS with backtracking to find a self-avoiding path
+    const maxAttempts = 220;
+    for (let attempt=0; attempt<maxAttempts; attempt++){
+      const start = Math.floor(Math.random() * GRID_N);
+      const path = [start];
+      const used = new Set([start]);
+
+      function dfs(){
+        if (path.length === len) return true;
+        const cur = path[path.length - 1];
+        const opts = shuffle(neighbors(cur)).filter(n => !used.has(n));
+        for (const n of opts){
+          used.add(n);
+          path.push(n);
+          if (dfs()) return true;
+          path.pop();
+          used.delete(n);
+        }
+        return false;
+      }
+
+      if (dfs()) return path;
+    }
+    return null;
+  }
+
+  const neededLen = Math.max(1, targetLetters.length);
+  const pathCells = buildPath(neededLen);
+
+  // Fallback: if something went wrong, keep it playable by reducing adjacency constraint to click-only.
+  // (In practice, buildPath should succeed for these grid sizes.)
+
+  // Create the final grid letters
+  const gridLetters = new Array(GRID_N).fill(null);
+  if (pathCells){
+    for (let k=0; k<neededLen; k++){
+      gridLetters[pathCells[k]] = targetLetters[k];
+    }
+  }
+
+  // Fill the rest with distractors (bias toward letters from the target for a Drops-like feel)
+  const targetSet = Array.from(new Set(targetLetters));
+  function randDistractor(){
+    if (Math.random() < 0.45 && targetSet.length) return targetSet[Math.floor(Math.random()*targetSet.length)];
+    return alphabet[Math.floor(Math.random()*alphabet.length)];
+  }
+
+  for (let i=0; i<GRID_N; i++){
+    if (gridLetters[i] == null) gridLetters[i] = randDistractor();
+  }
+
+  const shuffled = gridLetters; // keep name used by the rest of the function
+
+  // State for selection
+  let isDown = false;
+  let path = []; // indices
+  let built = "";
+
+  function idxToRC(i){ return { r: Math.floor(i / GRID_COLS), c: i % GRID_COLS }; }
+  function adjacent(i, j){
+    const a = idxToRC(i), b = idxToRC(j);
+    const dr = Math.abs(a.r - b.r);
+    const dc = Math.abs(a.c - b.c);
+    return (dr <= 1 && dc <= 1 && (dr + dc) > 0);
+  }
+
+  function setBuiltText(){
+    // Show spaces as separators if the original answer had them (best-effort display)
+    word.textContent = built.toUpperCase();
+  }
+
+  function updateBridges(){
+    // Compute in board local coords
+    const br = board.getBoundingClientRect();
+    const pts = [];
+    for (const idx of path){
+      const tile = board.querySelector(`.letterTile[data-i="${idx}"]`);
+      if (!tile) continue;
+      const tr = tile.getBoundingClientRect();
+      const cx = (tr.left + tr.right)/2 - br.left;
+      const cy = (tr.top + tr.bottom)/2 - br.top;
+      pts.push([cx, cy]);
+    }
+
+    // Set viewBox to board pixel size so points match directly
+    const w = Math.max(1, br.width);
+    const h = Math.max(1, br.height);
+    bridgeSvg.setAttribute('viewBox', `0 0 ${w} ${h}`);
+
+    // Smooth curve through points using quadratic midpoints
+    if (pts.length < 2){
+      bridgePath.setAttribute('d', '');
+      return;
+    }
+
+    let d = `M ${pts[0][0].toFixed(1)} ${pts[0][1].toFixed(1)}`;
+    for (let i=1;i<pts.length;i++){
+      const p0 = pts[i-1];
+      const p1 = pts[i];
+      const mx = ((p0[0] + p1[0]) / 2).toFixed(1);
+      const my = ((p0[1] + p1[1]) / 2).toFixed(1);
+      // control point is the previous point
+      d += ` Q ${p0[0].toFixed(1)} ${p0[1].toFixed(1)} ${mx} ${my}`;
+    }
+    // finish to the last point
+    const last = pts[pts.length-1];
+    d += ` T ${last[0].toFixed(1)} ${last[1].toFixed(1)}`;
+
+    bridgePath.setAttribute('d', d);
+  }
+
+  function clearSelection(){
+    path = [];
+    built = "";
+    [...board.querySelectorAll('.letterTile')].forEach(t => t.classList.remove('sel'));
+    setBuiltText();
+    updateBridges();
+  }
+
+  function popSelection(){
+    if (!path.length) return;
+    const last = path.pop();
+    const tile = board.querySelector(`.letterTile[data-i="${last}"]`);
+    if (tile) tile.classList.remove('sel');
+    built = built.slice(0, -1);
+    setBuiltText();
+    updateBridges();
+  }
+
+  function tryAdd(i){
+    if (session.locked) return;
+    if (path.includes(i)) return;
+    if (pathCells && path.length && !adjacent(path[path.length-1], i)) return;
+
+    path.push(i);
+    built += shuffled[i];
+
+    const tile = board.querySelector(`.letterTile[data-i="${i}"]`);
+    if (tile) tile.classList.add('sel');
+
+    setBuiltText();
+    updateBridges();
+  }
+
+  function evaluate(){
+    if (session.locked) return;
+    session.locked = true;
+
+    const userCmp = normalizeAnswer(built).replace(/\s+/g, "");
+    const ok = (userCmp === goldWithArtCmp) || (userCmp === goldNoArtCmp);
+
+    submit.classList.add(ok ? "ok" : "bad");
+    grade(ok, goldRaw);
+    setTimeout(nextRound, ok ? 850 : 1700);
+  }
+
+  // Build board tiles
+  board.innerHTML = "";
+  // bridgeSvg is already appended above and should not be cleared by innerHTML assignment
+  // So, after clearing, re-append bridgeSvg before tiles
+  board.appendChild(bridgeSvg);
+  for (let i=0;i<GRID_N;i++){
+    const t = document.createElement('div');
+    t.className = 'letterTile';
+    t.textContent = (shuffled[i] || "").toUpperCase();
+    t.dataset.i = String(i);
+
+    // Tap / click adds a letter (still adjacency-checked)
+    t.addEventListener('click', (e) => {
+      if (session.locked) return;
+      if (isDown) return; // if drag is active, ignore click
+      tryAdd(i);
+    });
+
+    board.appendChild(t);
+  }
+
+  // Initial bridge state (and after layout)
+  setTimeout(updateBridges, 0);
+  window.addEventListener('resize', () => setTimeout(updateBridges, 0));
+
+  // Robust drag handling on the BOARD (works on mobile):
+  let activePointerId = null;
+
+  function tileIndexFromPoint(x, y){
+    const el = document.elementFromPoint(x, y);
+    if (!el) return null;
+    const tile = el.closest?.('.letterTile');
+    if (!tile || !board.contains(tile)) return null;
+    const idx = Number(tile.dataset.i);
+    return Number.isFinite(idx) ? idx : null;
+  }
+
+  function onBoardPointerDown(e){
+    if (session.locked) return;
+    // Only primary button for mouse
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+
+    isDown = true;
+    activePointerId = e.pointerId;
+
+    // Start a NEW selection every drag like Drops
+    clearSelection();
+
+    // Capture the pointer so we keep receiving moves
+    board.setPointerCapture?.(e.pointerId);
+
+    const idx = tileIndexFromPoint(e.clientX, e.clientY);
+    if (idx !== null) tryAdd(idx);
+
+    e.preventDefault();
+  }
+
+  function onBoardPointerMove(e){
+    if (!isDown) return;
+    if (activePointerId !== null && e.pointerId !== activePointerId) return;
+
+    const idx = tileIndexFromPoint(e.clientX, e.clientY);
+    if (idx !== null) tryAdd(idx);
+
+    e.preventDefault();
+  }
+
+  function endDrag(e){
+    if (!isDown) return;
+    if (activePointerId !== null && e.pointerId !== activePointerId) return;
+
+    isDown = false;
+    activePointerId = null;
+
+    try { board.releasePointerCapture?.(e.pointerId); } catch {}
+    e.preventDefault();
+  }
+
+  board.addEventListener('pointerdown', onBoardPointerDown);
+  board.addEventListener('pointermove', onBoardPointerMove);
+  board.addEventListener('pointerup', endDrag);
+  board.addEventListener('pointercancel', endDrag);
+
+  // Also end drag if pointerup happens outside the board
+  window.addEventListener('pointerup', endDrag, { passive: false });
+
+  reset.addEventListener('click', () => {
+    if (session.locked) return;
+    clearSelection();
+  });
+
+  back.addEventListener('click', () => {
+    if (session.locked) return;
+    popSelection();
+  });
+
+  submit.addEventListener('click', evaluate);
+
+  giveup.addEventListener('click', () => {
+    if (session.locked) return;
+    session.locked = true;
+    grade(false, goldRaw);
+    setTimeout(nextRound, 1700);
+  });
+
+  // Keyboard: allow typing too (fast) — ensure we don't stack listeners
+  if (window.__miniDropsCrossKeyHandler) document.removeEventListener('keydown', window.__miniDropsCrossKeyHandler);
+  window.__miniDropsCrossKeyHandler = function onKeyDown(e){
+    if (!session.running) return;
+    if (session.current?.mode !== 'cross') return;
+    if (session.locked) return;
+
+    if (e.key === 'Backspace'){
+      e.preventDefault();
+      popSelection();
+      return;
+    }
+    if (e.key === 'Enter'){
+      e.preventDefault();
+      evaluate();
+      return;
+    }
+    if (e.key === 'Escape') return;
+
+    const ch = normalizeAnswer(e.key);
+    if (!ch || ch.length !== 1) return;
+
+    // Find a tile with this letter that is adjacent and not used yet; else ignore.
+    const candidates = [];
+    for (let i=0;i<GRID_N;i++){
+      if (path.includes(i)) continue;
+      if (normalizeAnswer(shuffled[i]) !== ch) continue;
+      if (!path.length || adjacent(path[path.length-1], i)) candidates.push(i);
+    }
+    if (candidates.length){
+      tryAdd(candidates[Math.floor(Math.random()*candidates.length)]);
+    }
+  };
+  document.addEventListener('keydown', window.__miniDropsCrossKeyHandler);
+
+  hintEl.textContent = "Connect letters to form the translation (drag across tiles). A valid path exists. Enter to submit.";
+  setBuiltText();
+
+  actions.appendChild(reset);
+  actions.appendChild(back);
+  actions.appendChild(submit);
+  actions.appendChild(giveup);
+
+  wrap.appendChild(word);
+  wrap.appendChild(board);
+  wrap.appendChild(actions);
+  stageEl.appendChild(wrap);
+}
+
+// ---------- Mode: Sentence builder (Duolingo-like tiles) ----------
+// Placeholder sentences; later replace by loading `sentences.json`.
+let SENT_PACK = [
+  {
+    id: "s1",
+    cat: "a1_core",
+    en: "I want a coffee.",
+    it_variants: ["voglio un caffè", "vorrei un caffè"]
+  },
+  {
+    id: "s2",
+    cat: "a1_core",
+    en: "Where is the bathroom?",
+    it_variants: ["dov'è il bagno", "dove è il bagno"]
+  },
+  {
+    id: "s3",
+    cat: "a2_core",
+    en: "I don't understand.",
+    it_variants: ["non capisco", "non capisco bene"]
+  }
+];
+
+async function loadSentencePack(){
+  try{
+    const res = await fetch("./sentences.json", { cache: "no-store" });
+    if (!res.ok) return;
+    const data = await res.json();
+    if (data && Array.isArray(data.sentences) && data.sentences.length){
+      SENT_PACK = data.sentences;
+    }
+  } catch {
+    // Optional file; ignore if missing.
+  }
+}
+
+function tokenizeSentence(s){
+  const n = normalizeAnswer(s)
+    .replace(/[.,!?;:()\[\]"“”]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (!n) return [];
+  return n.split(" ");
+}
+
+function multisetCount(tokens){
+  const m = new Map();
+  for (const t of tokens){
+    m.set(t, (m.get(t) || 0) + 1);
+  }
+  return m;
+}
+
+function diffMultiset(userTokens, goldTokens){
+  const u = multisetCount(userTokens);
+  const g = multisetCount(goldTokens);
+  const missing = [];
+  const extra = [];
+
+  for (const [tok, cnt] of g.entries()){
+    const have = u.get(tok) || 0;
+    if (have < cnt){
+      for (let i=0;i<cnt-have;i++) missing.push(tok);
+    }
+  }
+  for (const [tok, cnt] of u.entries()){
+    const need = g.get(tok) || 0;
+    if (cnt > need){
+      for (let i=0;i<cnt-need;i++) extra.push(tok);
+    }
+  }
+  return { missing, extra };
+}
+
+function sameMultiset(aTokens, bTokens){
+  if (aTokens.length !== bTokens.length) return false;
+  const da = multisetCount(aTokens);
+  const db = multisetCount(bTokens);
+  if (da.size !== db.size) return false;
+  for (const [k,v] of da.entries()){
+    if ((db.get(k)||0) !== v) return false;
+  }
+  return true;
+}
+
+function evaluateSentence(userStr, variants){
+  const userNorm = normalizeAnswer(userStr);
+  const userTokens = tokenizeSentence(userNorm);
+
+  for (const v of variants){
+    const goldNorm = normalizeAnswer(v);
+    if (userNorm === goldNorm){
+      return { ok:true, reason:"exact", best: v };
+    }
+  }
+
+  let best = null;
+  let bestScore = Infinity;
+  let bestGoldTokens = null;
+
+  for (const v of variants){
+    const goldTokens = tokenizeSentence(v);
+    const { missing, extra } = diffMultiset(userTokens, goldTokens);
+    const score = missing.length + extra.length + Math.abs(userTokens.length - goldTokens.length);
+    if (score < bestScore){
+      bestScore = score;
+      best = v;
+      bestGoldTokens = goldTokens;
+    }
+  }
+
+  if (!best){
+    return { ok:false, reason:"wrong", best: variants[0] || "" };
+  }
+
+  const { missing, extra } = diffMultiset(userTokens, bestGoldTokens);
+  if (missing.length || extra.length){
+    return { ok:false, reason:"missing_extra", best, missing, extra };
+  }
+
+  if (sameMultiset(userTokens, bestGoldTokens) && userTokens.join(" ") !== bestGoldTokens.join(" ")){
+    return { ok:false, reason:"order", best };
+  }
+
+  return { ok:false, reason:"wrong", best };
+}
+
+function pickSentenceCard(){
+  return SENT_PACK[Math.floor(Math.random()*SENT_PACK.length)];
+}
+
+function renderSentenceMode(dir){
+  if (!SENT_PACK || !SENT_PACK.length){
+    hintEl.textContent = "No sentences loaded yet.";
+    stageEl.innerHTML = "";
+    return;
+  }
+
+  const s = pickSentenceCard();
+  const variants = (s.it_variants && s.it_variants.length) ? s.it_variants : [];
+
+  session.current = {
+    // Sentence items are not part of the word SRS yet; use a safe dummy id
+    card: { id: "sent:" + (s.id || "x") },
+    dir: "en_it",
+    mode: "sent",
+    question: s.en,
+    answer: variants[0] || ""
+  };
+  setModeLabel("sent", "en_it");
+
+  promptEl.textContent = s.en;
+  sublineEl.textContent = "Build the sentence in Italian";
+  stageEl.innerHTML = "";
+
+  const goldPrimary = variants[0] || "";
+  const goldTokens = tokenizeSentence(goldPrimary);
+
+  const distractorPool = ["il","la","lo","un","una","io","tu","lui","lei","noi","voi","loro","non","bene","qui","lì","per","con","a","in","di","da","che"];
+
+  const extras = [];
+  while (extras.length < Math.min(6, Math.max(3, Math.floor(goldTokens.length/3)))){
+    extras.push(distractorPool[Math.floor(Math.random()*distractorPool.length)]);
+  }
+
+  const tiles = shuffle(goldTokens.concat(extras));
+  let built = [];
+
+  const slots = document.createElement("div");
+  slots.className = "slotRow";
+
+  function renderSlots(){
+    slots.innerHTML = "";
+    const maxSlots = Math.max(goldTokens.length, built.length);
+    for (let i=0;i<maxSlots;i++){
+      const s = document.createElement("div");
+      s.className = "slot";
+      s.textContent = built[i] ?? "";
+      slots.appendChild(s);
+    }
+  }
+
+  const tileRow = document.createElement("div");
+  tileRow.className = "tileRow";
+
+  function refreshTiles(){
+    tileRow.innerHTML = "";
+    tiles.forEach((tok) => {
+      const btn = document.createElement("button");
+      btn.className = "tile";
+      btn.textContent = tok;
+      btn.disabled = session.locked;
+      btn.addEventListener("click", () => {
+        if (session.locked) return;
+        built.push(tok);
+        renderSlots();
+      });
+      tileRow.appendChild(btn);
+    });
+  }
+
+  const actions = document.createElement("div");
+  actions.className = "row";
+
+  const back = document.createElement("button");
+  back.className = "smallbtn";
+  back.textContent = "Back";
+
+  const clear = document.createElement("button");
+  clear.className = "smallbtn";
+  clear.textContent = "Clear";
+
+  const check = document.createElement("button");
+  check.className = "smallbtn";
+  check.textContent = "Check";
+
+  const giveup = document.createElement("button");
+  giveup.className = "smallbtn";
+  giveup.textContent = "I don't know";
+
+  let waitingNext = false;
+
+  function armNext(){
+    waitingNext = true;
+    // lock editing actions
+    back.disabled = true;
+    clear.disabled = true;
+    giveup.disabled = true;
+
+    check.disabled = false;
+    check.textContent = "Next";
+  }
+
+  function goNext(){
+    if (!waitingNext) return;
+    waitingNext = false;
+    setTimeout(nextRound, 0);
+  }
+
+  // Ensure we don't stack key handlers across rounds
+  if (window.__miniDropsSentKeyHandler) document.removeEventListener('keydown', window.__miniDropsSentKeyHandler);
+  window.__miniDropsSentKeyHandler = function sentKeyHandler(e){
+    if (!session.running) return;
+    if (session.current?.mode !== 'sent') return;
+    if (e.key === 'Enter' && waitingNext){
+      e.preventDefault();
+      goNext();
+    }
+  };
+  document.addEventListener('keydown', window.__miniDropsSentKeyHandler);
+
+  function evaluate(){
+    if (session.locked) return;
+    session.locked = true;
+
+    const userStr = built.join(" ");
+    const res = evaluateSentence(userStr, variants);
+
+    if (res.ok){
+      check.classList.add("ok");
+      hintEl.textContent = "Correct.";
+      // Sentence mode does not update word SRS yet; only stats
+      state.stats.correct += 3;  // give extra points for sentences
+      session.streak += 3;  // give extra streak boost for sentences
+      bgOnCorrect(3);
+      saveState(state);
+      renderHeader();
+      setTimeout(nextRound, 1000);
+      return;
+    }
+
+    check.classList.add("bad");
+
+    if (res.reason === "order"){
+      hintEl.innerHTML = `<span class="hintReveal pulseWarn" style="border-color: rgba(120,180,255,0.55); background: rgba(120,180,255,0.14);">Almost — word order.<span class="ans" style="color:#d8e7ff;">${escapeHtml(res.best)}</span></span>`;
+    } else if (res.reason === "missing_extra"){
+      const miss = (res.missing||[]).slice(0,4).join(", ");
+      const extra = (res.extra||[]).slice(0,4).join(", ");
+      const parts = [];
+      if (miss) parts.push(`Missing: ${escapeHtml(miss)}`);
+      if (extra) parts.push(`Extra: ${escapeHtml(extra)}`);
+      hintEl.innerHTML = `<span class="hintReveal pulseWarn">Not quite.<span class="ans">${escapeHtml(res.best)}</span><div style="margin-top:8px; font-size:13px; opacity:0.9;">${parts.join(" • ")}</div></span>`;
+    } else {
+      hintEl.innerHTML = `<span class="hintReveal pulseWarn">Wrong. Correct answer:<span class="ans">${escapeHtml(res.best || (variants[0]||""))}</span></span>`;
+    }
+
+    state.stats.wrong += 1;
+    session.streak = 0;
+    saveState(state);
+    renderHeader();
+    armNext();
+  }
+
+  back.addEventListener("click", () => {
+    if (session.locked) return;
+    built.pop();
+    renderSlots();
+  });
+
+  clear.addEventListener("click", () => {
+    if (session.locked) return;
+    built = [];
+    renderSlots();
+  });
+
+  check.addEventListener("click", () => {
+    if (waitingNext) return goNext();
+    return evaluate();
+  });
+
+  giveup.addEventListener("click", () => {
+    if (session.locked) return;
+    session.locked = true;
+
+    const best = (variants && variants.length) ? variants[0] : "";
+    hintEl.innerHTML = `<span class="hintReveal pulseWarn">Correct answer:<span class="ans">${escapeHtml(best)}</span></span>`;
+
+    state.stats.wrong += 1;
+    session.streak = 0;
+    saveState(state);
+    renderHeader();
+
+    armNext();
+  });
+
+  hintEl.textContent = "Tap tiles to form a correct Italian sentence.";
+  renderSlots();
+  refreshTiles();
+
+  actions.appendChild(back);
+  actions.appendChild(clear);
+  actions.appendChild(check);
+  actions.appendChild(giveup);
+
+  stageEl.appendChild(slots);
+  stageEl.appendChild(tileRow);
+  stageEl.appendChild(actions);
+}
+
+// ---------- Mode: Build with tiles ----------
+function renderTiles(card, dir){
+  const { a } = buildQA(card, dir);
+  const target = normalizeAnswer(a);
+  // build character tiles (letters + apostrophe + space)
+  const chars = target.split("");
+
+  // add a few extra distractor letters
+  const alphabet = "abcdefghijklmnopqrstuvwxyzàèéìòù' ";
+  const extras = [];
+  while (extras.length < Math.min(6, Math.max(2, Math.floor(chars.length/4)))){
+    extras.push(alphabet[Math.floor(Math.random()*alphabet.length)]);
+  }
+
+  const tiles = shuffle(chars.concat(extras));
+  let built = [];
+
+  const slots = document.createElement("div");
+  slots.className = "slotRow";
+
+  function renderSlots(){
+    slots.innerHTML = "";
+    for (let i=0;i<chars.length;i++){
+      const s = document.createElement("div");
+      s.className = "slot";
+      s.textContent = built[i] ?? "";
+      slots.appendChild(s);
+    }
+  }
+
+  const tileRow = document.createElement("div");
+  tileRow.className = "tileRow";
+
+  const actions = document.createElement("div");
+  actions.className = "row";
+
+  const back = document.createElement("button");
+  back.className = "smallbtn";
+  back.textContent = "Backspace";
+
+  const clear = document.createElement("button");
+  clear.className = "smallbtn";
+  clear.textContent = "Clear";
+
+  const submit = document.createElement("button");
+  submit.className = "smallbtn";
+  submit.textContent = "Submit";
+
+  const giveup = document.createElement("button");
+  giveup.className = "smallbtn";
+  giveup.textContent = "I don't know";
+
+  function refreshTiles(){
+    tileRow.innerHTML = "";
+    tiles.forEach((ch, idx) => {
+      const btn = document.createElement("button");
+      btn.className = "tile";
+      btn.textContent = ch === " " ? "␠" : ch;
+      btn.disabled = built.length >= chars.length || session.locked;
+      btn.addEventListener("click", () => {
+        if (session.locked) return;
+        if (built.length >= chars.length) return;
+        built.push(ch);
+        renderSlots();
+      });
+      tileRow.appendChild(btn);
+    });
+  }
+
+  function evaluate(){
+    if (session.locked) return;
+    session.locked = true;
+
+    const user = normalizeAnswer(built.join(""));
+    const ok = user === target;
+    submit.classList.add(ok ? "ok" : "bad");
+    grade(ok, a);
+    setTimeout(nextRound, 800);
+  }
+
+  back.addEventListener("click", () => {
+    if (session.locked) return;
+    built.pop();
+    renderSlots();
+  });
+  clear.addEventListener("click", () => {
+    if (session.locked) return;
+    built = [];
+    renderSlots();
+  });
+  submit.addEventListener("click", evaluate);
+  giveup.addEventListener("click", () => {
+    if (session.locked) return;
+    session.locked = true;
+    grade(false, a);
+    setTimeout(nextRound, 800);
+  });
+
+  hintEl.textContent = "Build the exact answer using tiles.";
+  renderSlots();
+  refreshTiles();
+
+  actions.appendChild(back);
+  actions.appendChild(clear);
+  actions.appendChild(submit);
+  actions.appendChild(giveup);
+
+  stageEl.appendChild(slots);
+  stageEl.appendChild(tileRow);
+  stageEl.appendChild(actions);
+}
+
+// ---------- Mode: Match pairs (4 pairs) ----------
+function renderPairsRound(dir){
+  session.locked = false;
+  session.selectedPairIndex = null;
+
+  // choose 4 cards (prefer due / low reps)
+  const due = getDueCards();
+  const base = due.length >= 4
+    ? shuffle(due).slice(0,4)
+    : shuffle(PACK.cards.slice().sort((a,b) => state.cards[a.id].reps - state.cards[b.id].reps)).slice(0,4);
+
+  const left = base.map(c => ({ id:c.id, text: buildQA(c, dir).q })); // prompts side
+  const right = shuffle(base.map(c => ({ id:c.id, text: buildQA(c, dir).a }))); // answers side
+
+  session.pairs = { dir, baseIds: base.map(c=>c.id), left, right, matched: new Set() };
+  session.current = { card: base[0], dir, mode:"pairs", question:"", answer:"" }; // card not used, but keep structure
+  setModeLabel("pairs", dir);
+
+  promptEl.textContent = "Match the pairs";
+  sublineEl.textContent = `${directionLabels(dir)[0]} ↔ ${directionLabels(dir)[1]} (4 pairs)`;
+  stageEl.innerHTML = "";
+
+  const grid = document.createElement("div");
+  grid.className = "pairsGrid";
+
+  const leftCol = document.createElement("div");
+  const rightCol = document.createElement("div");
+  leftCol.style.display = rightCol.style.display = "grid";
+  leftCol.style.gap = rightCol.style.gap = "10px";
+
+  function makeBtn(side, item, index){
+    const btn = document.createElement("button");
+    btn.textContent = item.text;
+    btn.dataset.side = side;
+    btn.dataset.id = item.id;
+    btn.dataset.index = String(index);
+    btn.addEventListener("click", () => onPick(btn));
+    return btn;
+  }
+
+  const leftBtns = session.pairs.left.map((it, i) => makeBtn("L", it, i));
+  const rightBtns = session.pairs.right.map((it, i) => makeBtn("R", it, i));
+
+  leftBtns.forEach(b => leftCol.appendChild(b));
+  rightBtns.forEach(b => rightCol.appendChild(b));
+  grid.appendChild(leftCol);
+  grid.appendChild(rightCol);
+  stageEl.appendChild(grid);
+
+  hintEl.textContent = "Pick one on the left, then the matching one on the right.";
+
+  let pickL = null;
+  let pickR = null;
+
+  function clearPicks(){
+    pickL = null; pickR = null;
+    leftBtns.forEach(b => b.classList.remove("ok","bad"));
+    rightBtns.forEach(b => b.classList.remove("ok","bad"));
+    // Keep lockedPair class and ✓ prefix as-is
+  }
+
+  function disableMatched(){
+    const m = session.pairs.matched;
+    leftBtns.forEach(b => {
+      if (m.has(b.dataset.id)){
+        b.disabled = true;
+        b.classList.add("lockedPair");
+        if (!b.textContent.startsWith("✓ ")) b.textContent = "✓ " + b.textContent;
+      }
+    });
+    rightBtns.forEach(b => {
+      if (m.has(b.dataset.id)){
+        b.disabled = true;
+        b.classList.add("lockedPair");
+        if (!b.textContent.startsWith("✓ ")) b.textContent = "✓ " + b.textContent;
+      }
+    });
+  }
+
+  function onPick(btn){
+    if (session.locked) return;
+    const id = btn.dataset.id;
+    if (session.pairs.matched.has(id)) return;
+
+    if (btn.dataset.side === "L"){
+      pickL = btn;
+      pickL.classList.add("ok");
+    } else {
+      pickR = btn;
+      pickR.classList.add("ok");
+    }
+
+    if (pickL && pickR){
+      session.locked = true;
+      const ok = pickL.dataset.id === pickR.dataset.id;
+
+      if (ok){
+        session.pairs.matched.add(pickL.dataset.id);
+
+        // Mark/lock immediately so the user sees it right away
+        disableMatched();
+
+        const cs = state.cards[pickL.dataset.id];
+        state.stats.correct += 1;
+        session.streak += 1;
+        updateSrs(cs, 2);
+        bgOnCorrect();
+        saveState(state);
+        hintEl.textContent = "Correct match.";
+      } else {
+        pickL.classList.remove("ok");
+        pickR.classList.remove("ok");
+        pickL.classList.add("bad");
+        pickR.classList.add("bad");
+
+        const csL = state.cards[pickL.dataset.id];
+        const csR = state.cards[pickR.dataset.id];
+        state.stats.wrong += 1;
+        session.streak = 0;
+        updateSrs(csL, 0);
+        updateSrs(csR, 0);
+        saveState(state);
+        hintEl.textContent = "Wrong match.";
+      }
+
+      setTimeout(() => {
+        session.locked = false;
+        clearPicks();
+        disableMatched();
+
+        if (session.pairs.matched.size >= 4){
+          hintEl.textContent = "Pairs completed.";
+          setTimeout(nextRound, 650);
+        }
+      }, 650);
+    }
+  }
+
+  // initial state
+  disableMatched();
+}
+
+// ---------- Mode: Listening ----------
+function speak(text, langTag){
+  // Never speak if the session is not running
+  if (!session || !session.running) return false;
+  if (!("speechSynthesis" in window)) return false;
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = langTag;
+  u.rate = 0.95;
+  u.pitch = 1.0;
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(u);
+  return true;
+}
+
+function renderListening(card, dir){
+  // Speak the QUESTION, user answers via MCQ.
+  const { q, a } = buildQA(card, dir);
+  const qLang = (dir === "en_it") ? "en-US" : "it-IT";
+  const autoPlay = getAutoListen();
+
+  const row = document.createElement("div");
+row.className = "row";
+row.style.justifyContent = "center";
+
+const play = document.createElement("button");
+play.className = "tile";
+play.style.minWidth = "260px";
+play.style.fontSize = "16px";
+play.style.textAlign = "center";
+play.textContent = getAutoListen() ? "🎧  ▶  Replay" : "🎧  ▶  Play";
+
+  const info = document.createElement("div");
+  info.className = "muted";
+  info.textContent = "If audio doesn’t play, install an English/Italian voice in system settings.";
+
+  row.appendChild(play);
+  row.appendChild(info);
+  stageEl.appendChild(row);
+
+  info.style.textAlign = "center";
+  info.style.width = "100%";
+
+  const distract = sampleDistinct(getActiveCards(), MCQ_CHOICES - 1, c => c.id !== card.id);
+  const options = shuffle([card, ...distract]).map(c => {
+    const ans = buildQA(c, dir).a;
+    return { id: c.id, text: ans, correct: c.id === card.id };
+  });
+
+  const grid = document.createElement("div");
+  grid.className = "answers";
+
+  options.forEach((opt, idx) => {
+    const btn = document.createElement("button");
+    btn.textContent = `${idx + 1}. ${opt.text}`;
+    btn.addEventListener("click", () => {
+      if (session.locked) return;
+      session.locked = true;
+
+      const buttons = [...grid.querySelectorAll("button")];
+      options.forEach((o, i) => { if (o.correct) buttons[i].classList.add("ok"); });
+      if (!opt.correct) buttons[idx].classList.add("bad");
+      if (opt.correct) buttons[idx].classList.add("glowOk");
+
+      grade(opt.correct, a);
+      setTimeout(nextRound, opt.correct ? 700 : 1500);
+    });
+    grid.appendChild(btn);
+  });
+
+  stageEl.appendChild(grid);
+
+  if (autoPlay){
+    setTimeout(() => speak(q, qLang), 80);
+  }
+
+  play.addEventListener("click", () => {
+    const ok = speak(q, qLang);
+    if (!ok) hintEl.textContent = "Audio not available in this browser.";
+  });
+
+  hintEl.textContent = "Listen, then choose the correct translation.";
+}
+
+// ---------- Mode: True / False ----------
+function renderTrueFalse(card, dir){
+  const { q, a } = buildQA(card, dir);
+
+  // 50% correct translation, 50% wrong translation
+  const showCorrect = Math.random() < 0.5;
+  let shown = a;
+  let isTrue = true;
+
+  if (!showCorrect){
+    const distractCard = sampleDistinct(getActiveCards(), 1, c => c.id !== card.id)[0];
+    shown = buildQA(distractCard, dir).a;
+    isTrue = false;
+  }
+
+  promptEl.textContent = q;
+  sublineEl.textContent = `Is this the correct translation in ${directionLabels(dir)[1]}?`;
+
+  const shownPill = document.createElement("div");
+  shownPill.className = "pill";
+  shownPill.style.fontSize = "15px";
+  shownPill.textContent = shown;
+
+  const wrap = document.createElement("div");
+  wrap.className = "row";
+  wrap.style.marginTop = "14px";
+
+  const tBtn = document.createElement("button");
+  tBtn.textContent = "True";
+
+  const fBtn = document.createElement("button");
+  fBtn.textContent = "False";
+
+  function answer(userTrue){
+    if (session.locked) return;
+    session.locked = true;
+
+    const ok = (userTrue === isTrue);
+    (userTrue ? tBtn : fBtn).classList.add(ok ? "ok" : "bad");
+
+    grade(ok, a);
+    setTimeout(nextRound, ok ? 650 : 1400);
+  }
+
+  tBtn.addEventListener("click", () => answer(true));
+  fBtn.addEventListener("click", () => answer(false));
+
+  stageEl.appendChild(shownPill);
+  wrap.appendChild(tBtn);
+  wrap.appendChild(fBtn);
+  stageEl.appendChild(wrap);
+
+  hintEl.textContent = "Decide if the shown translation is correct.";
+}
+
+// ---------- Keyboard shortcuts ----------
+document.addEventListener("keydown", (e) => {
+  // Restart should NOT trigger while typing normal letters.
+  // Use Escape instead of "R".
+  if (e.key === "Escape"){
+    if (session.running){
+      pauseSession();
+      showView("menu");
+    } else {
+      showView("game");
+      startOrResume();
+    }
+    return;
+  }
+
+  if (!session.running) return;
+
+  // MCQ/listening: 1..4
+  if (e.key >= "1" && e.key <= "4"){
+    const idx = Number(e.key) - 1;
+    const btns = stageEl.querySelectorAll(".answers button");
+    if (btns && btns[idx]) btns[idx].click();
+  }
+});
+
+// Initial render
+renderHeader();
+showView("menu");
+initApp().catch(err => {
+  console.error(err);
+  // Show error in both game and menu
+  if (promptEl) promptEl.textContent = "Init error";
+  if (hintEl) hintEl.textContent = String(err?.message || err);
+  if (menuStatusEl) menuStatusEl.textContent = "Init error: " + String(err?.message || err);
+
+  // Keep menu usable; disable Start
+  appReady = false;
+  if (menuStartBtn) menuStartBtn.disabled = true;
+  showView("menu");
+});
+
+</script>
+</body>
+</html>

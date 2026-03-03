@@ -1,0 +1,6399 @@
+{
+  "meta": {
+    "from": "en",
+    "to": "it",
+    "version": 1
+  },
+  "cards": [
+    {
+      "en": "water",
+      "it": "l'acqua",
+      "cat": "food"
+    },
+    {
+      "en": "still water",
+      "it": "l'acqua naturale",
+      "cat": "food"
+    },
+    {
+      "en": "sparkling water",
+      "it": "l'acqua frizzante",
+      "cat": "food"
+    },
+    {
+      "en": "bread",
+      "it": "il pane",
+      "cat": "food"
+    },
+    {
+      "en": "pasta",
+      "it": "la pasta",
+      "cat": "food"
+    },
+    {
+      "en": "rice",
+      "it": "il riso",
+      "cat": "food"
+    },
+    {
+      "en": "meat",
+      "it": "la carne",
+      "cat": "food"
+    },
+    {
+      "en": "fish",
+      "it": "il pesce",
+      "cat": "food"
+    },
+    {
+      "en": "chicken",
+      "it": "il pollo",
+      "cat": "food"
+    },
+    {
+      "en": "egg",
+      "it": "l'uovo",
+      "cat": "food"
+    },
+    {
+      "en": "cheese",
+      "it": "il formaggio",
+      "cat": "food"
+    },
+    {
+      "en": "salt",
+      "it": "il sale",
+      "cat": "food"
+    },
+    {
+      "en": "sugar",
+      "it": "lo zucchero",
+      "cat": "food"
+    },
+    {
+      "en": "oil",
+      "it": "l'olio",
+      "cat": "food"
+    },
+    {
+      "en": "butter",
+      "it": "il burro",
+      "cat": "food"
+    },
+    {
+      "en": "flour",
+      "it": "la farina",
+      "cat": "food"
+    },
+    {
+      "en": "fruit",
+      "it": "la frutta",
+      "cat": "food"
+    },
+    {
+      "en": "vegetable",
+      "it": "la verdura",
+      "cat": "food"
+    },
+    {
+      "en": "apple",
+      "it": "la mela",
+      "cat": "food"
+    },
+    {
+      "en": "orange",
+      "it": "l'arancia",
+      "cat": "food"
+    },
+    {
+      "en": "banana",
+      "it": "la banana",
+      "cat": "food"
+    },
+    {
+      "en": "tomato",
+      "it": "il pomodoro",
+      "cat": "food"
+    },
+    {
+      "en": "potato",
+      "it": "la patata",
+      "cat": "food"
+    },
+    {
+      "en": "onion",
+      "it": "la cipolla",
+      "cat": "food"
+    },
+    {
+      "en": "garlic",
+      "it": "l'aglio",
+      "cat": "food"
+    },
+    {
+      "en": "carrot",
+      "it": "la carota",
+      "cat": "food"
+    },
+    {
+      "en": "pepper (vegetable)",
+      "it": "il peperone",
+      "cat": "food"
+    },
+    {
+      "en": "pepper (spice)",
+      "it": "il pepe",
+      "cat": "food"
+    },
+    {
+      "en": "breakfast",
+      "it": "la colazione",
+      "cat": "food"
+    },
+    {
+      "en": "lunch",
+      "it": "il pranzo",
+      "cat": "food"
+    },
+    {
+      "en": "dinner",
+      "it": "la cena",
+      "cat": "food"
+    },
+    {
+      "en": "snack",
+      "it": "lo spuntino",
+      "cat": "food"
+    },
+    {
+      "en": "meal",
+      "it": "il pasto",
+      "cat": "food"
+    },
+    {
+      "en": "soup",
+      "it": "la zuppa",
+      "cat": "food"
+    },
+    {
+      "en": "salad",
+      "it": "l'insalata",
+      "cat": "food"
+    },
+    {
+      "en": "dessert",
+      "it": "il dolce",
+      "cat": "food"
+    },
+    {
+      "en": "cake",
+      "it": "la torta",
+      "cat": "food"
+    },
+    {
+      "en": "ice cream",
+      "it": "il gelato",
+      "cat": "food"
+    },
+    {
+      "en": "coffee",
+      "it": "il caffè",
+      "cat": "food"
+    },
+    {
+      "en": "tea",
+      "it": "il tè",
+      "cat": "food"
+    },
+    {
+      "en": "milk",
+      "it": "il latte",
+      "cat": "food"
+    },
+    {
+      "en": "beer",
+      "it": "la birra",
+      "cat": "food"
+    },
+    {
+      "en": "wine",
+      "it": "il vino",
+      "cat": "food"
+    },
+    {
+      "en": "house",
+      "it": "la casa",
+      "cat": "home"
+    },
+    {
+      "en": "home",
+      "it": "casa",
+      "cat": "home"
+    },
+    {
+      "en": "room",
+      "it": "la stanza",
+      "cat": "home"
+    },
+    {
+      "en": "bedroom",
+      "it": "la camera da letto",
+      "cat": "home"
+    },
+    {
+      "en": "kitchen",
+      "it": "la cucina",
+      "cat": "home"
+    },
+    {
+      "en": "bathroom",
+      "it": "il bagno",
+      "cat": "home"
+    },
+    {
+      "en": "living room",
+      "it": "il soggiorno",
+      "cat": "home"
+    },
+    {
+      "en": "door",
+      "it": "la porta",
+      "cat": "home"
+    },
+    {
+      "en": "window",
+      "it": "la finestra",
+      "cat": "home"
+    },
+    {
+      "en": "key",
+      "it": "la chiave",
+      "cat": "home"
+    },
+    {
+      "en": "table",
+      "it": "il tavolo",
+      "cat": "home"
+    },
+    {
+      "en": "chair",
+      "it": "la sedia",
+      "cat": "home"
+    },
+    {
+      "en": "bed",
+      "it": "il letto",
+      "cat": "home"
+    },
+    {
+      "en": "sofa",
+      "it": "il divano",
+      "cat": "home"
+    },
+    {
+      "en": "lamp",
+      "it": "la lampada",
+      "cat": "home"
+    },
+    {
+      "en": "floor",
+      "it": "il pavimento",
+      "cat": "home"
+    },
+    {
+      "en": "wall",
+      "it": "il muro",
+      "cat": "home"
+    },
+    {
+      "en": "ceiling",
+      "it": "il soffitto",
+      "cat": "home"
+    },
+    {
+      "en": "stairs",
+      "it": "le scale",
+      "cat": "home"
+    },
+    {
+      "en": "elevator",
+      "it": "l'ascensore",
+      "cat": "places_travel"
+    },
+    {
+      "en": "city",
+      "it": "la città",
+      "cat": "places_travel"
+    },
+    {
+      "en": "street",
+      "it": "la strada",
+      "cat": "places_travel"
+    },
+    {
+      "en": "square",
+      "it": "la piazza",
+      "cat": "places_travel"
+    },
+    {
+      "en": "shop",
+      "it": "il negozio",
+      "cat": "places_travel"
+    },
+    {
+      "en": "market",
+      "it": "il mercato",
+      "cat": "places_travel"
+    },
+    {
+      "en": "supermarket",
+      "it": "il supermercato",
+      "cat": "places_travel"
+    },
+    {
+      "en": "restaurant",
+      "it": "il ristorante",
+      "cat": "places_travel"
+    },
+    {
+      "en": "bar",
+      "it": "il bar",
+      "cat": "places_travel"
+    },
+    {
+      "en": "hotel",
+      "it": "l'hotel",
+      "cat": "places_travel"
+    },
+    {
+      "en": "museum",
+      "it": "il museo",
+      "cat": "places_travel"
+    },
+    {
+      "en": "church",
+      "it": "la chiesa",
+      "cat": "places_travel"
+    },
+    {
+      "en": "park",
+      "it": "il parco",
+      "cat": "places_travel"
+    },
+    {
+      "en": "bridge",
+      "it": "il ponte",
+      "cat": "places_travel"
+    },
+    {
+      "en": "station",
+      "it": "la stazione",
+      "cat": "places_travel"
+    },
+    {
+      "en": "airport",
+      "it": "l'aeroporto",
+      "cat": "places_travel"
+    },
+    {
+      "en": "train",
+      "it": "il treno",
+      "cat": "places_travel"
+    },
+    {
+      "en": "bus",
+      "it": "l'autobus",
+      "cat": "places_travel"
+    },
+    {
+      "en": "tram",
+      "it": "il tram",
+      "cat": "places_travel"
+    },
+    {
+      "en": "subway",
+      "it": "la metropolitana",
+      "cat": "places_travel"
+    },
+    {
+      "en": "ticket",
+      "it": "il biglietto",
+      "cat": "places_travel"
+    },
+    {
+      "en": "platform",
+      "it": "il binario",
+      "cat": "places_travel"
+    },
+    {
+      "en": "entrance",
+      "it": "l'ingresso",
+      "cat": "places_travel"
+    },
+    {
+      "en": "exit",
+      "it": "l'uscita",
+      "cat": "places_travel"
+    },
+    {
+      "en": "stop",
+      "it": "la fermata",
+      "cat": "places_travel"
+    },
+    {
+      "en": "map",
+      "it": "la mappa",
+      "cat": "places_travel"
+    },
+    {
+      "en": "left",
+      "it": "sinistra",
+      "cat": "places_travel"
+    },
+    {
+      "en": "right (direction)",
+      "it": "destra",
+      "cat": "places_travel"
+    },
+    {
+      "en": "straight",
+      "it": "dritto",
+      "cat": "places_travel"
+    },
+    {
+      "en": "near",
+      "it": "vicino",
+      "cat": "places_travel"
+    },
+    {
+      "en": "far",
+      "it": "lontano",
+      "cat": "places_travel"
+    },
+    {
+      "en": "sun",
+      "it": "il sole",
+      "cat": "weather"
+    },
+    {
+      "en": "rain",
+      "it": "la pioggia",
+      "cat": "weather"
+    },
+    {
+      "en": "wind",
+      "it": "il vento",
+      "cat": "weather"
+    },
+    {
+      "en": "snow",
+      "it": "la neve",
+      "cat": "weather"
+    },
+    {
+      "en": "cloud",
+      "it": "la nuvola",
+      "cat": "weather"
+    },
+    {
+      "en": "hot",
+      "it": "caldo",
+      "cat": "weather"
+    },
+    {
+      "en": "cold",
+      "it": "freddo",
+      "cat": "weather"
+    },
+    {
+      "en": "today",
+      "it": "oggi",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "tomorrow",
+      "it": "domani",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "yesterday",
+      "it": "ieri",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "now",
+      "it": "adesso",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "later",
+      "it": "più tardi",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "morning",
+      "it": "la mattina",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "afternoon",
+      "it": "il pomeriggio",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "evening",
+      "it": "la sera",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "night",
+      "it": "la notte",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "minute",
+      "it": "il minuto",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "hour",
+      "it": "l'ora",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "day",
+      "it": "il giorno",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "week",
+      "it": "la settimana",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "month",
+      "it": "il mese",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "year",
+      "it": "l'anno",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "one",
+      "it": "uno",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "two",
+      "it": "due",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "three",
+      "it": "tre",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "four",
+      "it": "quattro",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "five",
+      "it": "cinque",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "six",
+      "it": "sei",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "seven",
+      "it": "sette",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "eight",
+      "it": "otto",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "nine",
+      "it": "nove",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "ten",
+      "it": "dieci",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "eleven",
+      "it": "undici",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "twelve",
+      "it": "dodici",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "thirteen",
+      "it": "tredici",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "fourteen",
+      "it": "quattordici",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "fifteen",
+      "it": "quindici",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "twenty",
+      "it": "venti",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "thirty",
+      "it": "trenta",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "forty",
+      "it": "quaranta",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "fifty",
+      "it": "cinquanta",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "hundred",
+      "it": "cento",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "thousand",
+      "it": "mille",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "man",
+      "it": "l'uomo",
+      "cat": "people_family"
+    },
+    {
+      "en": "woman",
+      "it": "la donna",
+      "cat": "people_family"
+    },
+    {
+      "en": "boy",
+      "it": "il ragazzo",
+      "cat": "people_family"
+    },
+    {
+      "en": "girl",
+      "it": "la ragazza",
+      "cat": "people_family"
+    },
+    {
+      "en": "child",
+      "it": "il bambino",
+      "cat": "people_family"
+    },
+    {
+      "en": "friend",
+      "it": "l'amico",
+      "cat": "people_family"
+    },
+    {
+      "en": "family",
+      "it": "la famiglia",
+      "cat": "people_family"
+    },
+    {
+      "en": "mother",
+      "it": "la madre",
+      "cat": "people_family"
+    },
+    {
+      "en": "father",
+      "it": "il padre",
+      "cat": "people_family"
+    },
+    {
+      "en": "brother",
+      "it": "il fratello",
+      "cat": "people_family"
+    },
+    {
+      "en": "sister",
+      "it": "la sorella",
+      "cat": "people_family"
+    },
+    {
+      "en": "parents",
+      "it": "i genitori",
+      "cat": "people_family"
+    },
+    {
+      "en": "son",
+      "it": "il figlio",
+      "cat": "people_family"
+    },
+    {
+      "en": "daughter",
+      "it": "la figlia",
+      "cat": "people_family"
+    },
+    {
+      "en": "grandfather",
+      "it": "il nonno",
+      "cat": "people_family"
+    },
+    {
+      "en": "grandmother",
+      "it": "la nonna",
+      "cat": "people_family"
+    },
+    {
+      "en": "uncle",
+      "it": "lo zio",
+      "cat": "people_family"
+    },
+    {
+      "en": "aunt",
+      "it": "la zia",
+      "cat": "people_family"
+    },
+    {
+      "en": "head",
+      "it": "la testa",
+      "cat": "body_health"
+    },
+    {
+      "en": "hand",
+      "it": "la mano",
+      "cat": "body_health"
+    },
+    {
+      "en": "foot",
+      "it": "il piede",
+      "cat": "body_health"
+    },
+    {
+      "en": "eye",
+      "it": "l'occhio",
+      "cat": "body_health"
+    },
+    {
+      "en": "ear",
+      "it": "l'orecchio",
+      "cat": "body_health"
+    },
+    {
+      "en": "nose",
+      "it": "il naso",
+      "cat": "body_health"
+    },
+    {
+      "en": "mouth",
+      "it": "la bocca",
+      "cat": "body_health"
+    },
+    {
+      "en": "tooth",
+      "it": "il dente",
+      "cat": "body_health"
+    },
+    {
+      "en": "heart",
+      "it": "il cuore",
+      "cat": "body_health"
+    },
+    {
+      "en": "stomach",
+      "it": "lo stomaco",
+      "cat": "body_health"
+    },
+    {
+      "en": "back",
+      "it": "la schiena",
+      "cat": "body_health"
+    },
+    {
+      "en": "pain",
+      "it": "il dolore",
+      "cat": "body_health"
+    },
+    {
+      "en": "doctor",
+      "it": "il dottore",
+      "cat": "body_health"
+    },
+    {
+      "en": "hospital",
+      "it": "l'ospedale",
+      "cat": "body_health"
+    },
+    {
+      "en": "pharmacy",
+      "it": "la farmacia",
+      "cat": "services"
+    },
+    {
+      "en": "medicine",
+      "it": "la medicina",
+      "cat": "body_health"
+    },
+    {
+      "en": "phone",
+      "it": "il telefono",
+      "cat": "technology"
+    },
+    {
+      "en": "computer",
+      "it": "il computer",
+      "cat": "technology"
+    },
+    {
+      "en": "internet",
+      "it": "internet",
+      "cat": "technology"
+    },
+    {
+      "en": "email",
+      "it": "l'email",
+      "cat": "technology"
+    },
+    {
+      "en": "password",
+      "it": "la password",
+      "cat": "technology"
+    },
+    {
+      "en": "book",
+      "it": "il libro",
+      "cat": "school"
+    },
+    {
+      "en": "pen",
+      "it": "la penna",
+      "cat": "school"
+    },
+    {
+      "en": "paper",
+      "it": "la carta",
+      "cat": "school"
+    },
+    {
+      "en": "notebook",
+      "it": "il quaderno",
+      "cat": "school"
+    },
+    {
+      "en": "dictionary",
+      "it": "il dizionario",
+      "cat": "school"
+    },
+    {
+      "en": "lesson",
+      "it": "la lezione",
+      "cat": "school"
+    },
+    {
+      "en": "exercise",
+      "it": "l'esercizio",
+      "cat": "school"
+    },
+    {
+      "en": "exam",
+      "it": "l'esame",
+      "cat": "school"
+    },
+    {
+      "en": "university",
+      "it": "l'università",
+      "cat": "school"
+    },
+    {
+      "en": "teacher",
+      "it": "l'insegnante",
+      "cat": "school"
+    },
+    {
+      "en": "student",
+      "it": "lo studente",
+      "cat": "school"
+    },
+    {
+      "en": "question",
+      "it": "la domanda",
+      "cat": "school"
+    },
+    {
+      "en": "answer",
+      "it": "la risposta",
+      "cat": "school"
+    },
+    {
+      "en": "good",
+      "it": "buono",
+      "cat": "adjectives"
+    },
+    {
+      "en": "bad",
+      "it": "cattivo",
+      "cat": "adjectives"
+    },
+    {
+      "en": "big",
+      "it": "grande",
+      "cat": "adjectives"
+    },
+    {
+      "en": "small",
+      "it": "piccolo",
+      "cat": "adjectives"
+    },
+    {
+      "en": "new",
+      "it": "nuovo",
+      "cat": "adjectives"
+    },
+    {
+      "en": "old",
+      "it": "vecchio",
+      "cat": "adjectives"
+    },
+    {
+      "en": "fast",
+      "it": "veloce",
+      "cat": "adjectives"
+    },
+    {
+      "en": "slow",
+      "it": "lento",
+      "cat": "adjectives"
+    },
+    {
+      "en": "easy",
+      "it": "facile",
+      "cat": "adjectives"
+    },
+    {
+      "en": "difficult",
+      "it": "difficile",
+      "cat": "adjectives"
+    },
+    {
+      "en": "expensive",
+      "it": "caro",
+      "cat": "adjectives"
+    },
+    {
+      "en": "cheap",
+      "it": "economico",
+      "cat": "adjectives"
+    },
+    {
+      "en": "open",
+      "it": "aperto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "closed",
+      "it": "chiuso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "right",
+      "it": "corretto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "wrong",
+      "it": "sbagliato",
+      "cat": "adjectives"
+    },
+    {
+      "en": "beautiful",
+      "it": "bello",
+      "cat": "adjectives"
+    },
+    {
+      "en": "ugly",
+      "it": "brutto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "happy",
+      "it": "felice",
+      "cat": "emotions"
+    },
+    {
+      "en": "sad",
+      "it": "triste",
+      "cat": "emotions"
+    },
+    {
+      "en": "tired",
+      "it": "stanco",
+      "cat": "emotions"
+    },
+    {
+      "en": "hungry",
+      "it": "affamato",
+      "cat": "emotions"
+    },
+    {
+      "en": "thirsty",
+      "it": "assetato",
+      "cat": "emotions"
+    },
+    {
+      "en": "angry",
+      "it": "arrabbiato",
+      "cat": "emotions"
+    },
+    {
+      "en": "afraid",
+      "it": "spaventato",
+      "cat": "emotions"
+    },
+    {
+      "en": "busy",
+      "it": "occupato",
+      "cat": "work"
+    },
+    {
+      "en": "free (available)",
+      "it": "libero",
+      "cat": "work"
+    },
+    {
+      "en": "please",
+      "it": "per favore",
+      "cat": "phrases"
+    },
+    {
+      "en": "thank you",
+      "it": "grazie",
+      "cat": "phrases"
+    },
+    {
+      "en": "you're welcome",
+      "it": "prego",
+      "cat": "phrases"
+    },
+    {
+      "en": "excuse me",
+      "it": "scusi",
+      "cat": "phrases"
+    },
+    {
+      "en": "sorry",
+      "it": "mi dispiace",
+      "cat": "phrases"
+    },
+    {
+      "en": "yes",
+      "it": "sì",
+      "cat": "phrases"
+    },
+    {
+      "en": "no",
+      "it": "no",
+      "cat": "phrases"
+    },
+    {
+      "en": "I don't know",
+      "it": "non lo so",
+      "cat": "phrases"
+    },
+    {
+      "en": "I understand",
+      "it": "capisco",
+      "cat": "phrases"
+    },
+    {
+      "en": "I don't understand",
+      "it": "non capisco",
+      "cat": "phrases"
+    },
+    {
+      "en": "help",
+      "it": "aiuto",
+      "cat": "phrases"
+    },
+    {
+      "en": "how are you?",
+      "it": "come stai?",
+      "cat": "phrases"
+    },
+    {
+      "en": "I'm fine",
+      "it": "sto bene",
+      "cat": "phrases"
+    },
+    {
+      "en": "what's your name?",
+      "it": "come ti chiami?",
+      "cat": "phrases"
+    },
+    {
+      "en": "my name is ...",
+      "it": "mi chiamo ...",
+      "cat": "phrases"
+    },
+    {
+      "en": "nice to meet you",
+      "it": "piacere",
+      "cat": "phrases"
+    },
+    {
+      "en": "where is ...?",
+      "it": "dov'è ...?",
+      "cat": "phrases"
+    },
+    {
+      "en": "how much is it?",
+      "it": "quanto costa?",
+      "cat": "shopping"
+    },
+    {
+      "en": "I would like ...",
+      "it": "vorrei ...",
+      "cat": "shopping"
+    },
+    {
+      "en": "can you repeat?",
+      "it": "può ripetere?",
+      "cat": "phrases"
+    },
+    {
+      "en": "speak slowly",
+      "it": "parli piano",
+      "cat": "phrases"
+    },
+    {
+      "en": "to be",
+      "it": "essere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to have",
+      "it": "avere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to go",
+      "it": "andare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to come",
+      "it": "venire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to do",
+      "it": "fare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to say",
+      "it": "dire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to speak",
+      "it": "parlare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to listen",
+      "it": "ascoltare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to see",
+      "it": "vedere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to look",
+      "it": "guardare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to know",
+      "it": "sapere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to learn",
+      "it": "imparare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to study",
+      "it": "studiare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to read",
+      "it": "leggere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to write",
+      "it": "scrivere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to buy",
+      "it": "comprare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to pay",
+      "it": "pagare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to eat",
+      "it": "mangiare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to drink",
+      "it": "bere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to want",
+      "it": "volere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to need",
+      "it": "avere bisogno",
+      "cat": "verbs"
+    },
+    {
+      "en": "to like",
+      "it": "piacere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to love",
+      "it": "amare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to work",
+      "it": "lavorare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to live",
+      "it": "vivere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to sleep",
+      "it": "dormire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to open",
+      "it": "aprire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to close",
+      "it": "chiudere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to take",
+      "it": "prendere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to give",
+      "it": "dare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to find",
+      "it": "trovare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to wait",
+      "it": "aspettare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to call",
+      "it": "chiamare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to ask",
+      "it": "chiedere",
+      "cat": "verbs"
+    },
+    {
+      "en": "because",
+      "it": "perché",
+      "cat": "connectors"
+    },
+    {
+      "en": "but",
+      "it": "ma",
+      "cat": "connectors"
+    },
+    {
+      "en": "and",
+      "it": "e",
+      "cat": "connectors"
+    },
+    {
+      "en": "or",
+      "it": "o",
+      "cat": "connectors"
+    },
+    {
+      "en": "therefore",
+      "it": "quindi",
+      "cat": "connectors"
+    },
+    {
+      "en": "job",
+      "it": "il lavoro",
+      "cat": "work"
+    },
+    {
+      "en": "work",
+      "it": "il lavoro",
+      "cat": "work"
+    },
+    {
+      "en": "career",
+      "it": "la carriera",
+      "cat": "work"
+    },
+    {
+      "en": "office",
+      "it": "l'ufficio",
+      "cat": "work"
+    },
+    {
+      "en": "company",
+      "it": "l'azienda",
+      "cat": "work"
+    },
+    {
+      "en": "meeting",
+      "it": "la riunione",
+      "cat": "work"
+    },
+    {
+      "en": "boss",
+      "it": "il capo",
+      "cat": "work"
+    },
+    {
+      "en": "employee",
+      "it": "il dipendente",
+      "cat": "work"
+    },
+    {
+      "en": "colleague",
+      "it": "il collega",
+      "cat": "work"
+    },
+    {
+      "en": "salary",
+      "it": "lo stipendio",
+      "cat": "work"
+    },
+    {
+      "en": "contract",
+      "it": "il contratto",
+      "cat": "work"
+    },
+    {
+      "en": "experience",
+      "it": "l'esperienza",
+      "cat": "work"
+    },
+    {
+      "en": "interview",
+      "it": "il colloquio",
+      "cat": "work"
+    },
+    {
+      "en": "application",
+      "it": "la candidatura",
+      "cat": "work"
+    },
+    {
+      "en": "position",
+      "it": "la posizione",
+      "cat": "work"
+    },
+    {
+      "en": "shift",
+      "it": "il turno",
+      "cat": "work"
+    },
+    {
+      "en": "break",
+      "it": "la pausa",
+      "cat": "work"
+    },
+    {
+      "en": "task",
+      "it": "il compito",
+      "cat": "work"
+    },
+    {
+      "en": "project",
+      "it": "il progetto",
+      "cat": "work"
+    },
+    {
+      "en": "manager",
+      "it": "il responsabile",
+      "cat": "work"
+    },
+    {
+      "en": "customer",
+      "it": "il cliente",
+      "cat": "work"
+    },
+    {
+      "en": "service",
+      "it": "il servizio",
+      "cat": "services"
+    },
+    {
+      "en": "appointment",
+      "it": "l'appuntamento",
+      "cat": "work"
+    },
+    {
+      "en": "schedule",
+      "it": "il programma",
+      "cat": "work"
+    },
+    {
+      "en": "plan",
+      "it": "il piano",
+      "cat": "work"
+    },
+    {
+      "en": "goal",
+      "it": "l'obiettivo",
+      "cat": "work"
+    },
+    {
+      "en": "result",
+      "it": "il risultato",
+      "cat": "work"
+    },
+    {
+      "en": "success",
+      "it": "il successo",
+      "cat": "work"
+    },
+    {
+      "en": "failure",
+      "it": "il fallimento",
+      "cat": "work"
+    },
+    {
+      "en": "effort",
+      "it": "lo sforzo",
+      "cat": "work"
+    },
+    {
+      "en": "mistake",
+      "it": "l'errore",
+      "cat": "work"
+    },
+    {
+      "en": "solution",
+      "it": "la soluzione",
+      "cat": "work"
+    },
+    {
+      "en": "decision",
+      "it": "la decisione",
+      "cat": "work"
+    },
+    {
+      "en": "choice",
+      "it": "la scelta",
+      "cat": "work"
+    },
+    {
+      "en": "opportunity",
+      "it": "l'opportunità",
+      "cat": "work"
+    },
+    {
+      "en": "chance",
+      "it": "la possibilità",
+      "cat": "work"
+    },
+    {
+      "en": "risk",
+      "it": "il rischio",
+      "cat": "work"
+    },
+    {
+      "en": "responsibility",
+      "it": "la responsabilità",
+      "cat": "work"
+    },
+    {
+      "en": "advantage",
+      "it": "il vantaggio",
+      "cat": "work"
+    },
+    {
+      "en": "disadvantage",
+      "it": "lo svantaggio",
+      "cat": "work"
+    },
+    {
+      "en": "skill",
+      "it": "l'abilità",
+      "cat": "work"
+    },
+    {
+      "en": "knowledge",
+      "it": "la conoscenza",
+      "cat": "work"
+    },
+    {
+      "en": "training",
+      "it": "la formazione",
+      "cat": "work"
+    },
+    {
+      "en": "development",
+      "it": "lo sviluppo",
+      "cat": "work"
+    },
+    {
+      "en": "promotion",
+      "it": "la promozione",
+      "cat": "work"
+    },
+    {
+      "en": "retirement",
+      "it": "la pensione",
+      "cat": "work"
+    },
+    {
+      "en": "shop",
+      "it": "il negozio",
+      "cat": "shopping"
+    },
+    {
+      "en": "shopping",
+      "it": "lo shopping",
+      "cat": "shopping"
+    },
+    {
+      "en": "price",
+      "it": "il prezzo",
+      "cat": "shopping"
+    },
+    {
+      "en": "cost",
+      "it": "il costo",
+      "cat": "shopping"
+    },
+    {
+      "en": "discount",
+      "it": "lo sconto",
+      "cat": "shopping"
+    },
+    {
+      "en": "receipt",
+      "it": "la ricevuta",
+      "cat": "shopping"
+    },
+    {
+      "en": "cash",
+      "it": "contanti",
+      "cat": "shopping"
+    },
+    {
+      "en": "credit card",
+      "it": "la carta di credito",
+      "cat": "shopping"
+    },
+    {
+      "en": "change (money)",
+      "it": "il resto",
+      "cat": "shopping"
+    },
+    {
+      "en": "wallet",
+      "it": "il portafoglio",
+      "cat": "shopping"
+    },
+    {
+      "en": "bag",
+      "it": "la borsa",
+      "cat": "shopping"
+    },
+    {
+      "en": "size",
+      "it": "la taglia",
+      "cat": "shopping"
+    },
+    {
+      "en": "color",
+      "it": "il colore",
+      "cat": "shopping"
+    },
+    {
+      "en": "return (product)",
+      "it": "il reso",
+      "cat": "shopping"
+    },
+    {
+      "en": "exchange",
+      "it": "lo scambio",
+      "cat": "shopping"
+    },
+    {
+      "en": "trip",
+      "it": "il viaggio",
+      "cat": "places_travel"
+    },
+    {
+      "en": "journey",
+      "it": "il viaggio",
+      "cat": "places_travel"
+    },
+    {
+      "en": "vacation",
+      "it": "la vacanza",
+      "cat": "places_travel"
+    },
+    {
+      "en": "holiday",
+      "it": "la vacanza",
+      "cat": "places_travel"
+    },
+    {
+      "en": "tour",
+      "it": "il tour",
+      "cat": "places_travel"
+    },
+    {
+      "en": "guide",
+      "it": "la guida",
+      "cat": "places_travel"
+    },
+    {
+      "en": "reservation",
+      "it": "la prenotazione",
+      "cat": "places_travel"
+    },
+    {
+      "en": "room",
+      "it": "la camera",
+      "cat": "places_travel"
+    },
+    {
+      "en": "passport",
+      "it": "il passaporto",
+      "cat": "travel_admin"
+    },
+    {
+      "en": "identity card",
+      "it": "la carta d'identità",
+      "cat": "travel_admin"
+    },
+    {
+      "en": "luggage",
+      "it": "il bagaglio",
+      "cat": "places_travel"
+    },
+    {
+      "en": "suitcase",
+      "it": "la valigia",
+      "cat": "places_travel"
+    },
+    {
+      "en": "flight",
+      "it": "il volo",
+      "cat": "places_travel"
+    },
+    {
+      "en": "departure",
+      "it": "la partenza",
+      "cat": "places_travel"
+    },
+    {
+      "en": "arrival",
+      "it": "l'arrivo",
+      "cat": "places_travel"
+    },
+    {
+      "en": "delay",
+      "it": "il ritardo",
+      "cat": "places_travel"
+    },
+    {
+      "en": "border",
+      "it": "il confine",
+      "cat": "places_travel"
+    },
+    {
+      "en": "country",
+      "it": "il paese",
+      "cat": "places_travel"
+    },
+    {
+      "en": "capital",
+      "it": "la capitale",
+      "cat": "places_travel"
+    },
+    {
+      "en": "region",
+      "it": "la regione",
+      "cat": "places_travel"
+    },
+    {
+      "en": "village",
+      "it": "il villaggio",
+      "cat": "places_travel"
+    },
+    {
+      "en": "north",
+      "it": "il nord",
+      "cat": "places_travel"
+    },
+    {
+      "en": "south",
+      "it": "il sud",
+      "cat": "places_travel"
+    },
+    {
+      "en": "east",
+      "it": "l'est",
+      "cat": "places_travel"
+    },
+    {
+      "en": "west",
+      "it": "l'ovest",
+      "cat": "places_travel"
+    },
+    {
+      "en": "conversation",
+      "it": "la conversazione",
+      "cat": "communication"
+    },
+    {
+      "en": "discussion",
+      "it": "la discussione",
+      "cat": "communication"
+    },
+    {
+      "en": "argument",
+      "it": "la discussione",
+      "cat": "communication"
+    },
+    {
+      "en": "message",
+      "it": "il messaggio",
+      "cat": "communication"
+    },
+    {
+      "en": "information",
+      "it": "l'informazione",
+      "cat": "communication"
+    },
+    {
+      "en": "news",
+      "it": "le notizie",
+      "cat": "communication"
+    },
+    {
+      "en": "call",
+      "it": "la chiamata",
+      "cat": "communication"
+    },
+    {
+      "en": "voice",
+      "it": "la voce",
+      "cat": "communication"
+    },
+    {
+      "en": "language",
+      "it": "la lingua",
+      "cat": "communication"
+    },
+    {
+      "en": "word",
+      "it": "la parola",
+      "cat": "communication"
+    },
+    {
+      "en": "sentence",
+      "it": "la frase",
+      "cat": "communication"
+    },
+    {
+      "en": "meaning",
+      "it": "il significato",
+      "cat": "communication"
+    },
+    {
+      "en": "example",
+      "it": "l'esempio",
+      "cat": "communication"
+    },
+    {
+      "en": "opinion",
+      "it": "l'opinione",
+      "cat": "communication"
+    },
+    {
+      "en": "idea",
+      "it": "l'idea",
+      "cat": "communication"
+    },
+    {
+      "en": "reason",
+      "it": "la ragione",
+      "cat": "communication"
+    },
+    {
+      "en": "explanation",
+      "it": "la spiegazione",
+      "cat": "communication"
+    },
+    {
+      "en": "question",
+      "it": "la domanda",
+      "cat": "communication"
+    },
+    {
+      "en": "answer",
+      "it": "la risposta",
+      "cat": "communication"
+    },
+    {
+      "en": "story",
+      "it": "la storia",
+      "cat": "communication"
+    },
+    {
+      "en": "text",
+      "it": "il testo",
+      "cat": "communication"
+    },
+    {
+      "en": "article",
+      "it": "l'articolo",
+      "cat": "communication"
+    },
+    {
+      "en": "health",
+      "it": "la salute",
+      "cat": "body_health"
+    },
+    {
+      "en": "illness",
+      "it": "la malattia",
+      "cat": "body_health"
+    },
+    {
+      "en": "symptom",
+      "it": "il sintomo",
+      "cat": "body_health"
+    },
+    {
+      "en": "fever",
+      "it": "la febbre",
+      "cat": "body_health"
+    },
+    {
+      "en": "cold (illness)",
+      "it": "il raffreddore",
+      "cat": "body_health"
+    },
+    {
+      "en": "cough",
+      "it": "la tosse",
+      "cat": "body_health"
+    },
+    {
+      "en": "treatment",
+      "it": "il trattamento",
+      "cat": "body_health"
+    },
+    {
+      "en": "insurance",
+      "it": "l'assicurazione",
+      "cat": "body_health"
+    },
+    {
+      "en": "emergency",
+      "it": "l'emergenza",
+      "cat": "body_health"
+    },
+    {
+      "en": "relationship",
+      "it": "la relazione",
+      "cat": "people_family"
+    },
+    {
+      "en": "marriage",
+      "it": "il matrimonio",
+      "cat": "people_family"
+    },
+    {
+      "en": "wedding",
+      "it": "il matrimonio",
+      "cat": "people_family"
+    },
+    {
+      "en": "partner",
+      "it": "il partner",
+      "cat": "people_family"
+    },
+    {
+      "en": "neighbor",
+      "it": "il vicino",
+      "cat": "people_family"
+    },
+    {
+      "en": "community",
+      "it": "la comunità",
+      "cat": "people_family"
+    },
+    {
+      "en": "society",
+      "it": "la società",
+      "cat": "people_family"
+    },
+    {
+      "en": "problem",
+      "it": "il problema",
+      "cat": "misc"
+    },
+    {
+      "en": "situation",
+      "it": "la situazione",
+      "cat": "misc"
+    },
+    {
+      "en": "change",
+      "it": "il cambiamento",
+      "cat": "misc"
+    },
+    {
+      "en": "difference",
+      "it": "la differenza",
+      "cat": "misc"
+    },
+    {
+      "en": "similarity",
+      "it": "la somiglianza",
+      "cat": "misc"
+    },
+    {
+      "en": "importance",
+      "it": "l'importanza",
+      "cat": "misc"
+    },
+    {
+      "en": "value",
+      "it": "il valore",
+      "cat": "misc"
+    },
+    {
+      "en": "quality",
+      "it": "la qualità",
+      "cat": "misc"
+    },
+    {
+      "en": "quantity",
+      "it": "la quantità",
+      "cat": "misc"
+    },
+    {
+      "en": "amount",
+      "it": "la quantità",
+      "cat": "misc"
+    },
+    {
+      "en": "type",
+      "it": "il tipo",
+      "cat": "misc"
+    },
+    {
+      "en": "kind",
+      "it": "il tipo",
+      "cat": "misc"
+    },
+    {
+      "en": "example",
+      "it": "l'esempio",
+      "cat": "misc"
+    },
+    {
+      "en": "fact",
+      "it": "il fatto",
+      "cat": "misc"
+    },
+    {
+      "en": "truth",
+      "it": "la verità",
+      "cat": "misc"
+    },
+    {
+      "en": "lie",
+      "it": "la bugia",
+      "cat": "misc"
+    },
+    {
+      "en": "law",
+      "it": "la legge",
+      "cat": "misc"
+    },
+    {
+      "en": "rule",
+      "it": "la regola",
+      "cat": "misc"
+    },
+    {
+      "en": "system",
+      "it": "il sistema",
+      "cat": "misc"
+    },
+    {
+      "en": "method",
+      "it": "il metodo",
+      "cat": "misc"
+    },
+    {
+      "en": "process",
+      "it": "il processo",
+      "cat": "misc"
+    },
+    {
+      "en": "activity",
+      "it": "l'attività",
+      "cat": "misc"
+    },
+    {
+      "en": "experience",
+      "it": "l'esperienza",
+      "cat": "misc"
+    },
+    {
+      "en": "moment",
+      "it": "il momento",
+      "cat": "misc"
+    },
+    {
+      "en": "period",
+      "it": "il periodo",
+      "cat": "misc"
+    },
+    {
+      "en": "beginning",
+      "it": "l'inizio",
+      "cat": "misc"
+    },
+    {
+      "en": "end",
+      "it": "la fine",
+      "cat": "misc"
+    },
+    {
+      "en": "middle",
+      "it": "il mezzo",
+      "cat": "misc"
+    },
+    {
+      "en": "level",
+      "it": "il livello",
+      "cat": "misc"
+    },
+    {
+      "en": "support",
+      "it": "il supporto",
+      "cat": "misc"
+    },
+    {
+      "en": "control",
+      "it": "il controllo",
+      "cat": "misc"
+    },
+    {
+      "en": "to become",
+      "it": "diventare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to begin",
+      "it": "cominciare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to continue",
+      "it": "continuare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to stop",
+      "it": "smettere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to finish",
+      "it": "finire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to arrive",
+      "it": "arrivare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to leave",
+      "it": "partire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to enter",
+      "it": "entrare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to return",
+      "it": "tornare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to stay",
+      "it": "rimanere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to bring",
+      "it": "portare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to carry",
+      "it": "portare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to send",
+      "it": "inviare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to receive",
+      "it": "ricevere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to answer",
+      "it": "rispondere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to explain",
+      "it": "spiegare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to describe",
+      "it": "descrivere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to show",
+      "it": "mostrare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to prepare",
+      "it": "preparare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to cook",
+      "it": "cucinare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to clean",
+      "it": "pulire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to wash",
+      "it": "lavare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to build",
+      "it": "costruire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to move",
+      "it": "muovere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to move (house)",
+      "it": "trasferirsi",
+      "cat": "verbs"
+    },
+    {
+      "en": "to start (engine)",
+      "it": "accendere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to turn off",
+      "it": "spegnere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to sit",
+      "it": "sedere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to stand",
+      "it": "stare in piedi",
+      "cat": "verbs"
+    },
+    {
+      "en": "to lie down",
+      "it": "sdraiarsi",
+      "cat": "verbs"
+    },
+    {
+      "en": "to wake up",
+      "it": "svegliarsi",
+      "cat": "verbs"
+    },
+    {
+      "en": "to get up",
+      "it": "alzarsi",
+      "cat": "verbs"
+    },
+    {
+      "en": "to go out",
+      "it": "uscire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to come back",
+      "it": "tornare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to happen",
+      "it": "succedere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to use",
+      "it": "usare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to try",
+      "it": "provare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to decide",
+      "it": "decidere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to choose",
+      "it": "scegliere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to agree",
+      "it": "essere d'accordo",
+      "cat": "verbs"
+    },
+    {
+      "en": "to disagree",
+      "it": "non essere d'accordo",
+      "cat": "verbs"
+    },
+    {
+      "en": "to allow",
+      "it": "permettere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to forbid",
+      "it": "vietare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to hope",
+      "it": "sperare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to expect",
+      "it": "aspettarsi",
+      "cat": "verbs"
+    },
+    {
+      "en": "to prefer",
+      "it": "preferire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to offer",
+      "it": "offrire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to order",
+      "it": "ordinare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to spend",
+      "it": "spendere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to cost",
+      "it": "costare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to save (money)",
+      "it": "risparmiare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to borrow",
+      "it": "prendere in prestito",
+      "cat": "verbs"
+    },
+    {
+      "en": "to lend",
+      "it": "prestare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to win",
+      "it": "vincere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to lose",
+      "it": "perdere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to search",
+      "it": "cercare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to meet",
+      "it": "incontrare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to marry",
+      "it": "sposare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to get married",
+      "it": "sposarsi",
+      "cat": "verbs"
+    },
+    {
+      "en": "to visit",
+      "it": "visitare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to invite",
+      "it": "invitare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to answer (phone)",
+      "it": "rispondere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to ask a question",
+      "it": "fare una domanda",
+      "cat": "verbs"
+    },
+    {
+      "en": "to complain",
+      "it": "lamentarsi",
+      "cat": "verbs"
+    },
+    {
+      "en": "to apologize",
+      "it": "scusarsi",
+      "cat": "verbs"
+    },
+    {
+      "en": "to thank",
+      "it": "ringraziare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to promise",
+      "it": "promettere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to remember",
+      "it": "ricordare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to forget",
+      "it": "dimenticare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to believe",
+      "it": "credere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to think",
+      "it": "pensare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to feel",
+      "it": "sentire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to hear",
+      "it": "sentire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to watch",
+      "it": "guardare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to look at",
+      "it": "guardare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to seem",
+      "it": "sembrare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to mean",
+      "it": "significare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to depend",
+      "it": "dipendere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to include",
+      "it": "includere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to add",
+      "it": "aggiungere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to remove",
+      "it": "rimuovere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to reduce",
+      "it": "ridurre",
+      "cat": "verbs"
+    },
+    {
+      "en": "to increase",
+      "it": "aumentare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to improve",
+      "it": "migliorare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to change",
+      "it": "cambiare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to grow",
+      "it": "crescere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to develop",
+      "it": "sviluppare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to support",
+      "it": "sostenere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to control",
+      "it": "controllare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to manage",
+      "it": "gestire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to lead",
+      "it": "guidare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to follow",
+      "it": "seguire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to pass",
+      "it": "passare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to fail",
+      "it": "fallire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to succeed",
+      "it": "riuscire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to create",
+      "it": "creare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to produce",
+      "it": "produrre",
+      "cat": "verbs"
+    },
+    {
+      "en": "to happen",
+      "it": "accadere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to exist",
+      "it": "esistere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to die",
+      "it": "morire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to kill",
+      "it": "uccidere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to travel",
+      "it": "viaggiare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to drive",
+      "it": "guidare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to ride",
+      "it": "viaggiare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to swim",
+      "it": "nuotare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to run",
+      "it": "correre",
+      "cat": "verbs"
+    },
+    {
+      "en": "to walk",
+      "it": "camminare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to jump",
+      "it": "saltare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to fall",
+      "it": "cadere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to break",
+      "it": "rompere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to fix",
+      "it": "riparare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to repair",
+      "it": "riparare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to lock",
+      "it": "chiudere a chiave",
+      "cat": "verbs"
+    },
+    {
+      "en": "to unlock",
+      "it": "aprire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to turn",
+      "it": "girare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to push",
+      "it": "spingere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to pull",
+      "it": "tirare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to lift",
+      "it": "sollevare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to throw",
+      "it": "lanciare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to catch",
+      "it": "prendere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to win (a match)",
+      "it": "vincere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to lose (a match)",
+      "it": "perdere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to start (project)",
+      "it": "iniziare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to finish (task)",
+      "it": "terminare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to plan",
+      "it": "pianificare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to organize",
+      "it": "organizzare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to compare",
+      "it": "confrontare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to connect",
+      "it": "collegare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to separate",
+      "it": "separare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to repeat",
+      "it": "ripetere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to translate",
+      "it": "tradurre",
+      "cat": "verbs"
+    },
+    {
+      "en": "to understand",
+      "it": "capire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to practice",
+      "it": "praticare",
+      "cat": "verbs"
+    },
+    {
+      "en": "important",
+      "it": "importante",
+      "cat": "adjectives"
+    },
+    {
+      "en": "necessary",
+      "it": "necessario",
+      "cat": "adjectives"
+    },
+    {
+      "en": "possible",
+      "it": "possibile",
+      "cat": "adjectives"
+    },
+    {
+      "en": "impossible",
+      "it": "impossibile",
+      "cat": "adjectives"
+    },
+    {
+      "en": "available",
+      "it": "disponibile",
+      "cat": "adjectives"
+    },
+    {
+      "en": "useful",
+      "it": "utile",
+      "cat": "adjectives"
+    },
+    {
+      "en": "useless",
+      "it": "inutile",
+      "cat": "adjectives"
+    },
+    {
+      "en": "safe",
+      "it": "sicuro",
+      "cat": "adjectives"
+    },
+    {
+      "en": "dangerous",
+      "it": "pericoloso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "serious",
+      "it": "serio",
+      "cat": "adjectives"
+    },
+    {
+      "en": "funny",
+      "it": "divertente",
+      "cat": "adjectives"
+    },
+    {
+      "en": "interesting",
+      "it": "interessante",
+      "cat": "adjectives"
+    },
+    {
+      "en": "boring",
+      "it": "noioso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "different",
+      "it": "diverso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "similar",
+      "it": "simile",
+      "cat": "adjectives"
+    },
+    {
+      "en": "same",
+      "it": "uguale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "normal",
+      "it": "normale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "strange",
+      "it": "strano",
+      "cat": "adjectives"
+    },
+    {
+      "en": "typical",
+      "it": "tipico",
+      "cat": "adjectives"
+    },
+    {
+      "en": "special",
+      "it": "speciale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "general",
+      "it": "generale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "private",
+      "it": "privato",
+      "cat": "adjectives"
+    },
+    {
+      "en": "public",
+      "it": "pubblico",
+      "cat": "adjectives"
+    },
+    {
+      "en": "personal",
+      "it": "personale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "local",
+      "it": "locale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "national",
+      "it": "nazionale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "international",
+      "it": "internazionale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "daily",
+      "it": "quotidiano",
+      "cat": "adjectives"
+    },
+    {
+      "en": "weekly",
+      "it": "settimanale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "monthly",
+      "it": "mensile",
+      "cat": "adjectives"
+    },
+    {
+      "en": "annual",
+      "it": "annuale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "early",
+      "it": "presto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "late",
+      "it": "tardi",
+      "cat": "adjectives"
+    },
+    {
+      "en": "ready",
+      "it": "pronto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "busy",
+      "it": "occupato",
+      "cat": "adjectives"
+    },
+    {
+      "en": "free",
+      "it": "libero",
+      "cat": "adjectives"
+    },
+    {
+      "en": "quiet",
+      "it": "tranquillo",
+      "cat": "adjectives"
+    },
+    {
+      "en": "noisy",
+      "it": "rumoroso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "clean",
+      "it": "pulito",
+      "cat": "adjectives"
+    },
+    {
+      "en": "dirty",
+      "it": "sporco",
+      "cat": "adjectives"
+    },
+    {
+      "en": "full",
+      "it": "pieno",
+      "cat": "adjectives"
+    },
+    {
+      "en": "empty",
+      "it": "vuoto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "broken",
+      "it": "rotto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "fixed",
+      "it": "riparato",
+      "cat": "adjectives"
+    },
+    {
+      "en": "strong",
+      "it": "forte",
+      "cat": "adjectives"
+    },
+    {
+      "en": "weak",
+      "it": "debole",
+      "cat": "adjectives"
+    },
+    {
+      "en": "heavy",
+      "it": "pesante",
+      "cat": "adjectives"
+    },
+    {
+      "en": "light (not heavy)",
+      "it": "leggero",
+      "cat": "adjectives"
+    },
+    {
+      "en": "hard",
+      "it": "duro",
+      "cat": "adjectives"
+    },
+    {
+      "en": "soft",
+      "it": "morbido",
+      "cat": "adjectives"
+    },
+    {
+      "en": "thick",
+      "it": "spesso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "thin",
+      "it": "sottile",
+      "cat": "adjectives"
+    },
+    {
+      "en": "wide",
+      "it": "ampio",
+      "cat": "adjectives"
+    },
+    {
+      "en": "narrow",
+      "it": "stretto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "deep",
+      "it": "profondo",
+      "cat": "adjectives"
+    },
+    {
+      "en": "shallow",
+      "it": "poco profondo",
+      "cat": "adjectives"
+    },
+    {
+      "en": "high",
+      "it": "alto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "low",
+      "it": "basso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "long",
+      "it": "lungo",
+      "cat": "adjectives"
+    },
+    {
+      "en": "short",
+      "it": "corto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "rich",
+      "it": "ricco",
+      "cat": "adjectives"
+    },
+    {
+      "en": "poor",
+      "it": "povero",
+      "cat": "adjectives"
+    },
+    {
+      "en": "free (no cost)",
+      "it": "gratis",
+      "cat": "adjectives"
+    },
+    {
+      "en": "correct",
+      "it": "corretto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "incorrect",
+      "it": "incorretto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "true",
+      "it": "vero",
+      "cat": "adjectives"
+    },
+    {
+      "en": "false",
+      "it": "falso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "clear",
+      "it": "chiaro",
+      "cat": "adjectives"
+    },
+    {
+      "en": "unclear",
+      "it": "poco chiaro",
+      "cat": "adjectives"
+    },
+    {
+      "en": "simple",
+      "it": "semplice",
+      "cat": "adjectives"
+    },
+    {
+      "en": "complicated",
+      "it": "complicato",
+      "cat": "adjectives"
+    },
+    {
+      "en": "kind",
+      "it": "gentile",
+      "cat": "adjectives"
+    },
+    {
+      "en": "polite",
+      "it": "educato",
+      "cat": "adjectives"
+    },
+    {
+      "en": "rude",
+      "it": "maleducato",
+      "cat": "adjectives"
+    },
+    {
+      "en": "friendly",
+      "it": "amichevole",
+      "cat": "adjectives"
+    },
+    {
+      "en": "unfriendly",
+      "it": "scortese",
+      "cat": "adjectives"
+    },
+    {
+      "en": "honest",
+      "it": "onesto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "dishonest",
+      "it": "disonesto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "brave",
+      "it": "coraggioso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "coward",
+      "it": "codardo",
+      "cat": "adjectives"
+    },
+    {
+      "en": "patient",
+      "it": "paziente",
+      "cat": "adjectives"
+    },
+    {
+      "en": "impatient",
+      "it": "impaziente",
+      "cat": "adjectives"
+    },
+    {
+      "en": "careful",
+      "it": "attento",
+      "cat": "adjectives"
+    },
+    {
+      "en": "careless",
+      "it": "disattento",
+      "cat": "adjectives"
+    },
+    {
+      "en": "responsible",
+      "it": "responsabile",
+      "cat": "adjectives"
+    },
+    {
+      "en": "irresponsible",
+      "it": "irresponsabile",
+      "cat": "adjectives"
+    },
+    {
+      "en": "successful",
+      "it": "di successo",
+      "cat": "adjectives"
+    },
+    {
+      "en": "unsuccessful",
+      "it": "non riuscito",
+      "cat": "adjectives"
+    },
+    {
+      "en": "lucky",
+      "it": "fortunato",
+      "cat": "adjectives"
+    },
+    {
+      "en": "unlucky",
+      "it": "sfortunato",
+      "cat": "adjectives"
+    },
+    {
+      "en": "proud",
+      "it": "orgoglioso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "ashamed",
+      "it": "vergognoso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "surprised",
+      "it": "sorpreso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "worried",
+      "it": "preoccupato",
+      "cat": "adjectives"
+    },
+    {
+      "en": "calm",
+      "it": "calmo",
+      "cat": "adjectives"
+    },
+    {
+      "en": "nervous",
+      "it": "nervoso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "stressed",
+      "it": "stressato",
+      "cat": "adjectives"
+    },
+    {
+      "en": "relaxed",
+      "it": "rilassato",
+      "cat": "adjectives"
+    },
+    {
+      "en": "reason",
+      "it": "la ragione",
+      "cat": "misc"
+    },
+    {
+      "en": "cause",
+      "it": "la causa",
+      "cat": "misc"
+    },
+    {
+      "en": "effect",
+      "it": "l'effetto",
+      "cat": "misc"
+    },
+    {
+      "en": "goal",
+      "it": "l'obiettivo",
+      "cat": "misc"
+    },
+    {
+      "en": "purpose",
+      "it": "lo scopo",
+      "cat": "misc"
+    },
+    {
+      "en": "result",
+      "it": "il risultato",
+      "cat": "misc"
+    },
+    {
+      "en": "consequence",
+      "it": "la conseguenza",
+      "cat": "misc"
+    },
+    {
+      "en": "condition",
+      "it": "la condizione",
+      "cat": "misc"
+    },
+    {
+      "en": "event",
+      "it": "l'evento",
+      "cat": "misc"
+    },
+    {
+      "en": "option",
+      "it": "l'opzione",
+      "cat": "misc"
+    },
+    {
+      "en": "choice",
+      "it": "la scelta",
+      "cat": "misc"
+    },
+    {
+      "en": "decision",
+      "it": "la decisione",
+      "cat": "misc"
+    },
+    {
+      "en": "agreement",
+      "it": "l'accordo",
+      "cat": "misc"
+    },
+    {
+      "en": "solution",
+      "it": "la soluzione",
+      "cat": "misc"
+    },
+    {
+      "en": "difficulty",
+      "it": "la difficoltà",
+      "cat": "misc"
+    },
+    {
+      "en": "success",
+      "it": "il successo",
+      "cat": "misc"
+    },
+    {
+      "en": "failure",
+      "it": "il fallimento",
+      "cat": "misc"
+    },
+    {
+      "en": "mistake",
+      "it": "l'errore",
+      "cat": "misc"
+    },
+    {
+      "en": "risk",
+      "it": "il rischio",
+      "cat": "misc"
+    },
+    {
+      "en": "danger",
+      "it": "il pericolo",
+      "cat": "misc"
+    },
+    {
+      "en": "advantage",
+      "it": "il vantaggio",
+      "cat": "misc"
+    },
+    {
+      "en": "disadvantage",
+      "it": "lo svantaggio",
+      "cat": "misc"
+    },
+    {
+      "en": "priority",
+      "it": "la priorità",
+      "cat": "misc"
+    },
+    {
+      "en": "plan",
+      "it": "il piano",
+      "cat": "misc"
+    },
+    {
+      "en": "project",
+      "it": "il progetto",
+      "cat": "misc"
+    },
+    {
+      "en": "program",
+      "it": "il programma",
+      "cat": "misc"
+    },
+    {
+      "en": "step",
+      "it": "il passo",
+      "cat": "misc"
+    },
+    {
+      "en": "progress",
+      "it": "il progresso",
+      "cat": "misc"
+    },
+    {
+      "en": "development",
+      "it": "lo sviluppo",
+      "cat": "misc"
+    },
+    {
+      "en": "growth",
+      "it": "la crescita",
+      "cat": "misc"
+    },
+    {
+      "en": "improvement",
+      "it": "il miglioramento",
+      "cat": "misc"
+    },
+    {
+      "en": "responsibility",
+      "it": "la responsabilità",
+      "cat": "misc"
+    },
+    {
+      "en": "news",
+      "it": "la notizia",
+      "cat": "communication"
+    },
+    {
+      "en": "detail",
+      "it": "il dettaglio",
+      "cat": "communication"
+    },
+    {
+      "en": "fact",
+      "it": "il fatto",
+      "cat": "communication"
+    },
+    {
+      "en": "truth",
+      "it": "la verità",
+      "cat": "communication"
+    },
+    {
+      "en": "lie",
+      "it": "la bugia",
+      "cat": "communication"
+    },
+    {
+      "en": "argument",
+      "it": "l'argomento",
+      "cat": "communication"
+    },
+    {
+      "en": "topic",
+      "it": "l'argomento",
+      "cat": "communication"
+    },
+    {
+      "en": "description",
+      "it": "la descrizione",
+      "cat": "communication"
+    },
+    {
+      "en": "budget",
+      "it": "il budget",
+      "cat": "shopping"
+    },
+    {
+      "en": "limit",
+      "it": "il limite",
+      "cat": "misc"
+    },
+    {
+      "en": "standard",
+      "it": "lo standard",
+      "cat": "misc"
+    },
+    {
+      "en": "part",
+      "it": "la parte",
+      "cat": "misc"
+    },
+    {
+      "en": "whole",
+      "it": "il tutto",
+      "cat": "misc"
+    },
+    {
+      "en": "rest",
+      "it": "il resto",
+      "cat": "misc"
+    },
+    {
+      "en": "space",
+      "it": "lo spazio",
+      "cat": "misc"
+    },
+    {
+      "en": "place",
+      "it": "il posto",
+      "cat": "misc"
+    },
+    {
+      "en": "time",
+      "it": "il tempo",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "moment",
+      "it": "il momento",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "period",
+      "it": "il periodo",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "freedom",
+      "it": "la libertà",
+      "cat": "misc"
+    },
+    {
+      "en": "justice",
+      "it": "la giustizia",
+      "cat": "misc"
+    },
+    {
+      "en": "rights",
+      "it": "i diritti",
+      "cat": "misc"
+    },
+    {
+      "en": "duty",
+      "it": "il dovere",
+      "cat": "misc"
+    },
+    {
+      "en": "respect",
+      "it": "il rispetto",
+      "cat": "misc"
+    },
+    {
+      "en": "trust",
+      "it": "la fiducia",
+      "cat": "misc"
+    },
+    {
+      "en": "fear",
+      "it": "la paura",
+      "cat": "emotions"
+    },
+    {
+      "en": "hope",
+      "it": "la speranza",
+      "cat": "emotions"
+    },
+    {
+      "en": "happiness",
+      "it": "la felicità",
+      "cat": "emotions"
+    },
+    {
+      "en": "sadness",
+      "it": "la tristezza",
+      "cat": "emotions"
+    },
+    {
+      "en": "anger",
+      "it": "la rabbia",
+      "cat": "emotions"
+    },
+    {
+      "en": "stress",
+      "it": "lo stress",
+      "cat": "emotions"
+    },
+    {
+      "en": "education",
+      "it": "l'istruzione",
+      "cat": "school"
+    },
+    {
+      "en": "subject",
+      "it": "la materia",
+      "cat": "school"
+    },
+    {
+      "en": "course",
+      "it": "il corso",
+      "cat": "school"
+    },
+    {
+      "en": "homework",
+      "it": "i compiti",
+      "cat": "school"
+    },
+    {
+      "en": "grade",
+      "it": "il voto",
+      "cat": "school"
+    },
+    {
+      "en": "mark",
+      "it": "il voto",
+      "cat": "school"
+    },
+    {
+      "en": "certificate",
+      "it": "il certificato",
+      "cat": "school"
+    },
+    {
+      "en": "degree",
+      "it": "la laurea",
+      "cat": "school"
+    },
+    {
+      "en": "scholarship",
+      "it": "la borsa di studio",
+      "cat": "school"
+    },
+    {
+      "en": "library",
+      "it": "la biblioteca",
+      "cat": "school"
+    },
+    {
+      "en": "note (annotation)",
+      "it": "l'appunto",
+      "cat": "school"
+    },
+    {
+      "en": "summary",
+      "it": "il riassunto",
+      "cat": "school"
+    },
+    {
+      "en": "topic (school)",
+      "it": "il tema",
+      "cat": "school"
+    },
+    {
+      "en": "presentation",
+      "it": "la presentazione",
+      "cat": "school"
+    },
+    {
+      "en": "group",
+      "it": "il gruppo",
+      "cat": "school"
+    },
+    {
+      "en": "team",
+      "it": "la squadra",
+      "cat": "work"
+    },
+    {
+      "en": "deadline",
+      "it": "la scadenza",
+      "cat": "work"
+    },
+    {
+      "en": "contract (work)",
+      "it": "il contratto",
+      "cat": "work"
+    },
+    {
+      "en": "part-time",
+      "it": "a tempo parziale",
+      "cat": "work"
+    },
+    {
+      "en": "full-time",
+      "it": "a tempo pieno",
+      "cat": "work"
+    },
+    {
+      "en": "overtime",
+      "it": "lo straordinario",
+      "cat": "work"
+    },
+    {
+      "en": "invoice",
+      "it": "la fattura",
+      "cat": "shopping"
+    },
+    {
+      "en": "tax",
+      "it": "la tassa",
+      "cat": "travel_admin"
+    },
+    {
+      "en": "rent",
+      "it": "l'affitto",
+      "cat": "home"
+    },
+    {
+      "en": "bill (invoice)",
+      "it": "la bolletta",
+      "cat": "home"
+    },
+    {
+      "en": "electricity",
+      "it": "l'elettricità",
+      "cat": "home"
+    },
+    {
+      "en": "gas",
+      "it": "il gas",
+      "cat": "home"
+    },
+    {
+      "en": "heating",
+      "it": "il riscaldamento",
+      "cat": "home"
+    },
+    {
+      "en": "internet connection",
+      "it": "la connessione internet",
+      "cat": "technology"
+    },
+    {
+      "en": "Wi-Fi",
+      "it": "il Wi-Fi",
+      "cat": "technology"
+    },
+    {
+      "en": "website",
+      "it": "il sito web",
+      "cat": "technology"
+    },
+    {
+      "en": "app",
+      "it": "l'app",
+      "cat": "technology"
+    },
+    {
+      "en": "update",
+      "it": "l'aggiornamento",
+      "cat": "technology"
+    },
+    {
+      "en": "download",
+      "it": "il download",
+      "cat": "technology"
+    },
+    {
+      "en": "upload",
+      "it": "l'upload",
+      "cat": "technology"
+    },
+    {
+      "en": "file",
+      "it": "il file",
+      "cat": "technology"
+    },
+    {
+      "en": "folder",
+      "it": "la cartella",
+      "cat": "technology"
+    },
+    {
+      "en": "screen",
+      "it": "lo schermo",
+      "cat": "technology"
+    },
+    {
+      "en": "keyboard",
+      "it": "la tastiera",
+      "cat": "technology"
+    },
+    {
+      "en": "mouse",
+      "it": "il mouse",
+      "cat": "technology"
+    },
+    {
+      "en": "printer",
+      "it": "la stampante",
+      "cat": "technology"
+    },
+    {
+      "en": "camera (device)",
+      "it": "la fotocamera",
+      "cat": "technology"
+    },
+    {
+      "en": "battery",
+      "it": "la batteria",
+      "cat": "technology"
+    },
+    {
+      "en": "charger",
+      "it": "il caricatore",
+      "cat": "technology"
+    },
+    {
+      "en": "environment",
+      "it": "l'ambiente",
+      "cat": "nature"
+    },
+    {
+      "en": "nature",
+      "it": "la natura",
+      "cat": "nature"
+    },
+    {
+      "en": "pollution",
+      "it": "l'inquinamento",
+      "cat": "nature"
+    },
+    {
+      "en": "waste",
+      "it": "i rifiuti",
+      "cat": "nature"
+    },
+    {
+      "en": "recycling",
+      "it": "il riciclo",
+      "cat": "nature"
+    },
+    {
+      "en": "plastic",
+      "it": "la plastica",
+      "cat": "nature"
+    },
+    {
+      "en": "energy",
+      "it": "l'energia",
+      "cat": "nature"
+    },
+    {
+      "en": "electric car",
+      "it": "l'auto elettrica",
+      "cat": "technology"
+    },
+    {
+      "en": "traffic",
+      "it": "il traffico",
+      "cat": "places_travel"
+    },
+    {
+      "en": "accident",
+      "it": "l'incidente",
+      "cat": "places_travel"
+    },
+    {
+      "en": "roadworks",
+      "it": "i lavori stradali",
+      "cat": "places_travel"
+    },
+    {
+      "en": "crosswalk",
+      "it": "le strisce pedonali",
+      "cat": "places_travel"
+    },
+    {
+      "en": "intersection",
+      "it": "l'incrocio",
+      "cat": "places_travel"
+    },
+    {
+      "en": "roundabout",
+      "it": "la rotonda",
+      "cat": "places_travel"
+    },
+    {
+      "en": "parking",
+      "it": "il parcheggio",
+      "cat": "places_travel"
+    },
+    {
+      "en": "traffic light",
+      "it": "il semaforo",
+      "cat": "places_travel"
+    },
+    {
+      "en": "seat",
+      "it": "il posto",
+      "cat": "places_travel"
+    },
+    {
+      "en": "reservation code",
+      "it": "il codice di prenotazione",
+      "cat": "places_travel"
+    },
+    {
+      "en": "platform number",
+      "it": "il numero del binario",
+      "cat": "places_travel"
+    },
+    {
+      "en": "hobby",
+      "it": "l'hobby",
+      "cat": "misc"
+    },
+    {
+      "en": "sport",
+      "it": "lo sport",
+      "cat": "misc"
+    },
+    {
+      "en": "gym",
+      "it": "la palestra",
+      "cat": "misc"
+    },
+    {
+      "en": "training (sport)",
+      "it": "l'allenamento",
+      "cat": "misc"
+    },
+    {
+      "en": "match (game)",
+      "it": "la partita",
+      "cat": "misc"
+    },
+    {
+      "en": "competition",
+      "it": "la competizione",
+      "cat": "misc"
+    },
+    {
+      "en": "music",
+      "it": "la musica",
+      "cat": "misc"
+    },
+    {
+      "en": "song",
+      "it": "la canzone",
+      "cat": "misc"
+    },
+    {
+      "en": "movie",
+      "it": "il film",
+      "cat": "misc"
+    },
+    {
+      "en": "series",
+      "it": "la serie",
+      "cat": "misc"
+    },
+    {
+      "en": "bookstore",
+      "it": "la libreria",
+      "cat": "places_travel"
+    },
+    {
+      "en": "concert",
+      "it": "il concerto",
+      "cat": "misc"
+    },
+    {
+      "en": "museum ticket",
+      "it": "il biglietto del museo",
+      "cat": "places_travel"
+    },
+    {
+      "en": "photography",
+      "it": "la fotografia",
+      "cat": "misc"
+    },
+    {
+      "en": "picture",
+      "it": "la foto",
+      "cat": "misc"
+    },
+    {
+      "en": "game",
+      "it": "il gioco",
+      "cat": "misc"
+    },
+    {
+      "en": "board game",
+      "it": "il gioco da tavolo",
+      "cat": "misc"
+    },
+    {
+      "en": "season",
+      "it": "la stagione",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "spring",
+      "it": "la primavera",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "summer",
+      "it": "l'estate",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "autumn",
+      "it": "l'autunno",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "winter",
+      "it": "l'inverno",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "holiday (day off)",
+      "it": "il giorno festivo",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "weekend",
+      "it": "il fine settimana",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "weekday",
+      "it": "il giorno feriale",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "at the moment",
+      "it": "al momento",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "immediately",
+      "it": "subito",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "usually",
+      "it": "di solito",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "often",
+      "it": "spesso",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "sometimes",
+      "it": "a volte",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "rarely",
+      "it": "raramente",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "almost",
+      "it": "quasi",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "already",
+      "it": "già",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "not yet",
+      "it": "non ancora",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "still (yet)",
+      "it": "ancora",
+      "cat": "time_numbers"
+    },
+    {
+      "en": "however",
+      "it": "tuttavia",
+      "cat": "connectors"
+    },
+    {
+      "en": "although",
+      "it": "anche se",
+      "cat": "connectors"
+    },
+    {
+      "en": "for example",
+      "it": "per esempio",
+      "cat": "connectors"
+    },
+    {
+      "en": "in fact",
+      "it": "infatti",
+      "cat": "connectors"
+    },
+    {
+      "en": "at least",
+      "it": "almeno",
+      "cat": "connectors"
+    },
+    {
+      "en": "at most",
+      "it": "al massimo",
+      "cat": "connectors"
+    },
+    {
+      "en": "in general",
+      "it": "in generale",
+      "cat": "connectors"
+    },
+    {
+      "en": "especially",
+      "it": "soprattutto",
+      "cat": "connectors"
+    },
+    {
+      "en": "instead",
+      "it": "invece",
+      "cat": "connectors"
+    },
+    {
+      "en": "otherwise",
+      "it": "altrimenti",
+      "cat": "connectors"
+    },
+    {
+      "en": "as soon as",
+      "it": "appena",
+      "cat": "connectors"
+    },
+    {
+      "en": "until",
+      "it": "fino a",
+      "cat": "connectors"
+    },
+    {
+      "en": "since (time)",
+      "it": "da",
+      "cat": "connectors"
+    },
+    {
+      "en": "during",
+      "it": "durante",
+      "cat": "connectors"
+    },
+    {
+      "en": "carefully",
+      "it": "attentamente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "quickly",
+      "it": "rapidamente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "slowly",
+      "it": "lentamente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "easily",
+      "it": "facilmente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "probably",
+      "it": "probabilmente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "maybe",
+      "it": "forse",
+      "cat": "adverbs"
+    },
+    {
+      "en": "certainly",
+      "it": "certamente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "exactly",
+      "it": "esattamente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "approximately",
+      "it": "approssimativamente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "together",
+      "it": "insieme",
+      "cat": "adverbs"
+    },
+    {
+      "en": "alone",
+      "it": "da solo",
+      "cat": "adverbs"
+    },
+    {
+      "en": "again",
+      "it": "di nuovo",
+      "cat": "adverbs"
+    },
+    {
+      "en": "at least (minimum)",
+      "it": "per lo meno",
+      "cat": "adverbs"
+    },
+    {
+      "en": "reliable",
+      "it": "affidabile",
+      "cat": "adjectives"
+    },
+    {
+      "en": "unreliable",
+      "it": "inaffidabile",
+      "cat": "adjectives"
+    },
+    {
+      "en": "comfortable",
+      "it": "comodo",
+      "cat": "adjectives"
+    },
+    {
+      "en": "uncomfortable",
+      "it": "scomodo",
+      "cat": "adjectives"
+    },
+    {
+      "en": "crowded",
+      "it": "affollato",
+      "cat": "adjectives"
+    },
+    {
+      "en": "quiet (place)",
+      "it": "silenzioso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "loud",
+      "it": "forte",
+      "cat": "adjectives"
+    },
+    {
+      "en": "modern",
+      "it": "moderno",
+      "cat": "adjectives"
+    },
+    {
+      "en": "traditional",
+      "it": "tradizionale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "professional",
+      "it": "professionale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "official",
+      "it": "ufficiale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "unofficial",
+      "it": "non ufficiale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "legal",
+      "it": "legale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "illegal",
+      "it": "illegale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "effective",
+      "it": "efficace",
+      "cat": "adjectives"
+    },
+    {
+      "en": "ineffective",
+      "it": "inefficace",
+      "cat": "adjectives"
+    },
+    {
+      "en": "perfect",
+      "it": "perfetto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "imperfect",
+      "it": "imperfetto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "complaint",
+      "it": "il reclamo",
+      "cat": "services"
+    },
+    {
+      "en": "refund",
+      "it": "il rimborso",
+      "cat": "shopping"
+    },
+    {
+      "en": "warranty",
+      "it": "la garanzia",
+      "cat": "shopping"
+    },
+    {
+      "en": "delivery",
+      "it": "la consegna",
+      "cat": "shopping"
+    },
+    {
+      "en": "shipping",
+      "it": "la spedizione",
+      "cat": "shopping"
+    },
+    {
+      "en": "order number",
+      "it": "il numero d'ordine",
+      "cat": "shopping"
+    },
+    {
+      "en": "queue",
+      "it": "la fila",
+      "cat": "places_travel"
+    },
+    {
+      "en": "counter (service desk)",
+      "it": "lo sportello",
+      "cat": "services"
+    },
+    {
+      "en": "opening hours",
+      "it": "gli orari di apertura",
+      "cat": "services"
+    },
+    {
+      "en": "bank account",
+      "it": "il conto bancario",
+      "cat": "services"
+    },
+    {
+      "en": "cash machine",
+      "it": "il bancomat",
+      "cat": "services"
+    },
+    {
+      "en": "withdrawal",
+      "it": "il prelievo",
+      "cat": "services"
+    },
+    {
+      "en": "deposit",
+      "it": "il deposito",
+      "cat": "services"
+    },
+    {
+      "en": "transfer (bank)",
+      "it": "il bonifico",
+      "cat": "services"
+    },
+    {
+      "en": "fee",
+      "it": "la commissione",
+      "cat": "services"
+    },
+    {
+      "en": "loan",
+      "it": "il prestito",
+      "cat": "services"
+    },
+    {
+      "en": "debt",
+      "it": "il debito",
+      "cat": "services"
+    },
+    {
+      "en": "credit",
+      "it": "il credito",
+      "cat": "services"
+    },
+    {
+      "en": "income",
+      "it": "il reddito",
+      "cat": "work"
+    },
+    {
+      "en": "expenses",
+      "it": "le spese",
+      "cat": "shopping"
+    },
+    {
+      "en": "savings",
+      "it": "i risparmi",
+      "cat": "shopping"
+    },
+    {
+      "en": "document (paper)",
+      "it": "il documento",
+      "cat": "travel_admin"
+    },
+    {
+      "en": "form",
+      "it": "il modulo",
+      "cat": "travel_admin"
+    },
+    {
+      "en": "signature",
+      "it": "la firma",
+      "cat": "travel_admin"
+    },
+    {
+      "en": "copy (document)",
+      "it": "la copia",
+      "cat": "travel_admin"
+    },
+    {
+      "en": "original (document)",
+      "it": "l'originale",
+      "cat": "travel_admin"
+    },
+    {
+      "en": "address",
+      "it": "l'indirizzo",
+      "cat": "travel_admin"
+    },
+    {
+      "en": "residence",
+      "it": "la residenza",
+      "cat": "travel_admin"
+    },
+    {
+      "en": "permit",
+      "it": "il permesso",
+      "cat": "travel_admin"
+    },
+    {
+      "en": "registration",
+      "it": "la registrazione",
+      "cat": "travel_admin"
+    },
+    {
+      "en": "deadline (date limit)",
+      "it": "il termine",
+      "cat": "travel_admin"
+    },
+    {
+      "en": "ticket office",
+      "it": "la biglietteria",
+      "cat": "places_travel"
+    },
+    {
+      "en": "information desk",
+      "it": "il punto informazioni",
+      "cat": "places_travel"
+    },
+    {
+      "en": "waiting room",
+      "it": "la sala d'attesa",
+      "cat": "places_travel"
+    },
+    {
+      "en": "seat belt",
+      "it": "la cintura di sicurezza",
+      "cat": "places_travel"
+    },
+    {
+      "en": "boarding gate",
+      "it": "il gate",
+      "cat": "places_travel"
+    },
+    {
+      "en": "boarding pass",
+      "it": "la carta d'imbarco",
+      "cat": "places_travel"
+    },
+    {
+      "en": "customs",
+      "it": "la dogana",
+      "cat": "places_travel"
+    },
+    {
+      "en": "security check",
+      "it": "il controllo di sicurezza",
+      "cat": "places_travel"
+    },
+    {
+      "en": "neighborhood",
+      "it": "il quartiere",
+      "cat": "places_travel"
+    },
+    {
+      "en": "suburb",
+      "it": "la periferia",
+      "cat": "places_travel"
+    },
+    {
+      "en": "downtown",
+      "it": "il centro",
+      "cat": "places_travel"
+    },
+    {
+      "en": "building",
+      "it": "l'edificio",
+      "cat": "home"
+    },
+    {
+      "en": "apartment",
+      "it": "l'appartamento",
+      "cat": "home"
+    },
+    {
+      "en": "floor (level)",
+      "it": "il piano",
+      "cat": "home"
+    },
+    {
+      "en": "balcony",
+      "it": "il balcone",
+      "cat": "home"
+    },
+    {
+      "en": "roof",
+      "it": "il tetto",
+      "cat": "home"
+    },
+    {
+      "en": "garden",
+      "it": "il giardino",
+      "cat": "home"
+    },
+    {
+      "en": "garage",
+      "it": "il garage",
+      "cat": "home"
+    },
+    {
+      "en": "furniture",
+      "it": "i mobili",
+      "cat": "home"
+    },
+    {
+      "en": "mirror",
+      "it": "lo specchio",
+      "cat": "home"
+    },
+    {
+      "en": "shower",
+      "it": "la doccia",
+      "cat": "home"
+    },
+    {
+      "en": "bathtub",
+      "it": "la vasca da bagno",
+      "cat": "home"
+    },
+    {
+      "en": "toilet paper",
+      "it": "la carta igienica",
+      "cat": "home"
+    },
+    {
+      "en": "towel",
+      "it": "l'asciugamano",
+      "cat": "home"
+    },
+    {
+      "en": "soap",
+      "it": "il sapone",
+      "cat": "home"
+    },
+    {
+      "en": "toothbrush",
+      "it": "lo spazzolino",
+      "cat": "home"
+    },
+    {
+      "en": "toothpaste",
+      "it": "il dentifricio",
+      "cat": "home"
+    },
+    {
+      "en": "hair",
+      "it": "i capelli",
+      "cat": "body_health"
+    },
+    {
+      "en": "headache",
+      "it": "il mal di testa",
+      "cat": "body_health"
+    },
+    {
+      "en": "stomachache",
+      "it": "il mal di stomaco",
+      "cat": "body_health"
+    },
+    {
+      "en": "sore throat",
+      "it": "il mal di gola",
+      "cat": "body_health"
+    },
+    {
+      "en": "allergy",
+      "it": "l'allergia",
+      "cat": "body_health"
+    },
+    {
+      "en": "infection",
+      "it": "l'infezione",
+      "cat": "body_health"
+    },
+    {
+      "en": "injury",
+      "it": "la ferita",
+      "cat": "body_health"
+    },
+    {
+      "en": "bandage",
+      "it": "la benda",
+      "cat": "body_health"
+    },
+    {
+      "en": "appointment (doctor)",
+      "it": "la visita",
+      "cat": "body_health"
+    },
+    {
+      "en": "prescription",
+      "it": "la ricetta",
+      "cat": "body_health"
+    },
+    {
+      "en": "side effect",
+      "it": "l'effetto collaterale",
+      "cat": "body_health"
+    },
+    {
+      "en": "taste",
+      "it": "il gusto",
+      "cat": "food"
+    },
+    {
+      "en": "sweet",
+      "it": "dolce",
+      "cat": "adjectives"
+    },
+    {
+      "en": "salty",
+      "it": "salato",
+      "cat": "adjectives"
+    },
+    {
+      "en": "spicy",
+      "it": "piccante",
+      "cat": "adjectives"
+    },
+    {
+      "en": "fresh",
+      "it": "fresco",
+      "cat": "adjectives"
+    },
+    {
+      "en": "raw",
+      "it": "crudo",
+      "cat": "adjectives"
+    },
+    {
+      "en": "cooked",
+      "it": "cotto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "boiled",
+      "it": "bollito",
+      "cat": "adjectives"
+    },
+    {
+      "en": "fried",
+      "it": "fritto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "grilled",
+      "it": "alla griglia",
+      "cat": "adjectives"
+    },
+    {
+      "en": "break (verb)",
+      "it": "rompersi",
+      "cat": "verbs"
+    },
+    {
+      "en": "to hurt",
+      "it": "fare male",
+      "cat": "verbs"
+    },
+    {
+      "en": "to recover",
+      "it": "guarire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to cough",
+      "it": "tossire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to sneeze",
+      "it": "starnutire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to breathe",
+      "it": "respirare",
+      "cat": "verbs"
+    },
+    {
+      "en": "culture",
+      "it": "la cultura",
+      "cat": "misc"
+    },
+    {
+      "en": "history",
+      "it": "la storia",
+      "cat": "misc"
+    },
+    {
+      "en": "art",
+      "it": "l'arte",
+      "cat": "misc"
+    },
+    {
+      "en": "science",
+      "it": "la scienza",
+      "cat": "misc"
+    },
+    {
+      "en": "technology (field)",
+      "it": "la tecnologia",
+      "cat": "technology"
+    },
+    {
+      "en": "economy",
+      "it": "l'economia",
+      "cat": "misc"
+    },
+    {
+      "en": "politics",
+      "it": "la politica",
+      "cat": "misc"
+    },
+    {
+      "en": "habit",
+      "it": "l'abitudine",
+      "cat": "misc"
+    },
+    {
+      "en": "custom",
+      "it": "la tradizione",
+      "cat": "misc"
+    },
+    {
+      "en": "behavior",
+      "it": "il comportamento",
+      "cat": "misc"
+    },
+    {
+      "en": "attitude",
+      "it": "l'atteggiamento",
+      "cat": "misc"
+    },
+    {
+      "en": "character",
+      "it": "il carattere",
+      "cat": "misc"
+    },
+    {
+      "en": "strength (quality)",
+      "it": "il punto di forza",
+      "cat": "misc"
+    },
+    {
+      "en": "weakness (quality)",
+      "it": "il punto debole",
+      "cat": "misc"
+    },
+    {
+      "en": "confidence",
+      "it": "la sicurezza",
+      "cat": "emotions"
+    },
+    {
+      "en": "doubt",
+      "it": "il dubbio",
+      "cat": "emotions"
+    },
+    {
+      "en": "motivation",
+      "it": "la motivazione",
+      "cat": "emotions"
+    },
+    {
+      "en": "to avoid",
+      "it": "evitare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to accept",
+      "it": "accettare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to refuse",
+      "it": "rifiutare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to solve",
+      "it": "risolvere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to improve (oneself)",
+      "it": "migliorarsi",
+      "cat": "verbs"
+    },
+    {
+      "en": "to get used to",
+      "it": "abituarsi",
+      "cat": "verbs"
+    },
+    {
+      "en": "to take care of",
+      "it": "prendersi cura di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to worry",
+      "it": "preoccuparsi",
+      "cat": "verbs"
+    },
+    {
+      "en": "to relax",
+      "it": "rilassarsi",
+      "cat": "verbs"
+    },
+    {
+      "en": "in addition",
+      "it": "inoltre",
+      "cat": "connectors"
+    },
+    {
+      "en": "on the other hand",
+      "it": "d'altra parte",
+      "cat": "connectors"
+    },
+    {
+      "en": "for this reason",
+      "it": "per questo motivo",
+      "cat": "connectors"
+    },
+    {
+      "en": "as a result",
+      "it": "di conseguenza",
+      "cat": "connectors"
+    },
+    {
+      "en": "in my opinion",
+      "it": "secondo me",
+      "cat": "connectors"
+    },
+    {
+      "en": "in conclusion",
+      "it": "in conclusione",
+      "cat": "connectors"
+    },
+    {
+      "en": "usually (formal)",
+      "it": "normalmente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "especially (adv.)",
+      "it": "in particolare",
+      "cat": "adverbs"
+    },
+    {
+      "en": "fortunately",
+      "it": "per fortuna",
+      "cat": "adverbs"
+    },
+    {
+      "en": "unfortunately",
+      "it": "purtroppo",
+      "cat": "adverbs"
+    },
+    {
+      "en": "at least (phrase)",
+      "it": "quanto meno",
+      "cat": "adverbs"
+    },
+    {
+      "en": "should",
+      "it": "dovrebbe",
+      "cat": "verbs"
+    },
+    {
+      "en": "must",
+      "it": "dovere",
+      "cat": "verbs"
+    },
+    {
+      "en": "can (ability)",
+      "it": "potere",
+      "cat": "verbs"
+    },
+    {
+      "en": "may (permission)",
+      "it": "potere",
+      "cat": "verbs"
+    },
+    {
+      "en": "might",
+      "it": "potrebbe",
+      "cat": "verbs"
+    },
+    {
+      "en": "would (conditional)",
+      "it": "sarebbe",
+      "cat": "verbs"
+    },
+    {
+      "en": "could (conditional)",
+      "it": "potrebbe",
+      "cat": "verbs"
+    },
+    {
+      "en": "to manage to",
+      "it": "riuscire a",
+      "cat": "verbs"
+    },
+    {
+      "en": "to be able to",
+      "it": "essere in grado di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to have to",
+      "it": "dovere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to be supposed to",
+      "it": "dovrebbe",
+      "cat": "verbs"
+    },
+    {
+      "en": "to continue doing",
+      "it": "continuare a",
+      "cat": "verbs"
+    },
+    {
+      "en": "to start doing",
+      "it": "iniziare a",
+      "cat": "verbs"
+    },
+    {
+      "en": "to stop doing",
+      "it": "smettere di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to finish doing",
+      "it": "finire di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to remember to",
+      "it": "ricordarsi di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to forget to",
+      "it": "dimenticarsi di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to try to",
+      "it": "provare a",
+      "cat": "verbs"
+    },
+    {
+      "en": "to decide to",
+      "it": "decidere di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to promise to",
+      "it": "promettere di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to hope to",
+      "it": "sperare di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to seem to",
+      "it": "sembrare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to appear",
+      "it": "apparire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to happen to",
+      "it": "accadere a",
+      "cat": "verbs"
+    },
+    {
+      "en": "to belong",
+      "it": "appartenere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to consist of",
+      "it": "consistere in",
+      "cat": "verbs"
+    },
+    {
+      "en": "to contain",
+      "it": "contenere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to require",
+      "it": "richiedere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to involve",
+      "it": "coinvolgere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to allow someone to",
+      "it": "permettere di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to force",
+      "it": "costringere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to prevent",
+      "it": "impedire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to protect",
+      "it": "proteggere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to avoid doing",
+      "it": "evitare di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to continue (remain)",
+      "it": "rimanere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to represent",
+      "it": "rappresentare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to prefer to",
+      "it": "preferire di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to suggest",
+      "it": "suggerire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to recommend",
+      "it": "raccomandare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to warn",
+      "it": "avvertire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to advise",
+      "it": "consigliare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to introduce",
+      "it": "introdurre",
+      "cat": "verbs"
+    },
+    {
+      "en": "to mention",
+      "it": "menzionare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to discuss",
+      "it": "discutere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to approve",
+      "it": "approvare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to reject",
+      "it": "respingere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to improve something",
+      "it": "migliorare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to reduce something",
+      "it": "ridurre",
+      "cat": "verbs"
+    },
+    {
+      "en": "to increase something",
+      "it": "aumentare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to compare with",
+      "it": "paragonare a",
+      "cat": "verbs"
+    },
+    {
+      "en": "to connect to",
+      "it": "collegare a",
+      "cat": "verbs"
+    },
+    {
+      "en": "to separate from",
+      "it": "separare da",
+      "cat": "verbs"
+    },
+    {
+      "en": "to choose between",
+      "it": "scegliere tra",
+      "cat": "verbs"
+    },
+    {
+      "en": "to deal with",
+      "it": "avere a che fare con",
+      "cat": "verbs"
+    },
+    {
+      "en": "to depend on",
+      "it": "dipendere da",
+      "cat": "verbs"
+    },
+    {
+      "en": "to belong to",
+      "it": "appartenere a",
+      "cat": "verbs"
+    },
+    {
+      "en": "to be interested in",
+      "it": "essere interessato a",
+      "cat": "verbs"
+    },
+    {
+      "en": "to be afraid of",
+      "it": "avere paura di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to be proud of",
+      "it": "essere orgoglioso di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to be tired of",
+      "it": "essere stanco di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to be responsible for",
+      "it": "essere responsabile di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to be used to",
+      "it": "essere abituato a",
+      "cat": "verbs"
+    },
+    {
+      "en": "to look for",
+      "it": "cercare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to look forward to",
+      "it": "non vedere l'ora di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to turn on",
+      "it": "accendere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to pick up",
+      "it": "raccogliere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to drop",
+      "it": "lasciare cadere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to grow up",
+      "it": "crescere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to take part in",
+      "it": "prendere parte a",
+      "cat": "verbs"
+    },
+    {
+      "en": "to take place",
+      "it": "avere luogo",
+      "cat": "verbs"
+    },
+    {
+      "en": "to set up",
+      "it": "istituire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to find out",
+      "it": "scoprire",
+      "cat": "verbs"
+    },
+    {
+      "en": "to point out",
+      "it": "far notare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to carry out",
+      "it": "svolgere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to give up",
+      "it": "rinunciare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to look after",
+      "it": "prendersi cura di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to run out of",
+      "it": "rimanere senza",
+      "cat": "verbs"
+    },
+    {
+      "en": "to turn out",
+      "it": "rivelarsi",
+      "cat": "verbs"
+    },
+    {
+      "en": "immediately",
+      "it": "subito",
+      "cat": "adverbs"
+    },
+    {
+      "en": "suddenly",
+      "it": "improvvisamente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "recently",
+      "it": "recentemente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "eventually",
+      "it": "alla fine",
+      "cat": "adverbs"
+    },
+    {
+      "en": "currently",
+      "it": "attualmente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "previously",
+      "it": "in precedenza",
+      "cat": "adverbs"
+    },
+    {
+      "en": "finally",
+      "it": "finalmente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "clearly",
+      "it": "chiaramente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "seriously",
+      "it": "seriamente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "personally",
+      "it": "personalmente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "directly",
+      "it": "direttamente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "indirectly",
+      "it": "indirettamente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "especially",
+      "it": "soprattutto",
+      "cat": "adverbs"
+    },
+    {
+      "en": "exactly (precisely)",
+      "it": "precisamente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "completely",
+      "it": "completamente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "partially",
+      "it": "parzialmente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "mostly",
+      "it": "per lo più",
+      "cat": "adverbs"
+    },
+    {
+      "en": "nearly",
+      "it": "quasi",
+      "cat": "adverbs"
+    },
+    {
+      "en": "hardly",
+      "it": "appena",
+      "cat": "adverbs"
+    },
+    {
+      "en": "absolutely",
+      "it": "assolutamente",
+      "cat": "adverbs"
+    },
+    {
+      "en": "additional",
+      "it": "aggiuntivo",
+      "cat": "adjectives"
+    },
+    {
+      "en": "basic",
+      "it": "di base",
+      "cat": "adjectives"
+    },
+    {
+      "en": "advanced",
+      "it": "avanzato",
+      "cat": "adjectives"
+    },
+    {
+      "en": "main",
+      "it": "principale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "secondary",
+      "it": "secondario",
+      "cat": "adjectives"
+    },
+    {
+      "en": "primary",
+      "it": "primario",
+      "cat": "adjectives"
+    },
+    {
+      "en": "current",
+      "it": "attuale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "previous",
+      "it": "precedente",
+      "cat": "adjectives"
+    },
+    {
+      "en": "future",
+      "it": "futuro",
+      "cat": "adjectives"
+    },
+    {
+      "en": "past",
+      "it": "passato",
+      "cat": "adjectives"
+    },
+    {
+      "en": "recent",
+      "it": "recente",
+      "cat": "adjectives"
+    },
+    {
+      "en": "ancient",
+      "it": "antico",
+      "cat": "adjectives"
+    },
+    {
+      "en": "temporary",
+      "it": "temporaneo",
+      "cat": "adjectives"
+    },
+    {
+      "en": "permanent",
+      "it": "permanente",
+      "cat": "adjectives"
+    },
+    {
+      "en": "typical (usual)",
+      "it": "abituale",
+      "cat": "adjectives"
+    },
+    {
+      "en": "common",
+      "it": "comune",
+      "cat": "adjectives"
+    },
+    {
+      "en": "rare",
+      "it": "raro",
+      "cat": "adjectives"
+    },
+    {
+      "en": "unique",
+      "it": "unico",
+      "cat": "adjectives"
+    },
+    {
+      "en": "various",
+      "it": "vario",
+      "cat": "adjectives"
+    },
+    {
+      "en": "several",
+      "it": "diversi",
+      "cat": "adjectives"
+    },
+    {
+      "en": "specific",
+      "it": "specifico",
+      "cat": "adjectives"
+    },
+    {
+      "en": "particular",
+      "it": "particolare",
+      "cat": "adjectives"
+    },
+    {
+      "en": "exact",
+      "it": "esatto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "approximate",
+      "it": "approssimativo",
+      "cat": "adjectives"
+    },
+    {
+      "en": "obvious",
+      "it": "evidente",
+      "cat": "adjectives"
+    },
+    {
+      "en": "hidden",
+      "it": "nascosto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "secret",
+      "it": "segreto",
+      "cat": "adjectives"
+    },
+    {
+      "en": "famous",
+      "it": "famoso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "popular",
+      "it": "popolare",
+      "cat": "adjectives"
+    },
+    {
+      "en": "crowded (busy)",
+      "it": "affollato",
+      "cat": "adjectives"
+    },
+    {
+      "en": "discussion topic",
+      "it": "il tema di discussione",
+      "cat": "communication"
+    },
+    {
+      "en": "point of view",
+      "it": "il punto di vista",
+      "cat": "communication"
+    },
+    {
+      "en": "example sentence",
+      "it": "la frase di esempio",
+      "cat": "communication"
+    },
+    {
+      "en": "key point",
+      "it": "il punto chiave",
+      "cat": "communication"
+    },
+    {
+      "en": "summary (short text)",
+      "it": "il riassunto",
+      "cat": "misc"
+    },
+    {
+      "en": "conclusion",
+      "it": "la conclusione",
+      "cat": "misc"
+    },
+    {
+      "en": "introduction",
+      "it": "l'introduzione",
+      "cat": "misc"
+    },
+    {
+      "en": "paragraph",
+      "it": "il paragrafo",
+      "cat": "communication"
+    },
+    {
+      "en": "title",
+      "it": "il titolo",
+      "cat": "communication"
+    },
+    {
+      "en": "chapter",
+      "it": "il capitolo",
+      "cat": "communication"
+    },
+    {
+      "en": "government",
+      "it": "il governo",
+      "cat": "misc"
+    },
+    {
+      "en": "election",
+      "it": "l'elezione",
+      "cat": "misc"
+    },
+    {
+      "en": "vote",
+      "it": "il voto",
+      "cat": "misc"
+    },
+    {
+      "en": "president",
+      "it": "il presidente",
+      "cat": "misc"
+    },
+    {
+      "en": "minister",
+      "it": "il ministro",
+      "cat": "misc"
+    },
+    {
+      "en": "citizen",
+      "it": "il cittadino",
+      "cat": "misc"
+    },
+    {
+      "en": "population",
+      "it": "la popolazione",
+      "cat": "misc"
+    },
+    {
+      "en": "lawyer",
+      "it": "l'avvocato",
+      "cat": "misc"
+    },
+    {
+      "en": "judge",
+      "it": "il giudice",
+      "cat": "misc"
+    },
+    {
+      "en": "court",
+      "it": "il tribunale",
+      "cat": "misc"
+    },
+    {
+      "en": "crime",
+      "it": "il crimine",
+      "cat": "misc"
+    },
+    {
+      "en": "criminal",
+      "it": "il criminale",
+      "cat": "misc"
+    },
+    {
+      "en": "victim",
+      "it": "la vittima",
+      "cat": "misc"
+    },
+    {
+      "en": "police officer",
+      "it": "il poliziotto",
+      "cat": "misc"
+    },
+    {
+      "en": "firefighter",
+      "it": "il pompiere",
+      "cat": "misc"
+    },
+    {
+      "en": "industry",
+      "it": "l'industria",
+      "cat": "misc"
+    },
+    {
+      "en": "factory",
+      "it": "la fabbrica",
+      "cat": "misc"
+    },
+    {
+      "en": "product",
+      "it": "il prodotto",
+      "cat": "misc"
+    },
+    {
+      "en": "service sector",
+      "it": "il settore dei servizi",
+      "cat": "misc"
+    },
+    {
+      "en": "market (economy)",
+      "it": "il mercato",
+      "cat": "misc"
+    },
+    {
+      "en": "competition (business)",
+      "it": "la concorrenza",
+      "cat": "misc"
+    },
+    {
+      "en": "investment",
+      "it": "l'investimento",
+      "cat": "misc"
+    },
+    {
+      "en": "profit",
+      "it": "il profitto",
+      "cat": "misc"
+    },
+    {
+      "en": "loss (financial)",
+      "it": "la perdita",
+      "cat": "misc"
+    },
+    {
+      "en": "economics",
+      "it": "l'economia",
+      "cat": "misc"
+    },
+    {
+      "en": "clothes",
+      "it": "i vestiti",
+      "cat": "clothes"
+    },
+    {
+      "en": "clothing store",
+      "it": "il negozio di abbigliamento",
+      "cat": "clothes"
+    },
+    {
+      "en": "jacket",
+      "it": "la giacca",
+      "cat": "clothes"
+    },
+    {
+      "en": "coat",
+      "it": "il cappotto",
+      "cat": "clothes"
+    },
+    {
+      "en": "sweater",
+      "it": "il maglione",
+      "cat": "clothes"
+    },
+    {
+      "en": "hoodie",
+      "it": "la felpa",
+      "cat": "clothes"
+    },
+    {
+      "en": "shirt",
+      "it": "la camicia",
+      "cat": "clothes"
+    },
+    {
+      "en": "t-shirt",
+      "it": "la maglietta",
+      "cat": "clothes"
+    },
+    {
+      "en": "pants",
+      "it": "i pantaloni",
+      "cat": "clothes"
+    },
+    {
+      "en": "jeans",
+      "it": "i jeans",
+      "cat": "clothes"
+    },
+    {
+      "en": "skirt",
+      "it": "la gonna",
+      "cat": "clothes"
+    },
+    {
+      "en": "dress",
+      "it": "il vestito",
+      "cat": "clothes"
+    },
+    {
+      "en": "shoes",
+      "it": "le scarpe",
+      "cat": "clothes"
+    },
+    {
+      "en": "boots",
+      "it": "gli stivali",
+      "cat": "clothes"
+    },
+    {
+      "en": "socks",
+      "it": "i calzini",
+      "cat": "clothes"
+    },
+    {
+      "en": "hat",
+      "it": "il cappello",
+      "cat": "clothes"
+    },
+    {
+      "en": "scarf",
+      "it": "la sciarpa",
+      "cat": "clothes"
+    },
+    {
+      "en": "gloves",
+      "it": "i guanti",
+      "cat": "clothes"
+    },
+    {
+      "en": "belt",
+      "it": "la cintura",
+      "cat": "clothes"
+    },
+    {
+      "en": "watch",
+      "it": "l'orologio",
+      "cat": "clothes"
+    },
+    {
+      "en": "ring",
+      "it": "l'anello",
+      "cat": "clothes"
+    },
+    {
+      "en": "necklace",
+      "it": "la collana",
+      "cat": "clothes"
+    },
+    {
+      "en": "earrings",
+      "it": "gli orecchini",
+      "cat": "clothes"
+    },
+    {
+      "en": "weather forecast",
+      "it": "le previsioni del tempo",
+      "cat": "weather"
+    },
+    {
+      "en": "temperature",
+      "it": "la temperatura",
+      "cat": "weather"
+    },
+    {
+      "en": "storm",
+      "it": "il temporale",
+      "cat": "weather"
+    },
+    {
+      "en": "fog",
+      "it": "la nebbia",
+      "cat": "weather"
+    },
+    {
+      "en": "ice",
+      "it": "il ghiaccio",
+      "cat": "weather"
+    },
+    {
+      "en": "heat (weather)",
+      "it": "il caldo",
+      "cat": "weather"
+    },
+    {
+      "en": "cold (weather)",
+      "it": "il freddo",
+      "cat": "weather"
+    },
+    {
+      "en": "humidity",
+      "it": "l'umidità",
+      "cat": "weather"
+    },
+    {
+      "en": "forest",
+      "it": "il bosco",
+      "cat": "nature"
+    },
+    {
+      "en": "lake",
+      "it": "il lago",
+      "cat": "nature"
+    },
+    {
+      "en": "hill",
+      "it": "la collina",
+      "cat": "nature"
+    },
+    {
+      "en": "valley",
+      "it": "la valle",
+      "cat": "nature"
+    },
+    {
+      "en": "island",
+      "it": "l'isola",
+      "cat": "nature"
+    },
+    {
+      "en": "countryside",
+      "it": "la campagna",
+      "cat": "nature"
+    },
+    {
+      "en": "path",
+      "it": "il sentiero",
+      "cat": "nature"
+    },
+    {
+      "en": "tree",
+      "it": "l'albero",
+      "cat": "nature"
+    },
+    {
+      "en": "flower",
+      "it": "il fiore",
+      "cat": "nature"
+    },
+    {
+      "en": "grass",
+      "it": "l'erba",
+      "cat": "nature"
+    },
+    {
+      "en": "stone",
+      "it": "la pietra",
+      "cat": "nature"
+    },
+    {
+      "en": "sand",
+      "it": "la sabbia",
+      "cat": "nature"
+    },
+    {
+      "en": "emergency room",
+      "it": "il pronto soccorso",
+      "cat": "body_health"
+    },
+    {
+      "en": "vaccination",
+      "it": "la vaccinazione",
+      "cat": "body_health"
+    },
+    {
+      "en": "blood",
+      "it": "il sangue",
+      "cat": "body_health"
+    },
+    {
+      "en": "heart rate",
+      "it": "la frequenza cardiaca",
+      "cat": "body_health"
+    },
+    {
+      "en": "temperature (body)",
+      "it": "la temperatura corporea",
+      "cat": "body_health"
+    },
+    {
+      "en": "appointment (hairdresser)",
+      "it": "l'appuntamento dal parrucchiere",
+      "cat": "services"
+    },
+    {
+      "en": "hairdresser",
+      "it": "il parrucchiere",
+      "cat": "services"
+    },
+    {
+      "en": "dentist",
+      "it": "il dentista",
+      "cat": "body_health"
+    },
+    {
+      "en": "nurse",
+      "it": "l'infermiere",
+      "cat": "body_health"
+    },
+    {
+      "en": "law (subject)",
+      "it": "il diritto",
+      "cat": "school"
+    },
+    {
+      "en": "engineering",
+      "it": "l'ingegneria",
+      "cat": "school"
+    },
+    {
+      "en": "mathematics",
+      "it": "la matematica",
+      "cat": "school"
+    },
+    {
+      "en": "computer science",
+      "it": "l'informatica",
+      "cat": "school"
+    },
+    {
+      "en": "lecture",
+      "it": "la lezione",
+      "cat": "school"
+    },
+    {
+      "en": "seminar",
+      "it": "il seminario",
+      "cat": "school"
+    },
+    {
+      "en": "exercise class",
+      "it": "l'esercitazione",
+      "cat": "school"
+    },
+    {
+      "en": "notes (plural)",
+      "it": "gli appunti",
+      "cat": "school"
+    },
+    {
+      "en": "deadline (school)",
+      "it": "la scadenza",
+      "cat": "school"
+    },
+    {
+      "en": "semester",
+      "it": "il semestre",
+      "cat": "school"
+    },
+    {
+      "en": "customer support",
+      "it": "l'assistenza clienti",
+      "cat": "services"
+    },
+    {
+      "en": "help desk",
+      "it": "il supporto tecnico",
+      "cat": "services"
+    },
+    {
+      "en": "account",
+      "it": "l'account",
+      "cat": "technology"
+    },
+    {
+      "en": "username",
+      "it": "il nome utente",
+      "cat": "technology"
+    },
+    {
+      "en": "login",
+      "it": "l'accesso",
+      "cat": "technology"
+    },
+    {
+      "en": "logout",
+      "it": "la disconnessione",
+      "cat": "technology"
+    },
+    {
+      "en": "notification",
+      "it": "la notifica",
+      "cat": "technology"
+    },
+    {
+      "en": "settings",
+      "it": "le impostazioni",
+      "cat": "technology"
+    },
+    {
+      "en": "bug",
+      "it": "il bug",
+      "cat": "technology"
+    },
+    {
+      "en": "feature",
+      "it": "la funzionalità",
+      "cat": "technology"
+    },
+    {
+      "en": "to enjoy",
+      "it": "godersi",
+      "cat": "verbs"
+    },
+    {
+      "en": "to miss (someone/something)",
+      "it": "mancare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to miss (a bus/train)",
+      "it": "perdere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to worry about",
+      "it": "preoccuparsi di",
+      "cat": "verbs"
+    },
+    {
+      "en": "to realize",
+      "it": "realizzare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to notice",
+      "it": "notare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to guess",
+      "it": "indovinare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to imagine",
+      "it": "immaginare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to plan (informal)",
+      "it": "progettare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to postpone",
+      "it": "rimandare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to cancel",
+      "it": "annullare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to book",
+      "it": "prenotare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to check (verify)",
+      "it": "verificare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to check (inspect)",
+      "it": "controllare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to sign",
+      "it": "firmare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to fill in (a form)",
+      "it": "compilare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to register (sign up)",
+      "it": "iscriversi",
+      "cat": "verbs"
+    },
+    {
+      "en": "to log in",
+      "it": "accedere",
+      "cat": "verbs"
+    },
+    {
+      "en": "to log out",
+      "it": "disconnettersi",
+      "cat": "verbs"
+    },
+    {
+      "en": "to download",
+      "it": "scaricare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to upload",
+      "it": "caricare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to update (verb)",
+      "it": "aggiornare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to install",
+      "it": "installare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to delete",
+      "it": "cancellare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to print",
+      "it": "stampare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to scan",
+      "it": "scansionare",
+      "cat": "verbs"
+    },
+    {
+      "en": "to connect (internet)",
+      "it": "connettersi",
+      "cat": "verbs"
+    },
+    {
+      "en": "to disconnect",
+      "it": "disconnettersi",
+      "cat": "verbs"
+    },
+    {
+      "en": "friendly (person)",
+      "it": "simpatico",
+      "cat": "adjectives"
+    },
+    {
+      "en": "unfriendly (person)",
+      "it": "antipatico",
+      "cat": "adjectives"
+    },
+    {
+      "en": "generous",
+      "it": "generoso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "selfish",
+      "it": "egoista",
+      "cat": "adjectives"
+    },
+    {
+      "en": "curious",
+      "it": "curioso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "creative",
+      "it": "creativo",
+      "cat": "adjectives"
+    },
+    {
+      "en": "efficient",
+      "it": "efficiente",
+      "cat": "adjectives"
+    },
+    {
+      "en": "inefficient",
+      "it": "inefficiente",
+      "cat": "adjectives"
+    },
+    {
+      "en": "patient (as adjective)",
+      "it": "paziente",
+      "cat": "adjectives"
+    },
+    {
+      "en": "sensitive",
+      "it": "sensibile",
+      "cat": "adjectives"
+    },
+    {
+      "en": "confusing",
+      "it": "confuso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "clear (easy to understand)",
+      "it": "chiaro",
+      "cat": "adjectives"
+    },
+    {
+      "en": "complex",
+      "it": "complesso",
+      "cat": "adjectives"
+    },
+    {
+      "en": "confidence (self)",
+      "it": "la fiducia in se stessi",
+      "cat": "emotions"
+    },
+    {
+      "en": "embarrassment",
+      "it": "l'imbarazzo",
+      "cat": "emotions"
+    },
+    {
+      "en": "surprise",
+      "it": "la sorpresa",
+      "cat": "emotions"
+    },
+    {
+      "en": "relief",
+      "it": "il sollievo",
+      "cat": "emotions"
+    },
+    {
+      "en": "disappointment",
+      "it": "la delusione",
+      "cat": "emotions"
+    },
+    {
+      "en": "interest",
+      "it": "l'interesse",
+      "cat": "emotions"
+    },
+    {
+      "en": "curiosity",
+      "it": "la curiosità",
+      "cat": "emotions"
+    },
+    {
+      "en": "in particular",
+      "it": "in particolare",
+      "cat": "connectors"
+    },
+    {
+      "en": "in summary",
+      "it": "in sintesi",
+      "cat": "connectors"
+    },
+    {
+      "en": "for instance",
+      "it": "ad esempio",
+      "cat": "connectors"
+    },
+    {
+      "en": "as far as I know",
+      "it": "che io sappia",
+      "cat": "connectors"
+    },
+    {
+      "en": "as long as",
+      "it": "finché",
+      "cat": "connectors"
+    },
+    {
+      "en": "even if",
+      "it": "anche se",
+      "cat": "connectors"
+    }
+  ]
+}
